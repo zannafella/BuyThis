@@ -14,6 +14,8 @@ Started 2026-12-24 from ZannaFella's "BuyThis concept v2" and the HTML prototype
 - The release APK is signed with the PC's Android debug key. Another PC's key can't update an installed app: uninstall first (save a backup).
 - `USE_EXACT_ALARM` is allowed for alarm and calendar apps; Play review could question it.
 
+- **Logo:** ZannaFella's mockup, redrawn in `src/art/mark.svg`. The screens read that file directly; after changing it run `node tools/make-icons.mjs` for the app icons and README logo, and copy the paths into `ic_stat_buythis.xml` (notification icon).
+
 ## Traps
 
 - `src/engine` runs in Node's test runner without a build, so imports need `.ts` and only erasable TypeScript.

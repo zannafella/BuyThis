@@ -1,4 +1,4 @@
-# BuyThis
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.png"><img src="docs/logo-light.png" alt="BuyThis" width="320"></picture></h1>
 
 Pick your meals. Get one grocery list. Get pinged when it's time to cook.
 

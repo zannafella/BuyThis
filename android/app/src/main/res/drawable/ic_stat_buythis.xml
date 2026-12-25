@@ -1,3 +1,11 @@
-<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M7,3v7a2,2 0,0 0,4 0V3M9,12v9M17,3c-2,1.5 -3,5 -1,8v10"/>
+<!-- src/art/mark.svg in white -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="880" android:viewportHeight="880">
+    <group android:translateX="18" android:translateY="198">
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="28" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M14 14V62Q14 74 25 80L52 94M140 14V62Q140 74 129 80L102 94M77 14V94"/>
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="40" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M422,32a210,210 0,1 0,0.1 0z"/>
+        <path android:fillColor="#FFFFFFFF" android:pathData="M35 94C35 85 40 79 48 79H106C114 79 119 85 119 94C121 150 125 205 125 270C125 390 110 484 77 484S29 390 29 270C29 205 33 150 35 94Z"/>
+        <path android:fillColor="#FFFFFFFF" android:pathData="M422,85a157,157 0,1 0,0.1 0z"/>
+        <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd" android:pathData="M767 0C799 0 825 29 825 66S799 134 767 134S709 103 709 66S735 0 767 0ZM767 24A39 39 0 0 0 767 102A39 39 0 0 0 767 24Z"/>
+        <path android:fillColor="#FFFFFFFF" android:pathData="M740 112H794C805 155 810 205 810 270C810 390 797 484 767 484S724 390 724 270C724 205 729 155 740 112Z"/>
+    </group>
 </vector>

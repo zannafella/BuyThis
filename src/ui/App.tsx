@@ -1,7 +1,7 @@
 import { useEffect, useReducer } from 'preact/hooks';
 import { setBars } from '../platform.ts';
 import { dismissToast, getToast, isChecked, derived, usedIds, useStore } from '../store.ts';
-import { Icon } from './bits.tsx';
+import { Icon, Mark, Wordmark } from './bits.tsx';
 import type { IconName } from './bits.tsx';
 import { Intro } from './Intro.tsx';
 import { List } from './List.tsx';
@@ -39,7 +39,7 @@ export function App() {
     <div class={`app on-${route.screen}`}>
       {route.screen !== 'intro' && (
         <nav aria-label="Main">
-          <span class="logo">BuyThis</span>
+          <span class="logo"><Wordmark /><Mark /></span>
           {TABS.map(([id, label, icon]) => (
             <button key={id} class={id === 'settings' ? 'only-wide' : ''} aria-current={current === id ? 'page' : undefined} onClick={() => go(id)}>
               <span class="ic"><Icon name={icon} size={22} width={2} />{counts[id] > 0 && <span class="count">{counts[id]}</span>}</span>{label}

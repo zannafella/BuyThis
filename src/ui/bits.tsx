@@ -1,3 +1,4 @@
+import markSvg from '../art/mark.svg?raw';
 import type { ComponentChildren } from 'preact';
 import { useLayoutEffect, useRef } from 'preact/hooks';
 import type { Recipe } from '../engine/types.ts';
@@ -89,10 +90,14 @@ export function Stepper({ value, set, label = 'Serving for' }: { value: number; 
     </div>
   );
 }
+/** The logo: a place setting, and "Buy" light with "This" bold. The drawing is src/art/mark.svg, which the app icons use too. */
+export const Mark = () => <span class="mark" aria-hidden="true" dangerouslySetInnerHTML={{ __html: markSvg }} />;
+export const Wordmark = () => <span class="wordmark"><i>Buy</i>This</span>;
+
 export function Header({ title, children }: { title: string; children?: ComponentChildren }) {
   return (
     <div class="titlebar">
-      <h1>{title === 'BuyThis' ? <><span class="only-narrow">BuyThis</span><span class="only-wide">Recipes</span></> : title}</h1>
+      <h1>{title === 'BuyThis' ? <><span class="only-narrow brand"><Mark /><Wordmark /></span><span class="only-wide">Recipes</span></> : title}</h1>
       {children}
       <button class="square only-narrow" aria-label="Settings" onClick={() => go('settings')}><Icon name="settings" /></button>
     </div>
