@@ -56,7 +56,7 @@ export function catalogText(cat) {
   const out = [];
   const aisles = [...new Set(cat.ingredients.map((i) => i.aisle))];
   out.push('### Ingredients', '', '`id`: name, units it can be measured in, calories per first unit. (animal) = not vegetarian.', '');
-  for (const a of aisles) out.push(`**${a}**`, '', ...cat.ingredients.filter((i) => i.aisle === a && !['bloop', 'the-void'].includes(i.id))
+  for (const a of aisles) out.push(`**${a}**`, '', ...cat.ingredients.filter((i) => i.aisle === a && a !== 'other')
     .map((i) => `- \`${i.id}\`: ${i.name}, ${[i.baseUnit, ...Object.keys(i.conv ?? {})].join(' / ')}, ${i.toTaste ? 'to taste (qty 0, unit "each")' : i.kcalPerUnit}${i.animal ? ' (animal)' : ''}`), '');
   out.push('### Gear', '', cat.gear.filter((g) => g.id !== 'interdimensional-pot').map((g) => `\`${g.id}\``).join(', '), '');
   out.push('### Recipes we already have', '');
@@ -95,7 +95,7 @@ function main([command, ...args]) {
   if (command === 'merge') {
     for (const k of ['ingredients', 'gear', 'recipes']) if (plus(k)) fs.writeFileSync(at('src/data', `${k}.json`), save[k](cat[k]));
     const readme = at('README.md');
-    fs.writeFileSync(readme, fs.readFileSync(readme, 'utf8').replace(/\*\*\d+ recipes\*\*/, `**${cat.recipes.length} recipes**`));
+    fs.writeFileSync(readme, fs.readFileSync(readme, 'utf8').replace(/\*\*\d+ recipes\*\*/, `**${cat.recipes.filter((r) => !r.joke).length} recipes**`));
     writeMission(cat);
     // Out of the way, or the next check calls them duplicates. Batches with something left out stay, to be fixed.
     if (done.length) fs.mkdirSync(path.join(inbox, 'added'), { recursive: true });

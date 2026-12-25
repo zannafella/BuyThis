@@ -213,5 +213,12 @@
 {"id":"star-anise","name":"Whole star anise","aisle":"pantry","baseUnit":"each","kcalPerUnit":3,"buyAs":[{"label":"0.75 oz bag","qty":18,"price":2.5}],"staple":true},
 {"id":"rice-paper","name":"Rice paper wrappers","aisle":"pantry","baseUnit":"sheet","kcalPerUnit":35,"buyAs":[{"label":"12 oz pack","qty":32,"price":3.2}],"staple":true},
 {"id":"mint","name":"Fresh mint","aisle":"produce","baseUnit":"cup","kcalPerUnit":10,"buyAs":[{"label":"0.75 oz pack","qty":1,"price":2.4}]},
-{"id":"oyster-sauce","name":"Oyster sauce","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0556},"kcalPerUnit":9,"buyAs":[{"label":"9 oz bottle","qty":14,"price":2.9}],"staple":true,"animal":"fish"}
+{"id":"oyster-sauce","name":"Oyster sauce","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0556},"kcalPerUnit":9,"buyAs":[{"label":"9 oz bottle","qty":14,"price":2.9}],"staple":true,"animal":"fish"},
+{"id":"marshmallow-fluff","name":"Marshmallow fluff","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.1667},"kcalPerUnit":20,"buyAs":[{"label":"7.5 oz jar","qty":35,"price":2.5}]},
+{"id":"rainbow-sprinkles","name":"Rainbow sprinkles (nonpareils)","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0833},"kcalPerUnit":50,"buyAs":[{"label":"3 oz jar","qty":7,"price":2.3},{"label":"10 oz jar","qty":23.5,"price":5}]},
+{"id":"dark-chocolate","name":"Dark chocolate","aisle":"pantry","baseUnit":"oz","kcalPerUnit":155,"buyAs":[{"label":"4 oz bar","qty":4,"price":2.5}]},
+{"id":"white-chocolate","name":"White chocolate chips","aisle":"pantry","baseUnit":"oz","kcalPerUnit":153,"buyAs":[{"label":"11 oz bag","qty":11,"price":3.5}]},
+{"id":"the-chocolate","name":"The Chocolate","aisle":"other","baseUnit":"each","kcalPerUnit":569,"buyAs":[{"label":"each","qty":1,"price":0}]},
+{"id":"your-soul","name":"A tiny piece of your soul","aisle":"other","baseUnit":"piece","kcalPerUnit":0,"buyAs":[{"label":"piece","qty":1,"price":0}],"scales":false},
+{"id":"ghost-pepper","name":"Ghost peppers","aisle":"produce","baseUnit":"each","kcalPerUnit":3,"buyAs":[{"label":"each","qty":1,"price":0.5,"loose":true}]}
 ]

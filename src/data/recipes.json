@@ -9227,7 +9227,8 @@
       "Add the Void. Do not look directly at it.",
       "Wait.",
       "Keep waiting."
-    ]
+    ],
+    "joke": true
   },
   {
     "id": "kimchi-jjigae",
@@ -16366,5 +16367,184 @@
       "Take out the star anise. Stir in the lime juice and half the peanuts. A little red oil on top is normal.",
       "Serve over the rice with the rest of the peanuts, chopped."
     ]
+  },
+  {
+    "id": "fairy-nut-bread",
+    "name": "Fairy Nut Bread",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 0,
+    "caloriesPerServing": 590,
+    "cuisine": "american",
+    "tags": [
+      "no-cook",
+      "handheld",
+      "quick",
+      "vegetarian"
+    ],
+    "hue": 320,
+    "glyph": "sandwich",
+    "sourceUrl": null,
+    "gear": [],
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 8,
+        "unit": "slice"
+      },
+      {
+        "id": "peanut-butter",
+        "qty": 8,
+        "unit": "tbsp",
+        "note": "creamy"
+      },
+      {
+        "id": "marshmallow-fluff",
+        "qty": 8,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "butter",
+        "qty": 4,
+        "unit": "tbsp",
+        "note": "softened"
+      },
+      {
+        "id": "rainbow-sprinkles",
+        "qty": 8,
+        "unit": "tbsp"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Spread the peanut butter on half the slices and the marshmallow fluff on the other half. Oil the knife first for the fluff or it'll cling.",
+      "Slap them together.",
+      "Spread the softened butter on both outer faces, all the way to the edges.",
+      "Pour the sprinkles onto a plate and press both buttered sides into them.",
+      "Slice into triangles. It has to be triangles, or every fictional fairy you can think of will personally come for you."
+    ]
+  },
+  {
+    "id": "hot-choco-best-edition",
+    "name": "Hot Choco Best Edition",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 30,
+    "cookMinutes": 0,
+    "caloriesPerServing": 3737,
+    "cuisine": "mystery",
+    "tags": [
+      "comfort"
+    ],
+    "hue": 22,
+    "glyph": "mug",
+    "sourceUrl": null,
+    "gear": [
+      {
+        "id": "pot"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "dark-chocolate",
+        "qty": 56,
+        "unit": "oz"
+      },
+      {
+        "id": "milk",
+        "qty": 1,
+        "unit": "gallon"
+      },
+      {
+        "id": "white-chocolate",
+        "qty": 11,
+        "unit": "oz"
+      },
+      {
+        "id": "the-chocolate",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "butter",
+        "qty": 16,
+        "unit": "tbsp"
+      },
+      {
+        "id": "your-soul",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Place a pot on the ground and light an uncontrolled fire under it.",
+      "Add dark chocolate.",
+      "Add more dark chocolate.",
+      "Add more dark chocolate.",
+      "Add more dark chocolate.",
+      "Add more dark chocolate.",
+      "Add a gallon of milk.",
+      "Add more dark chocolate.",
+      "Add white chocolate.",
+      "Add *the chocolate*.",
+      "Add butter.",
+      "Add more butter.",
+      "Add a tiny piece of your soul, not too much or it’ll ruin the flavor.",
+      "And finally, add more dark chocolate."
+    ],
+    "joke": true
+  },
+  {
+    "id": "hot-spaghetti",
+    "name": "Hot Spaghetti",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "caloriesPerServing": 150,
+    "cuisine": "mystery",
+    "tags": [
+      "spicy"
+    ],
+    "hue": 4,
+    "glyph": "pepper",
+    "sourceUrl": null,
+    "gear": [
+      {
+        "id": "pot"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "ghost-pepper",
+        "qty": 200,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Make spaghetti, but leave out the noodles.",
+      "Leave out the sauce too.",
+      "Add ghost peppers. No, more than that.",
+      "Serve hot."
+    ],
+    "joke": true
   }
 ]

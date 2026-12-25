@@ -24,7 +24,7 @@ test('every recipe points at real gear and ingredients, in units the catalog can
 
 // The "Vanilla extract (1 cup)" guard: nothing absurd ships.
 test('sanity caps: no absurd amounts', () => {
-  for (const r of RECIPES.filter((x) => x.id !== 'bloop')) {
+  for (const r of RECIPES.filter((x) => !x.joke)) {
     for (const ri of r.ingredients) {
       const ing = ingredient(ri.id);
       const base = toBase(ing, ri.qty, ri.unit)!;
@@ -42,7 +42,7 @@ test('sanity caps: no absurd amounts', () => {
 });
 
 test('calories match the ingredients', () => {
-  for (const r of RECIPES.filter((x) => x.id !== 'bloop')) {
+  for (const r of RECIPES.filter((x) => !x.joke)) {
     const kcal = r.ingredients.reduce((n, i) => { const g = ingredient(i.id); return n + toBase(g, i.qty, i.unit)! * g.kcalPerUnit; }, 0) / r.servings;
     assert.ok(Math.abs(kcal - r.caloriesPerServing) <= 10, `${r.id}: says ${r.caloriesPerServing}, ingredients say ${Math.round(kcal)}`);
   }
@@ -58,5 +58,13 @@ test('steps mention only meat that is in the recipe', () => {
   const words: Record<string, string[]> = { chicken: ['chicken'], beef: ['beef', 'steak'], shrimp: ['shrimp'], salmon: ['salmon'], turkey: ['turkey'], bacon: ['bacon'], tofu: ['tofu'] };
   for (const r of RECIPES) for (const [w, names] of Object.entries(words)) {
     if (new RegExp(`\\b${w}\\b`, 'i').test(r.steps.join(' '))) assert.ok(r.ingredients.some((i) => names.some((n) => ingredient(i.id).name.toLowerCase().includes(n)) || (w === 'chicken' && i.id === 'drumstick')), `${r.id} mentions ${w}`);
+  }
+});
+
+test('jokes: labelled, and even their calories add up', () => {
+  assert.deepEqual(RECIPES.filter((r) => r.joke).map((r) => r.id), ['bloop', 'hot-choco-best-edition', 'hot-spaghetti']);
+  for (const r of RECIPES.filter((x) => x.joke && x.id !== 'bloop')) {
+    const kcal = r.ingredients.reduce((n, i) => { const g = ingredient(i.id); return n + toBase(g, i.qty, i.unit)! * g.kcalPerUnit; }, 0) / r.servings;
+    assert.equal(Math.round(kcal), r.caloriesPerServing, r.id);
   }
 });

@@ -83,6 +83,8 @@ export interface Recipe {
   ingredients: RecipeIngredient[];
   advance: Advance[];
   steps: string[];
+  /** Not a real recipe. Gets a badge, and Pick for Me leaves it alone unless you allow it. */
+  joke?: true;
 }
 
 /** What a day's meal is. A missing slot is NIP: Nothing In Particular. */

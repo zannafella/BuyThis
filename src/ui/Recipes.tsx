@@ -19,6 +19,8 @@ const TAGS = ['quick', 'vegetarian', 'healthy', 'comfort', 'one-pot', 'sheet-pan
 const cuisineLabel = (c: Cuisine) => (c === 'mystery' ? 'Origin unknown' : c.split('-').map(tagLabel).join(' '));
 const styles = (r: Recipe) => [cuisineLabel(r.cuisine), ...r.tags.map(tagLabel)];
 
+const JokeBadge = () => <span class="badge joke">Not a real recipe</span>;
+
 export function Facts({ r, servings }: { r: Recipe; servings: number }) {
   return <span class="facts"><span>{duration(totalMinutes(r))}</span><span>{r.caloriesPerServing} cal</span><b>{priceLabel(r, servings)}</b></span>;
 }
@@ -96,7 +98,7 @@ export function Browse() {
             <article class={`card recipe${on ? ' on' : ''}`}>
               <button class="open" aria-label={`Open ${r.name}`} onClick={() => goRecipe(r.id)}>
                 <span class="tile" style={tile(r)}><Glyph r={r} size={44} /></span>
-                <span class="text"><strong>{r.name}</strong><span class="muted tiny">{styles(r).slice(0, 3).join(' · ')}</span><Facts r={r} servings={s.servings} /></span>
+                <span class="text"><strong>{r.name}</strong>{r.joke ? <JokeBadge /> : <span class="muted tiny">{styles(r).slice(0, 3).join(' · ')}</span>}<Facts r={r} servings={s.servings} /></span>
               </button>
               <button class={`add${on ? ' on' : ''}`} aria-pressed={on} aria-label={`${on ? 'Remove' : 'Add'} ${r.name} ${on ? 'from' : 'to'} ${MEAL_LABEL[meal].toLowerCase()}`} onClick={() => toggleRecipe(r.id, meal)}>
                 <Icon name={on ? 'check' : 'plus'} width={2.5} />
@@ -140,6 +142,7 @@ export function Detail({ route }: { route: Route }) {
           <div class="head">
             <h1>{r.name}</h1>
             <p class="muted">{styles(r).join(' · ')}</p>
+            {r.joke && <div class="note"><JokeBadge />It’s a joke. Please don’t actually make it.</div>}
             <dl class="stats">
               <div><dt>Time</dt><dd>{duration(totalMinutes(r))}</dd></div>
               <div><dt>Cal / serving</dt><dd>{r.caloriesPerServing}</dd></div>
@@ -167,7 +170,7 @@ export function Detail({ route }: { route: Route }) {
                   </li>
                 ))}
               </ul>
-            ) : <p class="muted">Nothing but a spoon.</p>}
+            ) : <p class="muted">Nothing but a {/\bknife\b/.test(r.steps.join(' ')) ? 'knife' : 'spoon'}.</p>}
           </section>
           <section class="steps">
             <h2>Instructions</h2>
@@ -191,7 +194,7 @@ function Step({ id, n, text }: { id: string; n: number; text: string }) {
   const done = !!ui.open[`step ${id}`];
   return (
     <li><button class={done ? 'done' : ''} aria-pressed={done} onClick={() => setUi({ open: { ...ui.open, [`step ${id}`]: !done } })}>
-      <span class="num">{done ? <Icon name="check" size={14} width={3} /> : n}</span><span>{text}</span>
+      <span class="num">{done ? <Icon name="check" size={14} width={3} /> : n}</span><span>{text.split('*').map((t, i) => (i % 2 ? <em key={i}>{t}</em> : t))}</span>
     </button></li>
   );
 }

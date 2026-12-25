@@ -198,6 +198,7 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - `eggplant`: Eggplant, each / lb, 142
 - `lemongrass`: Fresh lemongrass, stalk / tbsp, 5
 - `mint`: Fresh mint, cup, 10
+- `ghost-pepper`: Ghost peppers, each, 3
 
 **meat**
 
@@ -370,6 +371,10 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - `star-anise`: Whole star anise, each, 3
 - `rice-paper`: Rice paper wrappers, sheet, 35
 - `oyster-sauce`: Oyster sauce, tbsp / g, 9 (animal)
+- `marshmallow-fluff`: Marshmallow fluff, tbsp / g, 20
+- `rainbow-sprinkles`: Rainbow sprinkles (nonpareils), tbsp / g, 50
+- `dark-chocolate`: Dark chocolate, oz, 155
+- `white-chocolate`: White chocolate chips, oz, 153
 
 **frozen**
 
@@ -396,7 +401,7 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 
 ### Recipes we already have
 
-- **american** (47): Fluffy Pancakes; Cheesy Eggs & Toast; PB Banana Overnight Oats; Berry Yogurt Parfaits; Sausage Hash Skillet; Banana Oat Pancakes; Avocado Toast with Eggs; Ham & Cheese Egg Muffins; Bacon Egg Breakfast Sandwiches; Blueberry Baked Oatmeal; Berry Banana Smoothies; Biscuits & Sausage Gravy; Peanut Butter Granola Toast; Grilled Cheese & Tomato Soup; Turkey Club Wraps; Chicken Caesar Salad; Chili Dogs; Classic Hamburgers; Tuna Melts; Chicken Salad Sandwiches; Chicken Noodle Soup; BLTs; Baked Ham & Cheese Sandwiches; Meatloaf; Honey Garlic Salmon; Beef Chili; Sausage & Potato Sheet Pan; Pork Chops & Apples; Stovetop Mac & Cheese; BBQ Baked Drumsticks; Slow Cooker Pulled Pork; Beef Stew; Stuffed Peppers; Turkey Burgers & Fries; Sloppy Joes; Sweet Potato Black Bean Chili; Veggie Burgers & Sweet Potato Wedges; Steak & Crispy Potatoes; Honey Mustard Pork Tenderloin; Biscuit-Topped Chicken Pot Pie; Tuna Noodle Casserole; Chicken & Stuffing Bake; Roasted Veggie Quinoa Bowls; Buffalo Chicken Wraps; Cobb Salad; Philly-Style Cheesesteaks; Beans & Franks Skillet
+- **american** (48): Fluffy Pancakes; Cheesy Eggs & Toast; PB Banana Overnight Oats; Berry Yogurt Parfaits; Sausage Hash Skillet; Banana Oat Pancakes; Avocado Toast with Eggs; Ham & Cheese Egg Muffins; Bacon Egg Breakfast Sandwiches; Blueberry Baked Oatmeal; Berry Banana Smoothies; Biscuits & Sausage Gravy; Peanut Butter Granola Toast; Grilled Cheese & Tomato Soup; Turkey Club Wraps; Chicken Caesar Salad; Chili Dogs; Classic Hamburgers; Tuna Melts; Chicken Salad Sandwiches; Chicken Noodle Soup; BLTs; Baked Ham & Cheese Sandwiches; Meatloaf; Honey Garlic Salmon; Beef Chili; Sausage & Potato Sheet Pan; Pork Chops & Apples; Stovetop Mac & Cheese; BBQ Baked Drumsticks; Slow Cooker Pulled Pork; Beef Stew; Stuffed Peppers; Turkey Burgers & Fries; Sloppy Joes; Sweet Potato Black Bean Chili; Veggie Burgers & Sweet Potato Wedges; Steak & Crispy Potatoes; Honey Mustard Pork Tenderloin; Biscuit-Topped Chicken Pot Pie; Tuna Noodle Casserole; Chicken & Stuffing Bake; Roasted Veggie Quinoa Bowls; Buffalo Chicken Wraps; Cobb Salad; Philly-Style Cheesesteaks; Beans & Franks Skillet; Fairy Nut Bread
 - **mexican** (15): Breakfast Burritos; Potato & Egg Breakfast Tacos; Black Bean Quesadillas; Sheet Pan Nachos; Ground Beef Tacos; Sheet Pan Chicken Fajitas; Crispy Fish Stick Tacos; Chicken Enchiladas; Chicken Burrito Bowls; White Chicken Chili; Roasted Cauliflower Tacos; Smoky Black Bean Soup; Taco Salad; One-Pot Taco Pasta; Loaded Bean Tostadas
 - **european** (5): Cinnamon French Toast; Crispy Waffles; Beef Stroganoff; Lemon Butter White Fish; Shepherd's Pie
 - **mediterranean** (8): Shakshuka; Greek Salad Pitas; Lentil Soup; Lemony Chickpea Salad; Smashed Chickpea Wraps; Tomato White Bean Soup; Chicken Souvlaki Skewers; Greek Sheet Pan Chicken

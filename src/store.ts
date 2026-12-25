@@ -1,5 +1,5 @@
 import { useEffect, useReducer } from 'preact/hooks';
-import { GEAR, hasRecipe, INGREDIENTS, recipe } from './engine/catalog.ts';
+import { GEAR, hasRecipe, INGREDIENTS, recipe, RECIPES } from './engine/catalog.ts';
 import { addDays, dateKey, DOW, weekday, weekStart } from './engine/dates.ts';
 import { FULL_OUTPUT, listText } from './engine/exports.ts';
 import type { Extra, ListOutput } from './engine/exports.ts';
@@ -65,7 +65,7 @@ export function defaults(): State {
     output: { ...FULL_OUTPUT },
     pantry: Object.fromEntries(INGREDIENTS.filter((i) => i.stapleDefault).map((i) => [i.id, true])),
     owned: Object.fromEntries(GEAR.filter((g) => g.common).map((g) => [g.id, true])),
-    blocked: { bloop: true },
+    blocked: Object.fromEntries(RECIPES.filter((r) => r.joke).map((r) => [r.id, true])),
     reminders: { times: { breakfast: 450, lunch: 750, dinner: 1080 }, cook: true, buffer: 10, advance: true, nip: false, shop: { on: false, weekday: 6, time: 600 } },
     snoozed: [],
     units: 'us',
@@ -101,6 +101,8 @@ export function sanitize(raw: unknown): State {
     }
   }
   for (const m of MEALS) s.tray[m] = s.tray[m].filter((id) => typeof id === 'string' && hasRecipe(id));
+  // Jokes added since this was saved. Someone who allowed one has it down as false.
+  for (const r of RECIPES) if (r.joke) s.blocked[r.id] ??= true;
   s.extras = s.extras.filter((e) => isObject(e) && typeof e.name === 'string').map((e) => ({ ...e, price: Number(e.price) || 0 }));
   s.nextExtra = Math.max(s.nextExtra, ...s.extras.map((e) => e.id + 1));
   if (!MEALS.some((m) => s.meals[m])) s.meals.dinner = true;

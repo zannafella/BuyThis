@@ -21,3 +21,8 @@ test('data saved before a setting existed gets its default', () => {
   assert.equal(sanitize({ output: { have: false } }).output.have, false);
   assert.equal(sanitize({ output: { have: false } }).output.total, true);
 });
+
+test('Pick for Me leaves jokes alone, also ones newer than the save, unless allowed', () => {
+  assert.deepEqual(sanitize({ blocked: { bloop: false, meatloaf: true } }).blocked, { bloop: false, meatloaf: true, 'hot-choco-best-edition': true, 'hot-spaghetti': true });
+  assert.equal(sanitize(null).blocked.bloop, true);
+});

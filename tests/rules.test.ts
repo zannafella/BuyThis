@@ -20,7 +20,7 @@ const fails = (change: object, re: RegExp) => assert.match(dish(change).errors.j
 const food = (change: object, re: RegExp) => assert.match(checkIngredient({ ...example.ingredients[0], ...change }, cat).errors.join('\n'), re);
 
 test('every shipped recipe passes the rules for new ones', () => {
-  for (const r of RECIPES.filter((x) => x.id !== 'bloop')) assert.deepEqual(checkRecipe(r, { recipes: RECIPES.filter((x) => x !== r), ingredients: INGREDIENTS, gear: GEAR }).errors, [], r.id);
+  for (const r of RECIPES.filter((x) => !x.joke)) assert.deepEqual(checkRecipe(r, { recipes: RECIPES.filter((x) => x !== r), ingredients: INGREDIENTS, gear: GEAR }).errors, [], r.id);
 });
 
 test('the example in the mission passes, with calories and tags worked out', () => {
