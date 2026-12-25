@@ -194,6 +194,8 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - `parsley`: Parsley, cup, 20
 - `basil`: Fresh basil, cup, 5
 - `tofu`: Firm tofu, oz, 23
+- `kimchi`: Napa cabbage kimchi, cup / g, 23 (animal)
+- `eggplant`: Eggplant, each / lb, 142
 
 **meat**
 
@@ -216,6 +218,7 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - `hot-dog`: Hot dogs, each, 150 (animal)
 - `salmon`: Salmon fillets, lb, 900 (animal)
 - `white-fish`: Tilapia or cod fillets, lb, 435 (animal)
+- `ground-pork`: Ground pork, lb, 1193 (animal)
 
 **dairy**
 
@@ -340,6 +343,15 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - `red-pepper-flake`: Red pepper flakes, tsp, 6
 - `thyme`: Dried thyme, tsp, 3
 - `bay-leaf`: Bay leaves, each, 1
+- `gochujang`: Gochujang (Korean chili paste), tbsp / g, 40
+- `gochugaru`: Gochugaru (Korean chili flakes), tsp / g, 8
+- `glass-noodle`: Korean glass noodles, oz, 99
+- `sesame-seed`: Toasted sesame seeds, tbsp / g, 52
+- `wheat-noodle`: Chinese wheat noodles, oz, 101
+- `doubanjiang`: Chili bean sauce (doubanjiang), tbsp / g, 18
+- `black-vinegar`: Chinese black vinegar, tbsp / g, 6
+- `shaoxing-wine`: Shaoxing cooking wine, tbsp / g, 20
+- `sichuan-pepper`: Ground Sichuan peppercorn, tsp / g, 5
 
 **frozen**
 
@@ -370,9 +382,9 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - **mexican** (15): Breakfast Burritos; Potato & Egg Breakfast Tacos; Black Bean Quesadillas; Sheet Pan Nachos; Ground Beef Tacos; Sheet Pan Chicken Fajitas; Crispy Fish Stick Tacos; Chicken Enchiladas; Chicken Burrito Bowls; White Chicken Chili; Roasted Cauliflower Tacos; Smoky Black Bean Soup; Taco Salad; One-Pot Taco Pasta; Loaded Bean Tostadas
 - **european** (5): Cinnamon French Toast; Crispy Waffles; Beef Stroganoff; Lemon Butter White Fish; Shepherd's Pie
 - **mediterranean** (8): Shakshuka; Greek Salad Pitas; Lentil Soup; Lemony Chickpea Salad; Smashed Chickpea Wraps; Tomato White Bean Soup; Chicken Souvlaki Skewers; Greek Sheet Pan Chicken
-- **chinese** (8): Veggie Stir-Fry; Egg Fried Rice; Potsticker Soup; Beef & Broccoli; Cold Peanut Noodles; Pork & Cabbage Stir-Fry; Chicken Fried Rice; Sweet & Sour Chicken
+- **chinese** (20): Veggie Stir-Fry; Egg Fried Rice; Potsticker Soup; Beef & Broccoli; Cold Peanut Noodles; Pork & Cabbage Stir-Fry; Chicken Fried Rice; Sweet & Sour Chicken; Hong Kong Macaroni Soup with Ham & Egg; Pork & Ginger Congee; Dan Bing (Taiwanese Egg Crepes); Chinese Tomato Egg Noodle Soup; Hong Kong-Style Peanut Butter French Toast; Mapo Tofu; Weeknight Dan Dan Noodles; Kung Pao Chicken; Yu Xiang Eggplant with Garlic Sauce; Suan La Fen (Hot & Sour Glass Noodle Soup); Red-Braised Pork (Hong Shao Rou); Three Cup Chicken (San Bei Ji)
 - **japanese** (2): Actually Good Ramen; Teriyaki Chicken Bowls
 - **italian** (17): Minestrone; Pesto Caprese Sandwiches; Italian Pasta Salad; Chicken Parmesan; Spaghetti Bolognese; Classic Lasagna; Shrimp Scampi; Homemade Pepperoni Pizza; Pesto Naan Pizzas; Chicken Alfredo; Sausage Tortellini Soup; Crispy Gnocchi with Sausage; Baked Ziti; Spinach Ricotta Lasagna; Mushroom Risotto-ish Rice; Hot Italian Sausage Subs; Fresh Tomato Basil Pasta
 - **indian** (2): Weeknight Chicken Tikka Masala; Coconut Chickpea Curry
 - **thai** (2): Thai Red Curry Chicken; Easy Pad Thai
-- **korean** (1): Korean-Style Beef Bowls
+- **korean** (11): Korean-Style Beef Bowls; Kimchi Jjigae with Pork & Tofu; Gyeran Bap (Soy Butter Egg Rice); Gilgeori Toast (Korean Street Toast); Dakjuk (Korean Chicken Rice Porridge); Vegetable Bibimbap; Japchae with Mushrooms & Egg; Dakbokkeumtang (Spicy Braised Chicken); Jeyuk Bokkeum (Spicy Pork Stir-Fry); Shrimp Pajeon (Scallion Pancakes); Kimchi Fried Rice

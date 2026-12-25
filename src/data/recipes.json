@@ -9228,5 +9228,2359 @@
       "Wait.",
       "Keep waiting."
     ]
+  },
+  {
+    "id": "kimchi-jjigae",
+    "name": "Kimchi Jjigae with Pork & Tofu",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 45,
+    "caloriesPerServing": 580,
+    "cuisine": "korean",
+    "tags": [
+      "comfort",
+      "spicy",
+      "soup",
+      "one-pot"
+    ],
+    "hue": 2,
+    "glyph": "pot",
+    "sourceUrl": "https://beyondkimchee.com/kimchi-jjigae",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "saucepan"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "pork-shoulder",
+        "qty": 0.75,
+        "unit": "lb"
+      },
+      {
+        "id": "kimchi",
+        "qty": 3,
+        "unit": "cup"
+      },
+      {
+        "id": "tofu",
+        "qty": 14,
+        "unit": "oz"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "clove"
+      },
+      {
+        "id": "gochugaru",
+        "qty": 3,
+        "unit": "tsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 2,
+        "unit": "stalk"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the pork to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Start the rice. Slice the pork into thin bite-size pieces. Chop the kimchi and save every drop of juice from the jar. The older and more sour it is, the better.",
+      "Heat the oil in the pot over medium-high and brown the pork, about 6 minutes. Add the sliced onion and garlic for 1 minute.",
+      "Stir in the gochugaru, sugar and kimchi and fry for 3 minutes, until the kimchi starts to soften.",
+      "Add the kimchi juice, soy sauce and 2½ cups water. Bring to a boil, cover and simmer on low for 25 minutes, until the pork is tender.",
+      "Cube the tofu and slide it in. Simmer 5 minutes more, stirring as little as possible so the cubes hold together.",
+      "Scatter over the sliced green onion and serve bubbling hot with the rice."
+    ]
+  },
+  {
+    "id": "gyeran-bap",
+    "name": "Gyeran Bap (Soy Butter Egg Rice)",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 20,
+    "caloriesPerServing": 540,
+    "cuisine": "korean",
+    "tags": [
+      "comfort",
+      "skillet",
+      "vegetarian"
+    ],
+    "hue": 128,
+    "glyph": "egg",
+    "sourceUrl": "https://www.beyondkimchee.com/express-egg-rice",
+    "gear": [
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "egg",
+        "qty": 8,
+        "unit": "each"
+      },
+      {
+        "id": "butter",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sesame-oil",
+        "qty": 4,
+        "unit": "tsp"
+      },
+      {
+        "id": "sesame-seed",
+        "qty": 4,
+        "unit": "tsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 2,
+        "unit": "stalk"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Cook the rice. Leftover rice works too: reheat it until it steams all the way through.",
+      "Split the hot rice between 4 bowls and put ½ tbsp butter on each to melt.",
+      "Fry the eggs in the vegetable oil over medium-high heat, in two batches, for 2 to 3 minutes. The whites should be set and lacy at the edges. Flip them if you like firm yolks.",
+      "Put 2 eggs on each bowl. Drizzle with the soy sauce and sesame oil, then add the sliced green onion and sesame seeds.",
+      "Break up the eggs with a spoon and mix everything together before you eat."
+    ]
+  },
+  {
+    "id": "gilgeori-toast",
+    "name": "Gilgeori Toast (Korean Street Toast)",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "caloriesPerServing": 510,
+    "cuisine": "korean",
+    "tags": [
+      "handheld",
+      "skillet",
+      "vegetarian"
+    ],
+    "hue": 40,
+    "glyph": "sandwich",
+    "sourceUrl": "https://www.maangchi.com/recipe/street-toast",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "spatula"
+      },
+      {
+        "id": "grater"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 8,
+        "unit": "slice"
+      },
+      {
+        "id": "egg",
+        "qty": 6,
+        "unit": "each"
+      },
+      {
+        "id": "cabbage",
+        "qty": 4,
+        "unit": "cup"
+      },
+      {
+        "id": "carrot",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "green-onion",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "sliced-cheese",
+        "qty": 4,
+        "unit": "slice"
+      },
+      {
+        "id": "butter",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 4,
+        "unit": "tsp"
+      },
+      {
+        "id": "ketchup",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Finely shred the cabbage, grate the carrot and slice the green onion. Mix them with the eggs and a good pinch of salt and pepper.",
+      "Toast the bread in half the butter over medium heat, in batches, until golden on both sides. Set it aside.",
+      "Melt half of the butter that is left. Spoon in half the cabbage mix as two bread-sized rectangles, pushing the edges straight as they set.",
+      "Cook about 4 minutes a side, until browned and no runny egg is left in the middle. Lay a slice of cheese on each to melt. Make two more the same way.",
+      "Set each patty on a slice of toast. Sprinkle with 1 tsp sugar, squeeze on 1 tbsp ketchup and close with the second slice. Eat it hot."
+    ]
+  },
+  {
+    "id": "dakjuk",
+    "name": "Dakjuk (Korean Chicken Rice Porridge)",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 80,
+    "caloriesPerServing": 480,
+    "cuisine": "korean",
+    "tags": [
+      "comfort",
+      "make-ahead",
+      "one-pot",
+      "soup"
+    ],
+    "hue": 154,
+    "glyph": "bowl",
+    "sourceUrl": "https://mykoreankitchen.com/dakjuk-korean-chicken-porridge/",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "colander"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "drumstick",
+        "qty": 1.75,
+        "unit": "lb"
+      },
+      {
+        "id": "rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 6,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "carrot",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "sesame-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 2,
+        "unit": "stalk"
+      },
+      {
+        "id": "sesame-seed",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the drumsticks to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Put the drumsticks in a pot with 8 cups water, the halved onion, garlic and sliced ginger. Bring to a boil, then simmer 30 minutes. Rinse the rice and leave it to soak in cold water meanwhile.",
+      "Lift out the chicken. It is done at 165°F, when the meat slips off the bone. Strain the broth and top it up with water to about 7 cups.",
+      "Shred the meat and throw out the skin and bones. Drain the rice.",
+      "Stir the rice in half the sesame oil in the empty pot over medium heat for 2 minutes. Pour in the broth and bring it to a boil.",
+      "Simmer on low for 25 to 30 minutes, stirring often so it doesn't stick, until the grains are very soft and the porridge is creamy.",
+      "Stir in the finely diced carrot and the chicken and cook 5 minutes. Season with the soy sauce, salt, pepper and the rest of the sesame oil.",
+      "Top with the sliced green onion and sesame seeds. It thickens as it stands, so loosen leftovers with a splash of water."
+    ]
+  },
+  {
+    "id": "vegetable-bibimbap",
+    "name": "Vegetable Bibimbap",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 25,
+    "caloriesPerServing": 610,
+    "cuisine": "korean",
+    "tags": [
+      "healthy",
+      "spicy",
+      "skillet",
+      "vegetarian"
+    ],
+    "hue": 310,
+    "glyph": "rice",
+    "sourceUrl": "https://www.loveandlemons.com/bibimbap-recipe/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "spinach",
+        "qty": 10,
+        "unit": "oz"
+      },
+      {
+        "id": "carrot",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "zucchini",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "mushroom",
+        "qty": 8,
+        "unit": "oz"
+      },
+      {
+        "id": "cucumber",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "egg",
+        "qty": 4,
+        "unit": "each"
+      },
+      {
+        "id": "gochujang",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "honey",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "rice-vinegar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 2,
+        "unit": "clove"
+      },
+      {
+        "id": "sesame-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sesame-seed",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Start the rice. For the sauce, stir together the gochujang, honey, rice vinegar, half the sesame oil and 1 tbsp water.",
+      "Cut the carrots and zucchini into matchsticks. Slice the mushrooms and cucumber thin, and salt the cucumber lightly.",
+      "Use a little vegetable oil for each and cook over medium-high heat, one kind at a time: carrots 2 minutes, zucchini 2 minutes, then mushrooms with half the soy sauce for 5 minutes.",
+      "Wilt the spinach with the minced garlic for 1 minute. Press out the water, then dress it with the rest of the soy sauce and sesame oil.",
+      "Fry the eggs in the last of the oil until the whites are set and the yolks are as firm as you like.",
+      "Fill 4 bowls with rice and set the vegetables on top in separate piles. Add an egg, sesame seeds and a big spoonful of sauce, then mix it all up to eat."
+    ]
+  },
+  {
+    "id": "mushroom-japchae",
+    "name": "Japchae with Mushrooms & Egg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 25,
+    "caloriesPerServing": 480,
+    "cuisine": "korean",
+    "tags": [
+      "noodles",
+      "make-ahead",
+      "skillet",
+      "vegetarian"
+    ],
+    "hue": 181,
+    "glyph": "pasta",
+    "sourceUrl": "https://www.tastingtable.com/1505427/mushroom-and-veggie-japchae-recipe",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "colander"
+      },
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "bowl"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "glass-noodle",
+        "qty": 8,
+        "unit": "oz"
+      },
+      {
+        "id": "mushroom",
+        "qty": 8,
+        "unit": "oz"
+      },
+      {
+        "id": "spinach",
+        "qty": 6,
+        "unit": "oz"
+      },
+      {
+        "id": "carrot",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "bell-pepper",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "clove"
+      },
+      {
+        "id": "egg",
+        "qty": 3,
+        "unit": "each"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "brown-sugar",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sesame-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sesame-seed",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Boil the noodles for 6 to 8 minutes, until clear and chewy. Drain, rinse cold and snip them a few times with scissors. Toss with half the sesame oil.",
+      "Mix the soy sauce, brown sugar, minced garlic, a good pinch of pepper and the rest of the sesame oil.",
+      "Beat the eggs with a pinch of salt. Cook them as a thin sheet in a little of the vegetable oil until fully set, then roll it up and slice into ribbons.",
+      "Cook the sliced onion, bell pepper and matchstick carrots in the rest of the oil over medium-high heat for 4 minutes. Add the sliced mushrooms for 4 more.",
+      "Add the spinach and stir until it just wilts.",
+      "Add the noodles and sauce and toss over the heat for 2 to 3 minutes, until the noodles drink it up. Top with the egg and sesame seeds. Good hot or cold."
+    ]
+  },
+  {
+    "id": "dakbokkeumtang",
+    "name": "Dakbokkeumtang (Spicy Braised Chicken)",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 50,
+    "caloriesPerServing": 690,
+    "cuisine": "korean",
+    "tags": [
+      "spicy",
+      "comfort",
+      "hearty",
+      "one-pot"
+    ],
+    "hue": 40,
+    "glyph": "drumstick",
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/dakdoritang-11624639",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "dutch-oven",
+        "optional": true
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "tongs"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "drumstick",
+        "qty": 2.5,
+        "unit": "lb"
+      },
+      {
+        "id": "baby-potato",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "id": "carrot",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "gochujang",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "gochugaru",
+        "qty": 6,
+        "unit": "tsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 5,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "rice",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the drumsticks to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Mix the gochujang, gochugaru, soy sauce, sugar, minced garlic and grated ginger in a bowl.",
+      "Heat the oil in a big heavy pot over medium-high heat and brown the drumsticks on all sides, about 8 minutes.",
+      "Add the sauce, 2 cups water, the halved potatoes, the carrots in thick chunks and the onion in wedges. Bring to a simmer.",
+      "Cover and cook over medium-low heat for 25 minutes, turning the chicken once. Start the rice.",
+      "Take off the lid and let it bubble for 10 minutes. It is ready when the sauce coats a spoon, the potatoes are soft and the thickest drumstick reads 165°F next to the bone.",
+      "Stir in the sliced green onion and serve over the rice."
+    ]
+  },
+  {
+    "id": "jeyuk-bokkeum",
+    "name": "Jeyuk Bokkeum (Spicy Pork Stir-Fry)",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 20,
+    "caloriesPerServing": 710,
+    "cuisine": "korean",
+    "tags": [
+      "spicy",
+      "skillet"
+    ],
+    "hue": 87,
+    "glyph": "pan",
+    "sourceUrl": "https://christieathome.com/blog/jeyuk-bokkeum-korean-spicy-pork/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "pork-shoulder",
+        "qty": 1.25,
+        "unit": "lb"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "cabbage",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "id": "carrot",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "green-onion",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "gochujang",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "gochugaru",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "brown-sugar",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sesame-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sesame-seed",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the pork to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Start the rice. Slice the pork across the grain as thin as you can. It is easiest while the middle is still a little frozen.",
+      "Mix the gochujang, gochugaru, soy sauce, brown sugar, sesame oil, minced garlic and ginger. Coat the pork and keep it in the fridge while you slice the onion, cabbage and carrot.",
+      "Get the vegetable oil hot in a large skillet. Fry the pork over medium-high heat in two batches, 4 to 5 minutes each, until browned at the edges and no longer pink.",
+      "Put all the pork back in with the onion, cabbage and carrot. Stir-fry 4 to 5 minutes, until the vegetables are just soft and the sauce clings.",
+      "Toss in the sliced green onion and sesame seeds and serve over the rice."
+    ]
+  },
+  {
+    "id": "shrimp-pajeon",
+    "name": "Shrimp Pajeon (Scallion Pancakes)",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 25,
+    "caloriesPerServing": 490,
+    "cuisine": "korean",
+    "tags": [
+      "seafood",
+      "skillet"
+    ],
+    "hue": 321,
+    "glyph": "pancake",
+    "sourceUrl": "https://www.justonecookbook.com/korean-pancake/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "whisk"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "green-onion",
+        "qty": 14,
+        "unit": "stalk"
+      },
+      {
+        "id": "shrimp",
+        "qty": 0.75,
+        "unit": "lb"
+      },
+      {
+        "id": "flour",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cornstarch",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "egg",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "rice-vinegar",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "gochugaru",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "sesame-seed",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the shrimp to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "For the dip, mix the soy sauce, rice vinegar, sugar, gochugaru and sesame seeds with 1 tbsp water.",
+      "Whisk the flour, cornstarch and a big pinch of salt with 1½ cups ice-cold water. Stop once it is smooth. The batter should run off the whisk.",
+      "Cut the green onions to fit your pan. Halve the shrimp lengthwise and pat them dry. Beat the eggs.",
+      "Heat a quarter of the oil in a large skillet over medium-high heat. Lay in half the green onions and pour on half the batter, then half the shrimp and half the egg.",
+      "Cook 5 minutes, until crisp and golden underneath. Flip it, run another quarter of the oil around the edge and press down with the spatula.",
+      "Cook 4 to 5 minutes more, until the shrimp are pink and opaque and the egg is set. Make the second one the same way.",
+      "Cut into squares and eat right away, while it is crisp, with the dip."
+    ]
+  },
+  {
+    "id": "kimchi-fried-rice",
+    "name": "Kimchi Fried Rice",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 510,
+    "cuisine": "korean",
+    "tags": [
+      "spicy",
+      "one-pan",
+      "skillet"
+    ],
+    "hue": 130,
+    "glyph": "rice",
+    "sourceUrl": "https://www.maangchi.com/recipe/kimchi-bokkeumbap",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "kimchi",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "id": "egg",
+        "qty": 4,
+        "unit": "each"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "gochujang",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sesame-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 4,
+        "unit": "stalk"
+      },
+      {
+        "id": "sesame-seed",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "advance": [
+      {
+        "type": "prep",
+        "text": "Cook the rice, spread it out to cool fast, then chill it",
+        "hoursBefore": 12
+      }
+    ],
+    "steps": [
+      "Break up the cold cooked rice with your hands. Chop the kimchi and keep the juice.",
+      "Fry the diced onion in 2 tbsp of the vegetable oil over medium-high heat for 3 minutes. Add the kimchi and cook 4 minutes, until it starts to brown.",
+      "Stir in the gochujang and soy sauce, then the rice and ¼ cup of the kimchi juice. Toss for 5 minutes, until the rice is red all over and steaming hot.",
+      "Leave it alone for 2 minutes to crisp underneath. Stir in the sesame oil and sliced green onion, then divide between 4 bowls.",
+      "Fry the eggs in the same pan in the last of the oil, until the whites are set and the yolks are as firm as you like.",
+      "Top each bowl with an egg and the sesame seeds."
+    ]
+  },
+  {
+    "id": "hong-kong-macaroni-soup",
+    "name": "Hong Kong Macaroni Soup with Ham & Egg",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 20,
+    "caloriesPerServing": 470,
+    "cuisine": "chinese",
+    "tags": [
+      "comfort",
+      "soup"
+    ],
+    "hue": 311,
+    "glyph": "soup",
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/hong-kong-style-macaroni-soup-18224351",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "colander"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "macaroni",
+        "qty": 10,
+        "unit": "oz"
+      },
+      {
+        "id": "chicken-broth",
+        "qty": 7,
+        "unit": "cup"
+      },
+      {
+        "id": "frozen-pea",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "ham",
+        "qty": 6,
+        "unit": "oz"
+      },
+      {
+        "id": "egg",
+        "qty": 4,
+        "unit": "each"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sesame-oil",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 2,
+        "unit": "stalk"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Boil the macaroni in salted water for 3 minutes longer than the box says. Soft is right here, not al dente. Drain it.",
+      "Meanwhile bring the broth to a simmer in a second pot. Add the peas, the ham cut in strips and the sesame oil and cook 3 minutes. Season with salt and pepper.",
+      "Fry the eggs in the vegetable oil over medium heat for 3 to 4 minutes, until no clear egg white is left. Leave the yolks soft or cook them through.",
+      "Split the macaroni between 4 bowls and ladle over the broth, ham and peas. Top each with an egg and sliced green onion."
+    ]
+  },
+  {
+    "id": "pork-ginger-congee",
+    "name": "Pork & Ginger Congee",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 75,
+    "caloriesPerServing": 520,
+    "cuisine": "chinese",
+    "tags": [
+      "comfort",
+      "one-pot",
+      "make-ahead"
+    ],
+    "hue": 205,
+    "glyph": "bowl",
+    "sourceUrl": "https://www.corriecooks.com/ground-pork-congee/",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "ground-pork",
+        "qty": 0.75,
+        "unit": "lb"
+      },
+      {
+        "id": "chicken-broth",
+        "qty": 4,
+        "unit": "cup"
+      },
+      {
+        "id": "ginger",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cornstarch",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "sesame-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "peanut",
+        "qty": 0.33,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the ground pork to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Rinse the rice. Put it in a big pot with the broth, 5 cups water and half the ginger in thin slices. Bring to a boil.",
+      "Turn the heat to low, set the lid ajar and simmer 60 minutes. Scrape the bottom every 10 minutes or so. It is ready when the grains have burst and it looks creamy.",
+      "Mince the rest of the ginger. Mix it with the ground pork, cornstarch, half the soy sauce and a pinch of pepper, and keep it in the fridge until the rice is ready.",
+      "Drop small bits of the pork into the simmering congee, stirring so they stay apart. Cook 5 minutes, until no pink is left and the biggest piece reads 160°F.",
+      "Season with the rest of the soy sauce, the sesame oil and salt. Thin it with hot water if you like it looser.",
+      "Top with the sliced green onion, cilantro and chopped peanuts. Made the night before, it reheats well with a splash of water."
+    ]
+  },
+  {
+    "id": "dan-bing",
+    "name": "Dan Bing (Taiwanese Egg Crepes)",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "caloriesPerServing": 480,
+    "cuisine": "chinese",
+    "tags": [
+      "skillet",
+      "stovetop",
+      "vegetarian"
+    ],
+    "hue": 348,
+    "glyph": "wrap",
+    "sourceUrl": "https://www.wandercooks.com/dan-bing-tuna-egg-crepe/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "whisk"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "flour",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cornstarch",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "id": "egg",
+        "qty": 8,
+        "unit": "each"
+      },
+      {
+        "id": "green-onion",
+        "qty": 6,
+        "unit": "stalk"
+      },
+      {
+        "id": "sesame-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "hoisin",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Whisk the flour, cornstarch, a pinch of salt and 2¼ cups water until smooth and as thin as cream. Rest it for 10 minutes.",
+      "Beat the eggs with the sliced green onion and sesame oil. For the sauce, stir the soy sauce and hoisin together.",
+      "Set a medium nonstick skillet over medium heat and wipe it with a little vegetable oil. Pour in ⅓ cup batter, tilt to coat the pan and cook 1 to 2 minutes, until the top looks dry.",
+      "Pour on an eighth of the egg and spread it to the edges. When it is almost set, flip and cook 1 minute more, until no runny egg is left. Roll it up.",
+      "Make 7 more the same way. Oil the pan and stir the batter each time, because the starch sinks.",
+      "Cut the rolls into bite-size pieces, two rolls a person, and spoon the sauce over."
+    ]
+  },
+  {
+    "id": "tomato-egg-noodle-soup",
+    "name": "Chinese Tomato Egg Noodle Soup",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 550,
+    "cuisine": "chinese",
+    "tags": [
+      "comfort",
+      "noodles",
+      "soup",
+      "vegetarian"
+    ],
+    "hue": 98,
+    "glyph": "soup",
+    "sourceUrl": "https://redhousespice.com/tomato-egg-noodle-soup",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "colander"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "wheat-noodle",
+        "qty": 10,
+        "unit": "oz"
+      },
+      {
+        "id": "tomato",
+        "qty": 8,
+        "unit": "each"
+      },
+      {
+        "id": "egg",
+        "qty": 6,
+        "unit": "each"
+      },
+      {
+        "id": "vegetable-broth",
+        "qty": 4,
+        "unit": "cup"
+      },
+      {
+        "id": "tomato-paste",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "clove"
+      },
+      {
+        "id": "green-onion",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Dice the tomatoes and mince the garlic. Slice the green onion, keeping white and green apart. Beat the eggs with a pinch of salt.",
+      "Heat 3 tbsp of the oil in a pot over medium-high heat. Pour in the eggs and push them into big soft pieces for about 1 minute, until none of it is runny. Take them out.",
+      "Add the last of the oil with the garlic and onion whites and stir a few seconds. Add the tomatoes and tomato paste and cook 5 minutes, until they slump.",
+      "Add the broth, soy sauce and sugar and simmer 5 minutes. Boil the noodles in a second pot as the pack says, then drain.",
+      "Put the eggs back in the soup and taste for salt and pepper. Ladle it over the noodles and top with the onion greens."
+    ]
+  },
+  {
+    "id": "hong-kong-french-toast",
+    "name": "Hong Kong-Style Peanut Butter French Toast",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 580,
+    "cuisine": "chinese",
+    "tags": [
+      "comfort",
+      "skillet",
+      "vegetarian"
+    ],
+    "hue": 199,
+    "glyph": "sandwich",
+    "sourceUrl": "https://chinesecookingdemystified.substack.com/p/hong-kong-style-french-toast",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "whisk"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 8,
+        "unit": "slice"
+      },
+      {
+        "id": "peanut-butter",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "id": "egg",
+        "qty": 4,
+        "unit": "each"
+      },
+      {
+        "id": "milk",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "butter",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "honey",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Spread the peanut butter on 4 slices of bread, stopping just short of the edges. Close with the other 4 slices and pinch the rims shut. Cut off the crusts if you like.",
+      "Whisk the eggs, milk and a pinch of salt in a wide bowl.",
+      "Heat half the oil in a skillet over medium heat. Dip 2 sandwiches in the egg on all sides and let the extra drip off.",
+      "Fry 2 to 3 minutes a side, until deep golden with no wet egg showing, then stand them up to brown the edges. Do the other 2 in the rest of the oil.",
+      "Top each with ½ tbsp butter and 1 tbsp honey and eat it hot, while the outside is crisp."
+    ]
+  },
+  {
+    "id": "mapo-tofu",
+    "name": "Mapo Tofu",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "caloriesPerServing": 670,
+    "cuisine": "chinese",
+    "tags": [
+      "spicy",
+      "wok"
+    ],
+    "hue": 20,
+    "glyph": "bowl",
+    "sourceUrl": "https://norecipes.com/mapo-tofu/",
+    "gear": [
+      {
+        "id": "wok"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "tofu",
+        "qty": 28,
+        "unit": "oz"
+      },
+      {
+        "id": "ground-pork",
+        "qty": 0.5,
+        "unit": "lb"
+      },
+      {
+        "id": "doubanjiang",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sichuan-pepper",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "red-pepper-flake",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "chicken-broth",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "cornstarch",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 4,
+        "unit": "stalk"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the ground pork to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Start the rice. Cut the tofu into ¾-inch cubes and leave them in a bowl of very hot water while you cook. It warms them through and helps them hold together.",
+      "Fry the pork in the oil over medium-high heat, breaking it up small, for 5 to 6 minutes, until no pink is left and the edges crisp.",
+      "Turn the heat to medium. Stir in the chili bean sauce, minced garlic, ginger and pepper flakes for 1 minute, until the oil turns red.",
+      "Add the broth, soy sauce, sugar and drained tofu. Simmer 5 minutes, nudging the cubes around instead of stirring.",
+      "Mix the cornstarch with 2 tbsp water, pour it in and cook 1 minute, until the sauce thickens and clings.",
+      "Stir in half the Sichuan peppercorn. Serve over the rice with the green onion and the rest of the peppercorn on top."
+    ]
+  },
+  {
+    "id": "dan-dan-noodles",
+    "name": "Weeknight Dan Dan Noodles",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "caloriesPerServing": 720,
+    "cuisine": "chinese",
+    "tags": [
+      "spicy",
+      "noodles"
+    ],
+    "hue": 140,
+    "glyph": "pasta",
+    "sourceUrl": "https://thewoksoflife.com/dan-dan-noodles/",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "colander"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "wheat-noodle",
+        "qty": 12,
+        "unit": "oz"
+      },
+      {
+        "id": "ground-pork",
+        "qty": 0.5,
+        "unit": "lb"
+      },
+      {
+        "id": "spinach",
+        "qty": 6,
+        "unit": "oz"
+      },
+      {
+        "id": "peanut-butter",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black-vinegar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "hoisin",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "clove"
+      },
+      {
+        "id": "red-pepper-flake",
+        "qty": 3,
+        "unit": "tsp"
+      },
+      {
+        "id": "sichuan-pepper",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "cinnamon",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "peanut",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "green-onion",
+        "qty": 3,
+        "unit": "stalk"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the ground pork to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "For the chili oil, warm 3 tbsp of the vegetable oil until it shimmers and take it off the heat. Stir in the pepper flakes, Sichuan peppercorn and cinnamon and leave it 5 minutes.",
+      "Stir in the peanut butter, 3 tbsp of the soy sauce, the black vinegar, sugar and minced garlic. Split this sauce between 4 bowls.",
+      "Fry the pork in the last of the oil over medium-high heat for 6 minutes, breaking it up, until browned with no pink left. Add the hoisin and the rest of the soy sauce and cook until dry and dark.",
+      "Boil the noodles as the pack says and drop in the spinach right at the end to wilt. Save a cup of the water, then drain.",
+      "Loosen each bowl of sauce with 2 tbsp hot noodle water. Add the noodles and spinach, then the pork, chopped peanuts and sliced green onion. Toss well before eating."
+    ]
+  },
+  {
+    "id": "kung-pao-chicken",
+    "name": "Kung Pao Chicken",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 20,
+    "caloriesPerServing": 760,
+    "cuisine": "chinese",
+    "tags": [
+      "spicy",
+      "wok"
+    ],
+    "hue": 252,
+    "glyph": "rice",
+    "sourceUrl": "https://www.saveur.com/article/recipes/kong-bao-ji-ding",
+    "gear": [
+      {
+        "id": "wok"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "qty": 1.25,
+        "unit": "lb"
+      },
+      {
+        "id": "bell-pepper",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "peanut",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "green-onion",
+        "qty": 5,
+        "unit": "stalk"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "red-pepper-flake",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "sichuan-pepper",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "shaoxing-wine",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black-vinegar",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cornstarch",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sesame-oil",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the chicken to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Start the rice. Cut the chicken into ¾-inch cubes and toss with 1 tbsp of the soy sauce, 1 tbsp of the Shaoxing wine and half the cornstarch.",
+      "For the sauce, mix the rest of the soy sauce, wine and cornstarch with the black vinegar, sugar, sesame oil and ¼ cup water.",
+      "Stir-fry the chicken in 2 tbsp of the vegetable oil over high heat for 6 to 7 minutes, until browned and 165°F inside. Take it out.",
+      "Add the last of the oil and the diced bell peppers for 2 minutes. Turn on the fan, then add the minced garlic, ginger, pepper flakes and Sichuan peppercorn and stir a few seconds.",
+      "Return the chicken, pour in the sauce and stir 1 minute, until glossy. Toss in the peanuts and sliced green onion and serve over the rice."
+    ]
+  },
+  {
+    "id": "yu-xiang-eggplant",
+    "name": "Yu Xiang Eggplant with Garlic Sauce",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 25,
+    "caloriesPerServing": 560,
+    "cuisine": "chinese",
+    "tags": [
+      "spicy",
+      "skillet",
+      "vegetarian"
+    ],
+    "hue": 243,
+    "glyph": "rice",
+    "sourceUrl": "https://omnivorescookbook.com/sichuan-eggplant/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "colander"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "eggplant",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "doubanjiang",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 6,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black-vinegar",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "shaoxing-wine",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-broth",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cornstarch",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 4,
+        "unit": "stalk"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Start the rice. Cut the eggplant into thick sticks and soak them in salted water for 10 minutes. Drain, pat very dry and toss with 2 tbsp of the cornstarch.",
+      "Mix the soy sauce, black vinegar, sugar, Shaoxing wine, broth and the last of the cornstarch.",
+      "Heat 2 tbsp of the oil in a large skillet over medium-high. Sear half the eggplant for 6 to 7 minutes, turning it, until browned and soft all through. Do the rest in 2 tbsp more oil.",
+      "Take out the eggplant and turn the heat to medium. Stir the last of the oil with the chili bean sauce, minced garlic and ginger for 1 minute, until red and fragrant.",
+      "Pour in the sauce and let it bubble 1 minute, until thick. Fold in the eggplant and sliced green onion and serve over the rice."
+    ]
+  },
+  {
+    "id": "suan-la-fen",
+    "name": "Suan La Fen (Hot & Sour Glass Noodle Soup)",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 580,
+    "cuisine": "chinese",
+    "tags": [
+      "spicy",
+      "noodles",
+      "soup",
+      "vegetarian"
+    ],
+    "hue": 117,
+    "glyph": "soup",
+    "sourceUrl": "https://whattocooktoday.com/suan-la-fen.html",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "colander"
+      },
+      {
+        "id": "bowl"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "glass-noodle",
+        "qty": 10,
+        "unit": "oz"
+      },
+      {
+        "id": "vegetable-broth",
+        "qty": 6,
+        "unit": "cup"
+      },
+      {
+        "id": "spinach",
+        "qty": 5,
+        "unit": "oz"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black-vinegar",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 5,
+        "unit": "clove"
+      },
+      {
+        "id": "red-pepper-flake",
+        "qty": 3,
+        "unit": "tsp"
+      },
+      {
+        "id": "sichuan-pepper",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "sesame-seed",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "peanut",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "green-onion",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.5,
+        "unit": "cup"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Boil the noodles for 6 to 8 minutes, until clear and chewy. Drain and rinse them cold so they don't clump.",
+      "Put the minced garlic, pepper flakes, Sichuan peppercorn and sesame seeds in a heatproof bowl. Heat the oil until it shimmers and pour it over. It sizzles hard, so stand back.",
+      "Stir in the soy sauce, black vinegar and sugar, then split it between 4 big bowls.",
+      "Bring the broth to a boil in the empty pot and wilt the spinach in it. Drop in the noodles for 1 minute to heat through.",
+      "Ladle everything into the bowls and stir up the seasoning from the bottom. Top with the peanuts, sliced green onion and cilantro."
+    ]
+  },
+  {
+    "id": "red-braised-pork",
+    "name": "Red-Braised Pork (Hong Shao Rou)",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 100,
+    "caloriesPerServing": 790,
+    "cuisine": "chinese",
+    "tags": [
+      "comfort",
+      "weekend",
+      "make-ahead"
+    ],
+    "hue": 319,
+    "glyph": "pot",
+    "sourceUrl": "https://www.saveur.com/article/Recipes/Hong-Shao-Rou-/",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "dutch-oven",
+        "optional": true
+      },
+      {
+        "id": "saucepan"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "pork-shoulder",
+        "qty": 1.75,
+        "unit": "lb"
+      },
+      {
+        "id": "sugar",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "shaoxing-wine",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "ginger",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 4,
+        "unit": "stalk"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "broccoli",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the pork to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Cut the pork into 1¼-inch cubes and pat them dry. Slice the ginger and cut the green onions into long pieces.",
+      "Warm the oil and sugar in a heavy pot over medium-low heat for about 4 minutes, until the sugar melts and turns amber. Add the pork right away, minding the spatter, and brown it for 6 minutes.",
+      "Add the Shaoxing wine, soy sauce, ginger, green onion and 2 cups water and bring to a boil.",
+      "Cover and simmer on low for 70 minutes, stirring now and then, until the pork is tender and a fork slides in easily. Start the rice for the last 20 minutes.",
+      "Take off the lid, turn up the heat and boil 10 to 12 minutes, stirring often, until the sauce is thick and shiny. Meanwhile, lay the broccoli on top of the rice, cover and steam over low heat for 5 minutes.",
+      "Spoon the pork and its sauce over the rice with the broccoli on the side."
+    ]
+  },
+  {
+    "id": "three-cup-chicken",
+    "name": "Three Cup Chicken (San Bei Ji)",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "caloriesPerServing": 700,
+    "cuisine": "chinese",
+    "tags": [
+      "skillet"
+    ],
+    "hue": 359,
+    "glyph": "rice",
+    "sourceUrl": "https://redhousespice.com/three-cup-chicken/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "qty": 1.75,
+        "unit": "lb"
+      },
+      {
+        "id": "sesame-oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "shaoxing-wine",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "id": "brown-sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 12,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "red-pepper-flake",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 4,
+        "unit": "stalk"
+      },
+      {
+        "id": "basil",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the chicken to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Start the rice. Cut the chicken into 2-inch pieces. Peel the garlic and halve the big cloves. Slice the ginger into thin coins.",
+      "Warm 2 tbsp of the sesame oil in a large skillet over medium-low heat. Cook the ginger and garlic for 4 minutes, until golden at the edges. Keep it gentle, because sesame oil burns easily.",
+      "Turn the heat to medium-high, add the chicken and brown it for 5 minutes.",
+      "Add the soy sauce, Shaoxing wine, brown sugar and pepper flakes. Simmer without a lid for 10 to 12 minutes, turning the chicken, until it reads 165°F and the sauce is sticky.",
+      "Off the heat, stir in the last of the sesame oil, the green onion in short lengths and the basil, until it wilts. Serve over the rice."
+    ]
   }
 ]

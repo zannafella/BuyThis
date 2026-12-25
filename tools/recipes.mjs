@@ -1,6 +1,7 @@
 // Checks and merges recipe batches written to docs/RECIPE-MISSION.md.
 //   npm run recipes -- check [files]     says what is wrong, changes nothing
-//   npm run recipes -- merge [files]     adds the recipes that pass to src/data, leaves out the rest
+//   npm run recipes -- merge [files]     adds the recipes that pass to src/data, leaves out the rest,
+//                                       and moves finished files to recipes-inbox/added/
 //   npm run recipes -- mission           refreshes the catalog inside docs/RECIPE-MISSION.md
 // Without files it takes every .json in recipes-inbox/.
 import fs from 'node:fs';
@@ -80,12 +81,14 @@ function main([command, ...args]) {
   if (!files.length) { console.log('No batches: put .json files in recipes-inbox/'); return void (process.exitCode = 1); }
   const before = { recipes: cat.recipes.length, ingredients: cat.ingredients.length, gear: cat.gear.length };
   let bad = 0;
+  const done = [];
   for (const f of files) {
     console.log(`\n${path.basename(f)}`);
     let batch;
     try { batch = parseBatch(fs.readFileSync(f, 'utf8')); } catch (e) { bad++; console.log(`  FAIL  can't read it: ${e.message}`); continue; }
     const r = takeBatch(batch, cat, console.log);
     bad += r.bad;
+    if (!r.bad && path.dirname(path.resolve(f)) === inbox) done.push(f);
     console.log(`  ${r.ok} of ${batch.recipes.length} recipes pass${r.warned ? `, ${r.warned} with something to look at` : ''}`);
   }
   const plus = (k) => cat[k].length - before[k];
@@ -94,6 +97,9 @@ function main([command, ...args]) {
     const readme = at('README.md');
     fs.writeFileSync(readme, fs.readFileSync(readme, 'utf8').replace(/\*\*\d+ recipes\*\*/, `**${cat.recipes.length} recipes**`));
     writeMission(cat);
+    // Out of the way, or the next check calls them duplicates. Batches with something left out stay, to be fixed.
+    if (done.length) fs.mkdirSync(path.join(inbox, 'added'), { recursive: true });
+    for (const f of done) fs.renameSync(f, path.join(inbox, 'added', path.basename(f)));
   }
   console.log(`\n${command === 'merge' ? 'Added' : 'Would add'} ${plus('recipes')} recipes, ${plus('ingredients')} ingredients, ${plus('gear')} gear. ${bad ? `${bad} left out.` : ''}`);
   if (command === 'check' && bad) process.exitCode = 1;

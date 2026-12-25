@@ -183,5 +183,17 @@
 {"id":"parchment","name":"Parchment paper","aisle":"household","baseUnit":"sheet","kcalPerUnit":0,"buyAs":[{"label":"roll","qty":25,"price":3.8}],"scales":false,"consumable":true},
 {"id":"skewer","name":"Wooden skewers","aisle":"household","baseUnit":"each","kcalPerUnit":0,"buyAs":[{"label":"pack of 100","qty":100,"price":1.8}],"consumable":true},
 {"id":"bloop","name":"Essence of Bloop","aisle":"other","baseUnit":"vial","kcalPerUnit":40,"buyAs":[{"label":"vial","qty":1,"price":0}]},
-{"id":"the-void","name":"The Void","aisle":"other","baseUnit":"cup","kcalPerUnit":0,"buyAs":[{"label":"cup","qty":1,"price":0}]}
+{"id":"the-void","name":"The Void","aisle":"other","baseUnit":"cup","kcalPerUnit":0,"buyAs":[{"label":"cup","qty":1,"price":0}]},
+{"id":"kimchi","name":"Napa cabbage kimchi","aisle":"produce","baseUnit":"cup","conv":{"g":0.00667},"kcalPerUnit":23,"buyAs":[{"label":"16 oz jar","qty":3,"price":5.5}],"animal":"fish"},
+{"id":"gochujang","name":"Gochujang (Korean chili paste)","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.05},"kcalPerUnit":40,"buyAs":[{"label":"8.5 oz bottle","qty":12,"price":4},{"label":"17.6 oz tub","qty":25,"price":6}],"staple":true},
+{"id":"gochugaru","name":"Gochugaru (Korean chili flakes)","aisle":"pantry","baseUnit":"tsp","conv":{"g":0.4},"kcalPerUnit":8,"buyAs":[{"label":"8 oz bag","qty":90,"price":7}],"staple":true},
+{"id":"glass-noodle","name":"Korean glass noodles","aisle":"pantry","baseUnit":"oz","kcalPerUnit":99,"buyAs":[{"label":"3.5 oz pack","qty":3.5,"price":2.3},{"label":"12 oz bag","qty":12,"price":4.5}],"staple":true},
+{"id":"sesame-seed","name":"Toasted sesame seeds","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.1111},"kcalPerUnit":52,"buyAs":[{"label":"2.5 oz jar","qty":8,"price":2.5}],"staple":true},
+{"id":"ground-pork","name":"Ground pork","aisle":"meat","baseUnit":"lb","kcalPerUnit":1193,"buyAs":[{"label":"lb","qty":1,"price":4.5,"loose":true}],"animal":"meat"},
+{"id":"wheat-noodle","name":"Chinese wheat noodles","aisle":"pantry","baseUnit":"oz","kcalPerUnit":101,"buyAs":[{"label":"10 oz pack","qty":10,"price":2.5}],"staple":true},
+{"id":"eggplant","name":"Eggplant","aisle":"produce","baseUnit":"each","conv":{"lb":0.8},"kcalPerUnit":142,"buyAs":[{"label":"each","qty":1,"price":1.9,"loose":true}]},
+{"id":"doubanjiang","name":"Chili bean sauce (doubanjiang)","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0556},"kcalPerUnit":18,"buyAs":[{"label":"8 oz jar","qty":12.5,"price":3.5}],"staple":true},
+{"id":"black-vinegar","name":"Chinese black vinegar","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0667},"kcalPerUnit":6,"buyAs":[{"label":"18.6 oz bottle","qty":37,"price":4}],"staple":true},
+{"id":"shaoxing-wine","name":"Shaoxing cooking wine","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0685},"kcalPerUnit":20,"buyAs":[{"label":"17 oz bottle","qty":34,"price":4}],"staple":true},
+{"id":"sichuan-pepper","name":"Ground Sichuan peppercorn","aisle":"pantry","baseUnit":"tsp","conv":{"g":0.5},"kcalPerUnit":5,"buyAs":[{"label":"2 oz jar","qty":28,"price":5}],"staple":true}
 ]
