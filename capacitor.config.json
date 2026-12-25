@@ -3,5 +3,5 @@
   "appName": "BuyThis",
   "webDir": "dist",
   "backgroundColor": "#F7F5F0",
-  "plugins": { "LocalNotifications": { "smallIcon": "ic_stat_buythis", "iconColor": "#C2410C" } }
+  "plugins": { "LocalNotifications": { "smallIcon": "ic_stat_buythis", "iconColor": "#1C39BB" } }
 }

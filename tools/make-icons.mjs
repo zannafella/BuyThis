@@ -10,7 +10,7 @@ const root = path.resolve(import.meta.dirname, '..');
 const chrome = process.env.CHROME ?? 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const mark = fs.readFileSync(path.join(root, 'src/art/mark.svg'), 'utf8');
 // 71% wide keeps the whole mark inside the circle that round and maskable icons are cut to.
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="#C2410C"/>${mark.replace('<svg ', '<svg x="74" y="152" width="364" height="208.7" color="#fff" ')}</svg>`;
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="#1C39BB"/>${mark.replace('<svg ', '<svg x="74" y="152" width="364" height="208.7" color="#fff" ')}</svg>`;
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'buythis-icons-'));
 
 const jobs = [];

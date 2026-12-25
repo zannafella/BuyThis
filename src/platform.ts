@@ -45,7 +45,7 @@ async function scheduleApp(reminders: Reminder[]) {
   if (!next.length) return;
   await LocalNotifications.schedule({
     notifications: next.map((r) => ({
-      id: r.id, title: r.title, body: r.body, channelId: CHANNEL, smallIcon: 'ic_stat_buythis', iconColor: '#C2410C',
+      id: r.id, title: r.title, body: r.body, channelId: CHANNEL, smallIcon: 'ic_stat_buythis', iconColor: '#1C39BB',
       actionTypeId: r.kind === 'cook' ? 'COOK' : undefined, extra: extraOf(r), schedule: { at: r.at, allowWhileIdle: true },
     })),
   });

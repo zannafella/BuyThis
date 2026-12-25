@@ -16,10 +16,10 @@ if (Test-Path $link) {
 $node = Get-Command node.exe -ErrorAction SilentlyContinue | Select-Object -First 1
 if (-not $node) { "`n  BuyThis needs Node.js: https://nodejs.org`n"; return }
 $s = (New-Object -ComObject WScript.Shell).CreateShortcut($link)
-$s.TargetPath = $node.Source
-$s.Arguments = "`"$server`" --background --port 8080"
+# conhost --headless: starting Node directly would show a window for a moment.
+$s.TargetPath = "$env:SystemRoot\System32\conhost.exe"
+$s.Arguments = "--headless `"$($node.Source)`" `"$server`" --background --port 8080"
 $s.WorkingDirectory = Split-Path $PSScriptRoot
-$s.WindowStyle = 7  # minimized: Node opens a window for a moment before the server moves to the background
 $s.Description = 'BuyThis server'
 $s.Save()
 Invoke-Item $link
