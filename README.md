@@ -2,7 +2,7 @@
 
 Pick your meals. Get one grocery list. Get pinged when it's time to cook.
 
-By ZannaFella. Runs as a website you host yourself and as an Android app, from the same code. No account, no ads, and the Android app works offline.
+Runs as a website you host yourself and as an Android app, from the same code. No account, no ads, and the Android app works offline.
 
 - **173 recipes** with scaled ingredients, gear, steps, and calories and prices worked out from the ingredients
 - **An honest week:** recipes, leftovers (which cook extra the meal before), eating out, or NIP: Nothing In Particular
