@@ -352,6 +352,11 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - `black-vinegar`: Chinese black vinegar, tbsp / g, 6
 - `shaoxing-wine`: Shaoxing cooking wine, tbsp / g, 20
 - `sichuan-pepper`: Ground Sichuan peppercorn, tsp / g, 5
+- `dashi`: Instant dashi powder, tsp / g, 7 (animal)
+- `mirin`: Mirin, tbsp / g, 43
+- `miso`: White miso paste, tbsp / g, 34
+- `nori`: Roasted nori sheets, sheet / g, 8
+- `sushi-rice`: Sushi rice, cup / g, 716
 
 **frozen**
 
@@ -383,7 +388,7 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - **european** (5): Cinnamon French Toast; Crispy Waffles; Beef Stroganoff; Lemon Butter White Fish; Shepherd's Pie
 - **mediterranean** (8): Shakshuka; Greek Salad Pitas; Lentil Soup; Lemony Chickpea Salad; Smashed Chickpea Wraps; Tomato White Bean Soup; Chicken Souvlaki Skewers; Greek Sheet Pan Chicken
 - **chinese** (20): Veggie Stir-Fry; Egg Fried Rice; Potsticker Soup; Beef & Broccoli; Cold Peanut Noodles; Pork & Cabbage Stir-Fry; Chicken Fried Rice; Sweet & Sour Chicken; Hong Kong Macaroni Soup with Ham & Egg; Pork & Ginger Congee; Dan Bing (Taiwanese Egg Crepes); Chinese Tomato Egg Noodle Soup; Hong Kong-Style Peanut Butter French Toast; Mapo Tofu; Weeknight Dan Dan Noodles; Kung Pao Chicken; Yu Xiang Eggplant with Garlic Sauce; Suan La Fen (Hot & Sour Glass Noodle Soup); Red-Braised Pork (Hong Shao Rou); Three Cup Chicken (San Bei Ji)
-- **japanese** (2): Actually Good Ramen; Teriyaki Chicken Bowls
+- **japanese** (14): Actually Good Ramen; Teriyaki Chicken Bowls; Salmon Ochazuke (Rice in Dashi Broth); Tamago Sando (Japanese Egg Sandwich); Tamagoyaki Breakfast with Miso Soup & Rice; Tuna Mayo Onigiri (Rice Balls); Okonomiyaki (Cabbage & Bacon Pancake); Oyakodon (Chicken & Egg Rice Bowl); Japanese Vegetable Curry Rice; Tonkatsu (Crispy Pork Cutlets); Weeknight Yakisoba with Pork & Cabbage; Nikujaga (Japanese Beef & Potato Stew); Hiyashi Chuka (Cold Ramen Salad); Mushroom Wafu Pasta with Soy Butter
 - **italian** (17): Minestrone; Pesto Caprese Sandwiches; Italian Pasta Salad; Chicken Parmesan; Spaghetti Bolognese; Classic Lasagna; Shrimp Scampi; Homemade Pepperoni Pizza; Pesto Naan Pizzas; Chicken Alfredo; Sausage Tortellini Soup; Crispy Gnocchi with Sausage; Baked Ziti; Spinach Ricotta Lasagna; Mushroom Risotto-ish Rice; Hot Italian Sausage Subs; Fresh Tomato Basil Pasta
 - **indian** (2): Weeknight Chicken Tikka Masala; Coconut Chickpea Curry
 - **thai** (2): Thai Red Curry Chicken; Easy Pad Thai

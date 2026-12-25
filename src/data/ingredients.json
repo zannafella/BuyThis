@@ -195,5 +195,10 @@
 {"id":"doubanjiang","name":"Chili bean sauce (doubanjiang)","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0556},"kcalPerUnit":18,"buyAs":[{"label":"8 oz jar","qty":12.5,"price":3.5}],"staple":true},
 {"id":"black-vinegar","name":"Chinese black vinegar","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0667},"kcalPerUnit":6,"buyAs":[{"label":"18.6 oz bottle","qty":37,"price":4}],"staple":true},
 {"id":"shaoxing-wine","name":"Shaoxing cooking wine","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0685},"kcalPerUnit":20,"buyAs":[{"label":"17 oz bottle","qty":34,"price":4}],"staple":true},
-{"id":"sichuan-pepper","name":"Ground Sichuan peppercorn","aisle":"pantry","baseUnit":"tsp","conv":{"g":0.5},"kcalPerUnit":5,"buyAs":[{"label":"2 oz jar","qty":28,"price":5}],"staple":true}
+{"id":"sichuan-pepper","name":"Ground Sichuan peppercorn","aisle":"pantry","baseUnit":"tsp","conv":{"g":0.5},"kcalPerUnit":5,"buyAs":[{"label":"2 oz jar","qty":28,"price":5}],"staple":true},
+{"id":"dashi","name":"Instant dashi powder","aisle":"pantry","baseUnit":"tsp","conv":{"g":0.333},"kcalPerUnit":7,"buyAs":[{"label":"2.1 oz jar","qty":20,"price":4}],"staple":true,"animal":"fish"},
+{"id":"mirin","name":"Mirin","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0556},"kcalPerUnit":43,"buyAs":[{"label":"10 oz bottle","qty":20,"price":3.5}],"staple":true},
+{"id":"miso","name":"White miso paste","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0588},"kcalPerUnit":34,"buyAs":[{"label":"17.6 oz tub","qty":29,"price":5.5}],"staple":true},
+{"id":"nori","name":"Roasted nori sheets","aisle":"pantry","baseUnit":"sheet","conv":{"g":0.4},"kcalPerUnit":8,"buyAs":[{"label":"pack of 10","qty":10,"price":3}],"staple":true},
+{"id":"sushi-rice","name":"Sushi rice","aisle":"pantry","baseUnit":"cup","conv":{"g":0.005},"kcalPerUnit":716,"buyAs":[{"label":"2 lb bag","qty":4.5,"price":4}],"staple":true}
 ]

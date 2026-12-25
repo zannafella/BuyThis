@@ -102,10 +102,17 @@ export const kcalOf = (r: Pick<Recipe, 'ingredients' | 'servings'>, get: (id: st
 const costOf = (r: Pick<Recipe, 'ingredients' | 'servings'>, get: (id: string) => Ingredient) =>
   r.ingredients.reduce((n, i) => n + (get(i.id).toTaste ? 0 : (toBase(get(i.id), i.qty, i.unit) ?? 0) * Math.min(...get(i.id).buyAs.map((p) => p.price / p.qty))), 0) / r.servings;
 
+const NUMBERS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
+const COUNT = `\\d+(?:\\.\\d+)?|half an|an?|${NUMBERS.slice(1).join('|')}`;
+const amount = (s: string) => { const w = s.toLowerCase(); return w === 'half an' ? 0.5 : /^an?$/.test(w) ? 1 : NUMBERS.includes(w) ? NUMBERS.indexOf(w) : Number(w); };
+/** "Don't leave them out longer than 2 hours" and "eat within 2 hours" are limits, not cooking. */
+const LIMIT = /(?:\b(?:not|never|no|cannot)\b|n['’]t\b)[^.!?]*\b(?:longer|more) than\s*$|\b(?:no (?:longer|more) than|within)\s*$/i;
 /** The longest time a step asks for, in minutes, taking the low end of "20 to 25 minutes". */
-function longestWait(steps: string[]): number {
+export function longestWait(steps: string[]): number {
   let most = 0;
-  for (const m of steps.join(' ').matchAll(/(\d+(?:\.\d+)?)(?:\s*(?:to|-|–)\s*\d+(?:\.\d+)?)?\s*(hours?|hrs?|minutes?|mins?)\b/gi)) most = Math.max(most, Number(m[1]) * (/^h/i.test(m[2]) ? 60 : 1));
+  for (const s of steps) for (const m of s.matchAll(new RegExp(`\\b(${COUNT})(?:\\s*(?:to|or|-|–)\\s*(?:${COUNT}))?\\s*(hours?|hrs?|minutes?|mins?)\\b`, 'gi'))) {
+    if (!LIMIT.test(s.slice(0, m.index))) most = Math.max(most, amount(m[1]) * (/^h/i.test(m[2]) ? 60 : 1));
+  }
   return most;
 }
 const MENTIONS: [RegExp, RegExp][] = ['chicken', 'pork', 'lamb', 'turkey', 'shrimp', 'salmon', 'tofu', 'bacon', 'duck', 'crab'].map((w) => [new RegExp(`\\b${w}\\b`, 'i'), new RegExp(w, 'i')]);

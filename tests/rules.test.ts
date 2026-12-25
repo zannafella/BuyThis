@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { GEAR, INGREDIENTS, RECIPES } from '../src/engine/catalog.ts';
-import { checkIngredient, checkRecipe, GLYPH_IDS, similarity, TAG_IDS } from '../src/engine/rules.ts';
+import { checkIngredient, checkRecipe, GLYPH_IDS, longestWait, similarity, TAG_IDS } from '../src/engine/rules.ts';
 import type { Catalog } from '../src/engine/rules.ts';
 import { CUISINES } from '../src/engine/types.ts';
 
@@ -75,4 +75,20 @@ test('similar names', () => {
   assert.equal(similarity('Pad Thaí', 'Easy Pad Thai'), 1);
   assert.equal(similarity('Tomatoes', 'tomato'), 1);
   assert.ok(similarity('Chicken Adobo', 'Chicken Alfredo') < 0.6);
+});
+
+test('times in steps: cooking counts, limits do not', () => {
+  const wait = (s: string, n: number) => assert.equal(longestWait([s]), n, s);
+  wait('Simmer for 2 hours.', 120);
+  wait('Simmer for two hours.', 120);
+  wait('Simmer half an hour, then rest a minute.', 30);
+  wait('Bake 20 to 25 minutes.', 20);
+  wait('Let it cook for an hour.', 60);
+  wait('Simmer for more than 2 hours.', 120);
+  wait("Don't leave them out longer than 2 hours.", 0);
+  wait('Don’t leave them out for more than two hours.', 0);
+  wait('Never keep it warm longer than 2 hours. Chill it for 30 minutes.', 30);
+  wait('Eat within 2 hours.', 0);
+  wait("Don't stir. Simmer for 2 hours.", 120);
+  wait('Fry no more than 5 minutes.', 0);
 });

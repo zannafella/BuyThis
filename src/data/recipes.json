@@ -11582,5 +11582,1236 @@
       "Add the soy sauce, Shaoxing wine, brown sugar and pepper flakes. Simmer without a lid for 10 to 12 minutes, turning the chicken, until it reads 165°F and the sauce is sticky.",
       "Off the heat, stir in the last of the sesame oil, the green onion in short lengths and the basil, until it wilts. Serve over the rice."
     ]
+  },
+  {
+    "id": "salmon-ochazuke",
+    "name": "Salmon Ochazuke (Rice in Dashi Broth)",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "caloriesPerServing": 540,
+    "cuisine": "japanese",
+    "tags": [
+      "comfort",
+      "healthy",
+      "seafood",
+      "soup"
+    ],
+    "hue": 113,
+    "glyph": "bowl",
+    "sourceUrl": "https://sudachirecipes.com/salmon-ochazuke-recipe",
+    "gear": [
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "pot"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "salmon",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "dashi",
+        "qty": 5,
+        "unit": "tsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "nori",
+        "qty": 2,
+        "unit": "sheet"
+      },
+      {
+        "id": "green-onion",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "sesame-seed",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the salmon to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Start the rice in the saucepan. Pat the salmon dry, rub it with ½ tsp salt and leave it 10 minutes.",
+      "Dry the salmon again. Fry it in the oil in a skillet over medium heat for about 4 minutes a side, until it is opaque all through and flakes easily, 145°F.",
+      "Meanwhile bring 5 cups water to a simmer in a pot and stir in the dashi powder and soy sauce.",
+      "Break the salmon into big flakes and leave out any skin and bones. Cut the nori into thin strips and slice the green onion.",
+      "Fill 4 bowls with rice and top with the salmon, green onion and sesame seeds. Pour the hot broth around it just before eating and finish with the nori.",
+      "On a busy morning, start from leftover rice and salmon, both heated until steaming, and it takes 5 minutes."
+    ]
+  },
+  {
+    "id": "tamago-sando",
+    "name": "Tamago Sando (Japanese Egg Sandwich)",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "caloriesPerServing": 490,
+    "cuisine": "japanese",
+    "tags": [
+      "handheld",
+      "make-ahead",
+      "comfort",
+      "vegetarian"
+    ],
+    "hue": 191,
+    "glyph": "sandwich",
+    "sourceUrl": "https://www.hungryhuy.com/japanese-egg-sandwich/",
+    "gear": [
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "egg",
+        "qty": 8,
+        "unit": "each"
+      },
+      {
+        "id": "mayo",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "id": "milk",
+        "qty": 4,
+        "unit": "tsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "bread",
+        "qty": 8,
+        "unit": "slice"
+      },
+      {
+        "id": "butter",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Lower the eggs into boiling water and cook 11 minutes, until the yolks are just firm. Cool them in cold water and peel.",
+      "Mash the eggs with a fork, leaving some small lumps. Stir in the mayonnaise, milk, sugar and a good pinch of salt and pepper until creamy.",
+      "Butter the bread thinly, so the filling doesn't soak in. Heap the egg on 4 slices, highest in the middle, and close with the other 4.",
+      "Set a plate on top for 5 minutes to settle them. Cut off the crusts and slice each sandwich in half. Keep them in the fridge if they are for later."
+    ]
+  },
+  {
+    "id": "tamagoyaki-breakfast",
+    "name": "Tamagoyaki Breakfast with Miso Soup & Rice",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 35,
+    "caloriesPerServing": 580,
+    "cuisine": "japanese",
+    "tags": [
+      "healthy",
+      "comfort",
+      "weekend"
+    ],
+    "hue": 165,
+    "glyph": "egg",
+    "sourceUrl": "https://justonecookbook.com/tamagoyaki-japanese-rolled-omelette",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "pot"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "spatula"
+      },
+      {
+        "id": "ladle"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "egg",
+        "qty": 8,
+        "unit": "each"
+      },
+      {
+        "id": "dashi",
+        "qty": 4,
+        "unit": "tsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 4,
+        "unit": "tsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "mirin",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "miso",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "tofu",
+        "qty": 7,
+        "unit": "oz"
+      },
+      {
+        "id": "green-onion",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "nori",
+        "qty": 2,
+        "unit": "sheet"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Start the rice in the saucepan. Bring 4½ cups water to a simmer in a pot and stir in the dashi powder. Scoop out ½ cup of this broth to cool.",
+      "Beat the eggs with the cooled broth, sugar, soy sauce and mirin. This makes two rolls.",
+      "Wipe a 9-inch nonstick skillet with vegetable oil over medium heat. Pour in a thin layer of egg. When it is set underneath and barely wet on top, roll it to one side.",
+      "Oil the pan again and pour in more egg, lifting the roll so it runs under. Roll again. Go on until half the egg is used and the roll is firm with no runny egg. Make the second roll.",
+      "Rest the rolls 5 minutes, then slice. Meanwhile warm the tofu, in small cubes, in the simmering broth for 2 minutes.",
+      "Take the pot off the heat. Stir the miso smooth with a ladle of the broth, then stir it in and don't boil it again. Add the sliced green onion.",
+      "Serve the egg slices with bowls of rice, the soup, and the nori cut into pieces for wrapping."
+    ]
+  },
+  {
+    "id": "tuna-mayo-onigiri",
+    "name": "Tuna Mayo Onigiri (Rice Balls)",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 35,
+    "caloriesPerServing": 560,
+    "cuisine": "japanese",
+    "tags": [
+      "handheld",
+      "seafood"
+    ],
+    "hue": 161,
+    "glyph": "rice",
+    "sourceUrl": "https://norecipes.com/tuna-mayo-onigiri/",
+    "gear": [
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "sushi-rice",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "id": "canned-tuna",
+        "qty": 2,
+        "unit": "can"
+      },
+      {
+        "id": "mayo",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "nori",
+        "qty": 3,
+        "unit": "sheet"
+      },
+      {
+        "id": "sesame-seed",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Rinse the sushi rice until the water is nearly clear. Bring it to a boil with 2¼ cups water, cover and cook on low for 15 minutes. Take it off the heat and leave the lid on for 10 minutes.",
+      "Drain the tuna well and mix it with the mayonnaise and soy sauce. Cut the nori into 12 strips.",
+      "When the rice is still warm but comfortable to hold, wet your hands and rub them with a pinch of salt. Take ½ cup rice, press a dent in it and add a heaped tablespoon of tuna.",
+      "Close the rice over the tuna and press it into a ball or triangle. It should hold together without being squashed. Make 12, three a person.",
+      "Dip the edges in the sesame seeds. Wrap each in a strip of nori right before eating, so it stays crisp.",
+      "Don't leave them out longer than 2 hours. For a packed lunch, keep them cold with an ice pack."
+    ]
+  },
+  {
+    "id": "okonomiyaki",
+    "name": "Okonomiyaki (Cabbage & Bacon Pancake)",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "caloriesPerServing": 630,
+    "cuisine": "japanese",
+    "tags": [
+      "comfort",
+      "skillet"
+    ],
+    "hue": 174,
+    "glyph": "pancake",
+    "sourceUrl": "https://japan.recipetineats.com/okonomiyaki-japanese-savoury-pancake/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "whisk"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "cabbage",
+        "qty": 6,
+        "unit": "cup"
+      },
+      {
+        "id": "flour",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "id": "egg",
+        "qty": 4,
+        "unit": "each"
+      },
+      {
+        "id": "dashi",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 4,
+        "unit": "stalk"
+      },
+      {
+        "id": "bacon",
+        "qty": 8,
+        "unit": "slice"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "ketchup",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "worcestershire",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "mayo",
+        "qty": 4,
+        "unit": "tbsp"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "For the sauce, mix the ketchup, Worcestershire sauce, soy sauce and sugar.",
+      "Stir the dashi powder into 1½ cups water in a big bowl. Whisk in the flour and eggs, then fold in the finely shredded cabbage and sliced green onion. It looks like too much cabbage. It isn't.",
+      "Heat half the oil in a 10-inch nonstick skillet over medium heat. Spread in half the mix, about ¾ inch thick, and lay 4 slices of bacon on top.",
+      "Cook 8 minutes, until browned underneath. Slide it onto a plate, turn the pan upside down over it and flip, so the bacon is underneath. Cook 8 minutes more, until the bacon is crisp and the middle is firm.",
+      "Make the second one with the rest of the oil, mix and bacon.",
+      "Cut into wedges, half a pancake each. Brush on the sauce and drizzle with the mayonnaise."
+    ]
+  },
+  {
+    "id": "oyakodon",
+    "name": "Oyakodon (Chicken & Egg Rice Bowl)",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "caloriesPerServing": 640,
+    "cuisine": "japanese",
+    "tags": [
+      "comfort",
+      "skillet"
+    ],
+    "hue": 328,
+    "glyph": "rice",
+    "sourceUrl": "https://uclahealth.org/simms-mann-center/recipes/japanese-chicken-and-egg-rice-bowl-oyakodon",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "qty": 1.25,
+        "unit": "lb"
+      },
+      {
+        "id": "egg",
+        "qty": 6,
+        "unit": "each"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "dashi",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "mirin",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the chicken to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Start the rice in the saucepan. Slice the onion thin and cut the chicken into 1-inch pieces. Beat the eggs lightly, leaving some streaks of white.",
+      "In a large skillet, stir the dashi powder, soy sauce, mirin and sugar into ¾ cup water and bring to a simmer over medium heat.",
+      "Add the onion and lay the chicken on top. Simmer 10 minutes, turning the chicken halfway, until the biggest piece reads 165°F.",
+      "Pour in two thirds of the egg in a slow circle, cover and cook 2 minutes. Add the rest and cook 1 to 2 minutes more, until no liquid egg is left.",
+      "Slide it over 4 bowls of rice with the sauce and top with the sliced green onion."
+    ]
+  },
+  {
+    "id": "japanese-vegetable-curry",
+    "name": "Japanese Vegetable Curry Rice",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 45,
+    "caloriesPerServing": 630,
+    "cuisine": "japanese",
+    "tags": [
+      "comfort",
+      "make-ahead",
+      "hearty",
+      "vegetarian"
+    ],
+    "hue": 127,
+    "glyph": "bowl",
+    "sourceUrl": "https://japan.recipetineats.com/home-made-japanese-vegetarian-curry/",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "ladle"
+      },
+      {
+        "id": "grater"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "potato",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "id": "carrot",
+        "qty": 3,
+        "unit": "each"
+      },
+      {
+        "id": "onion",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "frozen-pea",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "apple",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "butter",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "flour",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "curry-powder",
+        "qty": 6,
+        "unit": "tsp"
+      },
+      {
+        "id": "tomato-paste",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "honey",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-broth",
+        "qty": 4,
+        "unit": "cup"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Peel the potatoes and carrots and cut them into bite-size chunks. Slice the onions thin and grate the apple.",
+      "Melt half the butter in a pot over medium-high heat and cook the onions 10 minutes, until soft and starting to brown. Add the minced garlic and ginger for 1 minute.",
+      "Add the potatoes, carrots and broth. Bring to a boil, cover and simmer 15 minutes, until a knife slides in easily. Start the rice in the saucepan.",
+      "Meanwhile melt the rest of the butter in a skillet over medium heat. Stir in the flour and cook 4 minutes, until light brown. Add the curry powder and tomato paste for 1 minute.",
+      "Stir two ladles of the hot broth into the skillet, a bit at a time, until smooth. Scrape it all back into the pot.",
+      "Add the apple, soy sauce, honey and peas. Simmer 8 minutes, stirring often, until thick and glossy. Season with salt and pepper and serve next to the rice."
+    ]
+  },
+  {
+    "id": "tonkatsu",
+    "name": "Tonkatsu (Crispy Pork Cutlets)",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 25,
+    "caloriesPerServing": 850,
+    "cuisine": "japanese",
+    "tags": [
+      "comfort",
+      "skillet"
+    ],
+    "hue": 109,
+    "glyph": "plate",
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/tonkatsu-with-homemade-sauce-11318941",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "tongs"
+      },
+      {
+        "id": "mallet",
+        "optional": true
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "pork-chop",
+        "qty": 4,
+        "unit": "each"
+      },
+      {
+        "id": "flour",
+        "qty": 0.33,
+        "unit": "cup"
+      },
+      {
+        "id": "egg",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "panko",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cabbage",
+        "qty": 4,
+        "unit": "cup"
+      },
+      {
+        "id": "ketchup",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "worcestershire",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "lemon",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the pork chops to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Start the rice in the saucepan. Shred the cabbage as fine as you can and leave it in cold water to crisp. Mix the ketchup, Worcestershire sauce, soy sauce and sugar for the sauce.",
+      "Pound the pork chops to ½ inch thick and season with salt and pepper. Coat them in the flour, then the beaten eggs, then the panko, pressing it on firmly.",
+      "Pour vegetable oil ¼ inch deep into a skillet, about 1 cup. Most of it stays in the pan. Heat it to 340°F, or until a crumb of panko sizzles at once.",
+      "Fry 2 chops at a time for 3 minutes. Flip and cook 2 to 3 minutes more, until deep golden and 145°F in the middle. Rest them 3 minutes.",
+      "Slice into strips and serve with the rice, the drained cabbage, lemon wedges and the sauce."
+    ]
+  },
+  {
+    "id": "weeknight-yakisoba",
+    "name": "Weeknight Yakisoba with Pork & Cabbage",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "caloriesPerServing": 630,
+    "cuisine": "japanese",
+    "tags": [
+      "noodles",
+      "wok"
+    ],
+    "hue": 122,
+    "glyph": "pasta",
+    "sourceUrl": "https://www.jocooks.com/recipes/yakisoba/",
+    "gear": [
+      {
+        "id": "wok"
+      },
+      {
+        "id": "pot"
+      },
+      {
+        "id": "colander"
+      },
+      {
+        "id": "bowl"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "ramen",
+        "qty": 4,
+        "unit": "pack"
+      },
+      {
+        "id": "pork-tenderloin",
+        "qty": 0.75,
+        "unit": "lb"
+      },
+      {
+        "id": "cabbage",
+        "qty": 4,
+        "unit": "cup"
+      },
+      {
+        "id": "carrot",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "green-onion",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "worcestershire",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "ketchup",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "nori",
+        "qty": 1,
+        "unit": "sheet"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the pork to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Mix the Worcestershire sauce, ketchup, soy sauce and sugar. Slice the pork, onion and carrots thin and cut the cabbage into bite-size pieces.",
+      "Boil the ramen 1 minute less than the pack says, just until it loosens. Drain, rinse cold and shake dry. Leave out the seasoning packets.",
+      "Stir-fry the pork in half the oil in a wok over high heat for 3 to 4 minutes, until no pink is left. Take it out.",
+      "Add the rest of the oil with the onion, carrots and cabbage and cook 4 minutes, so they keep some bite.",
+      "Add the noodles, pork and sauce and toss 2 to 3 minutes, until the sauce soaks in and the noodles brown in spots. Top with the sliced green onion and the nori in fine strips."
+    ]
+  },
+  {
+    "id": "nikujaga",
+    "name": "Nikujaga (Japanese Beef & Potato Stew)",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 40,
+    "caloriesPerServing": 600,
+    "cuisine": "japanese",
+    "tags": [
+      "comfort",
+      "one-pot",
+      "make-ahead",
+      "hearty"
+    ],
+    "hue": 302,
+    "glyph": "pot",
+    "sourceUrl": "https://www.kikkoman.com/en/culture/foodforum/recipe/traditional-29-2.html",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "ladle",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "steak",
+        "qty": 0.75,
+        "unit": "lb"
+      },
+      {
+        "id": "baby-potato",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "id": "onion",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "carrot",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "green-bean",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "dashi",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "mirin",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "rice",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the steak to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Slice the steak across the grain as thin as you can. It is easiest while the middle is still a little frozen. Halve the potatoes, cut the carrots into chunks and the onions into wedges.",
+      "Heat the oil in a pot over medium-high heat. Cook the steak 2 to 3 minutes, until no longer pink, then take it out.",
+      "Stir the onions, potatoes and carrots in the same pot for 2 minutes. Add 2 cups water, the dashi powder, sugar and mirin and bring to a boil. Start the rice in the saucepan.",
+      "Skim off any foam, cover and simmer 10 minutes. Add the soy sauce and simmer 10 minutes more, until the potatoes are tender.",
+      "Add the green beans in short pieces and simmer 4 minutes. Return the beef for 1 minute to warm through.",
+      "Serve in bowls with plenty of the broth and the rice on the side. Like most stews, it is even better the next day."
+    ]
+  },
+  {
+    "id": "hiyashi-chuka",
+    "name": "Hiyashi Chuka (Cold Ramen Salad)",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "caloriesPerServing": 680,
+    "cuisine": "japanese",
+    "tags": [
+      "noodles",
+      "salad",
+      "make-ahead",
+      "vegetarian"
+    ],
+    "hue": 180,
+    "glyph": "pasta",
+    "sourceUrl": "https://japan.recipetineats.com/hiyashi-chuka-cold-ramen/",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "colander"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "whisk"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "ramen",
+        "qty": 4,
+        "unit": "pack"
+      },
+      {
+        "id": "egg",
+        "qty": 4,
+        "unit": "each"
+      },
+      {
+        "id": "cucumber",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "frozen-corn",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "id": "rice-vinegar",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sesame-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sesame-seed",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Whisk the soy sauce, rice vinegar, sugar, sesame oil and grated ginger with ¼ cup water, until the sugar is gone. Keep it in the fridge.",
+      "Beat the eggs with a pinch of salt. Cook them in the vegetable oil over medium-low heat as two thin sheets, 1 to 2 minutes a side, until set all through. Roll them up and slice into ribbons.",
+      "Boil the ramen as the pack says, without the seasoning packets, and add the corn for the last minute. Drain and rinse under cold water until fully cold.",
+      "Cut the cucumbers into matchsticks and the tomatoes into thin wedges.",
+      "Split the noodles and corn between 4 plates and lay the egg, cucumber and tomato on top in stripes. Pour over the dressing and scatter with the sesame seeds."
+    ]
+  },
+  {
+    "id": "mushroom-wafu-pasta",
+    "name": "Mushroom Wafu Pasta with Soy Butter",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 560,
+    "cuisine": "japanese",
+    "tags": [
+      "noodles",
+      "skillet",
+      "vegetarian"
+    ],
+    "hue": 272,
+    "glyph": "pasta",
+    "sourceUrl": "https://norecipes.com/butter-soy-sauce-pasta/",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "colander"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "spaghetti",
+        "qty": 14,
+        "unit": "oz"
+      },
+      {
+        "id": "mushroom",
+        "qty": 16,
+        "unit": "oz"
+      },
+      {
+        "id": "spinach",
+        "qty": 5,
+        "unit": "oz"
+      },
+      {
+        "id": "butter",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "olive-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "clove"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "mirin",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 4,
+        "unit": "stalk"
+      },
+      {
+        "id": "nori",
+        "qty": 2,
+        "unit": "sheet"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Boil the spaghetti in salted water for 1 minute less than the box says. Save 1 cup of the water, then drain.",
+      "Meanwhile cook the sliced mushrooms in the olive oil in a large skillet over medium-high heat for 7 to 8 minutes, until their water is gone and they brown.",
+      "Turn the heat to medium. Add the minced garlic for 1 minute, then the butter, soy sauce, mirin and ½ cup of the pasta water, and let it bubble together.",
+      "Add the spaghetti and spinach and toss 1 to 2 minutes, until the sauce coats every strand. Splash in more pasta water if it looks dry.",
+      "Grind over some pepper and top with the sliced green onion and the nori in fine strips."
+    ]
   }
 ]
