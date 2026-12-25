@@ -196,6 +196,8 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - `tofu`: Firm tofu, oz, 23
 - `kimchi`: Napa cabbage kimchi, cup / g, 23 (animal)
 - `eggplant`: Eggplant, each / lb, 142
+- `lemongrass`: Fresh lemongrass, stalk / tbsp, 5
+- `mint`: Fresh mint, cup, 10
 
 **meat**
 
@@ -322,8 +324,8 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - `sesame-oil`: Sesame oil, tbsp, 120
 - `teriyaki`: Teriyaki sauce, cup, 240
 - `hoisin`: Hoisin sauce, tbsp, 35
-- `curry-paste`: Red curry paste, tbsp, 15
-- `caesar-dressing`: Caesar dressing, cup, 1200
+- `curry-paste`: Red curry paste, tbsp, 15 (animal)
+- `caesar-dressing`: Caesar dressing, cup, 1200 (animal)
 - `ranch-mix`: Ranch seasoning, packet, 40
 - `taco-seasoning`: Taco seasoning, packet, 80
 - `tortilla-chip`: Tortilla chips, oz, 140
@@ -364,6 +366,10 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - `chickpea-flour`: Chickpea flour (besan), cup / g, 464
 - `semolina`: Semolina or Cream of Wheat, cup / g, 601
 - `cocoa-powder`: Unsweetened cocoa powder, tbsp / g, 12
+- `fish-sauce`: Fish sauce, tbsp / g, 6 (animal)
+- `star-anise`: Whole star anise, each, 3
+- `rice-paper`: Rice paper wrappers, sheet, 35
+- `oyster-sauce`: Oyster sauce, tbsp / g, 9 (animal)
 
 **frozen**
 
@@ -398,6 +404,7 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - **japanese** (14): Actually Good Ramen; Teriyaki Chicken Bowls; Salmon Ochazuke (Rice in Dashi Broth); Tamago Sando (Japanese Egg Sandwich); Tamagoyaki Breakfast with Miso Soup & Rice; Tuna Mayo Onigiri (Rice Balls); Okonomiyaki (Cabbage & Bacon Pancake); Oyakodon (Chicken & Egg Rice Bowl); Japanese Vegetable Curry Rice; Tonkatsu (Crispy Pork Cutlets); Weeknight Yakisoba with Pork & Cabbage; Nikujaga (Japanese Beef & Potato Stew); Hiyashi Chuka (Cold Ramen Salad); Mushroom Wafu Pasta with Soy Butter
 - **italian** (17): Minestrone; Pesto Caprese Sandwiches; Italian Pasta Salad; Chicken Parmesan; Spaghetti Bolognese; Classic Lasagna; Shrimp Scampi; Homemade Pepperoni Pizza; Pesto Naan Pizzas; Chicken Alfredo; Sausage Tortellini Soup; Crispy Gnocchi with Sausage; Baked Ziti; Spinach Ricotta Lasagna; Mushroom Risotto-ish Rice; Hot Italian Sausage Subs; Fresh Tomato Basil Pasta
 - **indian** (12): Weeknight Chicken Tikka Masala; Coconut Chickpea Curry; Vegetable Upma with Peanuts; Besan Chilla (Chickpea Flour Pancakes); Egg Bhurji Pav (Masala Scrambled Eggs); Aloo Paratha (Potato-Stuffed Flatbread); Chana Masala; Dal Tadka (Lentils with Sizzled Garlic); Palak Paneer with Naan; One-Pot Chicken Biryani; Turkey Keema Matar with Naan; Goan Fish Curry
-- **thai** (2): Thai Red Curry Chicken; Easy Pad Thai
+- **thai** (10): Thai Red Curry Chicken; Easy Pad Thai; Kai Jeow (Crispy Thai Omelette over Rice); Pad Kra Pao (Basil Pork with Fried Egg); Larb Moo (Pork with Lime & Herbs); Weeknight Tom Kha Gai (Coconut Chicken Soup); Weeknight Pad See Ew with Chicken; Chicken Satay with Peanut Sauce; Weeknight Khao Soi (Curry Noodle Soup); Shortcut Massaman Beef Curry
 - **korean** (11): Korean-Style Beef Bowls; Kimchi Jjigae with Pork & Tofu; Gyeran Bap (Soy Butter Egg Rice); Gilgeori Toast (Korean Street Toast); Dakjuk (Korean Chicken Rice Porridge); Vegetable Bibimbap; Japchae with Mushrooms & Egg; Dakbokkeumtang (Spicy Braised Chicken); Jeyuk Bokkeum (Spicy Pork Stir-Fry); Shrimp Pajeon (Scallion Pancakes); Kimchi Fried Rice
 - **filipino** (5): Filipino Chicken Adobo; Tapsilog (Beef, Garlic Rice & Egg); Champorado (Chocolate Rice Porridge); Pancit Bihon with Chicken; Tortang Talong (Eggplant Omelette)
+- **vietnamese** (8): Banh Mi Op La (Fried Eggs with Baguette); Weeknight Chicken Pho (Pho Ga); Bun Cha (Pork Patties with Rice Noodles); Goi Cuon (Shrimp Summer Rolls); Dau Sot Ca Chua (Tofu in Tomato Sauce); Lemongrass Chili Chicken (Ga Xao Sa Ot); Canh Chua (Sweet & Sour Fish Soup); Bo Kho (Vietnamese Beef & Carrot Stew)

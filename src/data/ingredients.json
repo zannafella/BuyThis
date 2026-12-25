@@ -147,8 +147,8 @@
 {"id":"sesame-oil","name":"Sesame oil","aisle":"pantry","baseUnit":"tbsp","kcalPerUnit":120,"buyAs":[{"label":"5 oz bottle","qty":10,"price":3.2}],"staple":true},
 {"id":"teriyaki","name":"Teriyaki sauce","aisle":"pantry","baseUnit":"cup","kcalPerUnit":240,"buyAs":[{"label":"15 oz bottle","qty":1.8,"price":2.6}]},
 {"id":"hoisin","name":"Hoisin sauce","aisle":"pantry","baseUnit":"tbsp","kcalPerUnit":35,"buyAs":[{"label":"jar","qty":15,"price":2.9}]},
-{"id":"curry-paste","name":"Red curry paste","aisle":"pantry","baseUnit":"tbsp","kcalPerUnit":15,"buyAs":[{"label":"4 oz jar","qty":7,"price":3.6}]},
-{"id":"caesar-dressing","name":"Caesar dressing","aisle":"pantry","baseUnit":"cup","kcalPerUnit":1200,"buyAs":[{"label":"16 oz bottle","qty":2,"price":3}]},
+{"id":"curry-paste","name":"Red curry paste","aisle":"pantry","baseUnit":"tbsp","kcalPerUnit":15,"buyAs":[{"label":"4 oz jar","qty":7,"price":3.6}],"animal":"fish"},
+{"id":"caesar-dressing","name":"Caesar dressing","aisle":"pantry","baseUnit":"cup","kcalPerUnit":1200,"buyAs":[{"label":"16 oz bottle","qty":2,"price":3}],"animal":"fish"},
 {"id":"ranch-mix","name":"Ranch seasoning","aisle":"pantry","baseUnit":"packet","kcalPerUnit":40,"buyAs":[{"label":"packet","qty":1,"price":1.3}]},
 {"id":"taco-seasoning","name":"Taco seasoning","aisle":"pantry","baseUnit":"packet","kcalPerUnit":80,"buyAs":[{"label":"packet","qty":1,"price":0.7}]},
 {"id":"tortilla-chip","name":"Tortilla chips","aisle":"pantry","baseUnit":"oz","kcalPerUnit":140,"buyAs":[{"label":"13 oz bag","qty":13,"price":2.7}]},
@@ -207,5 +207,11 @@
 {"id":"chickpea-flour","name":"Chickpea flour (besan)","aisle":"pantry","baseUnit":"cup","conv":{"g":0.00833},"kcalPerUnit":464,"buyAs":[{"label":"16 oz bag","qty":3.8,"price":4.5}],"staple":true},
 {"id":"semolina","name":"Semolina or Cream of Wheat","aisle":"pantry","baseUnit":"cup","conv":{"g":0.006},"kcalPerUnit":601,"buyAs":[{"label":"28 oz box","qty":4.75,"price":5}],"staple":true},
 {"id":"paneer","name":"Paneer","aisle":"dairy","baseUnit":"oz","kcalPerUnit":91,"buyAs":[{"label":"8 oz pack","qty":8,"price":4.5},{"label":"12 oz pack","qty":12,"price":6}]},
-{"id":"cocoa-powder","name":"Unsweetened cocoa powder","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.185},"kcalPerUnit":12,"buyAs":[{"label":"8 oz can","qty":42,"price":3.5}],"staple":true}
+{"id":"cocoa-powder","name":"Unsweetened cocoa powder","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.185},"kcalPerUnit":12,"buyAs":[{"label":"8 oz can","qty":42,"price":3.5}],"staple":true},
+{"id":"fish-sauce","name":"Fish sauce","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0556},"kcalPerUnit":6,"buyAs":[{"label":"7 oz bottle","qty":14,"price":2.8}],"staple":true,"animal":"fish"},
+{"id":"lemongrass","name":"Fresh lemongrass","aisle":"produce","baseUnit":"stalk","conv":{"tbsp":1},"kcalPerUnit":5,"buyAs":[{"label":"pack of 3 stalks","qty":3,"price":2.5}]},
+{"id":"star-anise","name":"Whole star anise","aisle":"pantry","baseUnit":"each","kcalPerUnit":3,"buyAs":[{"label":"0.75 oz bag","qty":18,"price":2.5}],"staple":true},
+{"id":"rice-paper","name":"Rice paper wrappers","aisle":"pantry","baseUnit":"sheet","kcalPerUnit":35,"buyAs":[{"label":"12 oz pack","qty":32,"price":3.2}],"staple":true},
+{"id":"mint","name":"Fresh mint","aisle":"produce","baseUnit":"cup","kcalPerUnit":10,"buyAs":[{"label":"0.75 oz pack","qty":1,"price":2.4}]},
+{"id":"oyster-sauce","name":"Oyster sauce","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0556},"kcalPerUnit":9,"buyAs":[{"label":"9 oz bottle","qty":14,"price":2.9}],"staple":true,"animal":"fish"}
 ]

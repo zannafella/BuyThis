@@ -23,6 +23,11 @@ export function Facts({ r, servings }: { r: Recipe; servings: number }) {
   return <span class="facts"><span>{duration(totalMinutes(r))}</span><span>{r.caloriesPerServing} cal</span><b>{priceLabel(r, servings)}</b></span>;
 }
 
+// The browser ignores autofocus once something else has focus, like the button that opened the box.
+// Only when opening: coming back from a recipe shouldn't pop up the keyboard.
+let opening = false;
+const focusIfOpening = (el: HTMLInputElement | null) => { if (el && opening) el.focus(); opening = false; };
+
 export function Browse() {
   const s = getState(), meal = tab(), { meals } = derived(), f = ui.filters;
   const list = filterRecipes(meal, f, s.servings);
@@ -39,12 +44,12 @@ export function Browse() {
     <>
       <header>
         <Header title="Recipes">
-          <button class="square" aria-label="Search recipes" aria-expanded={ui.searchOpen} onClick={() => { if (ui.searchOpen) ui.filters = { ...f, query: '' }; setUi({ searchOpen: !ui.searchOpen }); }}>
+          <button class="square" aria-label="Search recipes" aria-expanded={ui.searchOpen} onClick={() => { if (ui.searchOpen) ui.filters = { ...f, query: '' }; opening = !ui.searchOpen; setUi({ searchOpen: !ui.searchOpen }); }}>
             <Icon name={ui.searchOpen ? 'close' : 'search'} />
           </button>
         </Header>
         {ui.searchOpen && (
-          <input class="search" type="search" placeholder="Name, ingredient or style" aria-label="Search recipes" autoFocus value={f.query} onInput={(e) => setF({ query: e.currentTarget.value })} />
+          <input class="search" type="search" placeholder="Name, ingredient or style" aria-label="Search recipes" ref={focusIfOpening} value={f.query} onInput={(e) => setF({ query: e.currentTarget.value })} />
         )}
         {meals.length > 1 && (
           <Segments label="Meal" value={meal} pick={(m: Meal) => { ui.scroll.recipes = 0; set({ mealTab: m }); }}

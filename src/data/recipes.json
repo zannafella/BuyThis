@@ -14453,5 +14453,1918 @@
       "Cook 5 minutes, flip and cook 4 minutes more, until browned on both sides with no runny egg left. Cook the other 2 in the rest of the oil and egg.",
       "Serve on the rice with sliced tomatoes and the ketchup."
     ]
+  },
+  {
+    "id": "banh-mi-op-la",
+    "name": "Banh Mi Op La (Fried Eggs with Baguette)",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "caloriesPerServing": 530,
+    "cuisine": "vietnamese",
+    "tags": [
+      "skillet",
+      "comfort",
+      "quick",
+      "vegetarian"
+    ],
+    "hue": 76,
+    "glyph": "egg",
+    "sourceUrl": "https://www.sbs.com.au/food/article/feels-like-home-this-fried-egg-banh-mi-inspires-courage/kz63ytedt",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "sheet-pan"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "egg",
+        "qty": 8,
+        "unit": "each"
+      },
+      {
+        "id": "baguette",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "butter",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "hot-sauce",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "cucumber",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Warm the baguette on a sheet pan in a 375°F oven for 5 minutes, until the crust crackles. Cut it into 4 pieces, split them and spread with the butter.",
+      "Slice the cucumber and tomatoes and divide them over four plates with the cilantro.",
+      "Heat half the oil in a skillet over medium-high heat. Crack in 4 eggs and fry 3 to 4 minutes, until the edges are crisp and no clear egg white is left. Leave the yolks soft or cook them through.",
+      "Slide 2 eggs onto each of two plates, then fry the other 4 in the rest of the oil.",
+      "Shake the soy sauce and hot sauce over the eggs and grind on plenty of pepper. Tear off bread and drag it through the yolks."
+    ]
+  },
+  {
+    "id": "weeknight-pho-ga",
+    "name": "Weeknight Chicken Pho (Pho Ga)",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 45,
+    "caloriesPerServing": 490,
+    "cuisine": "vietnamese",
+    "tags": [
+      "soup",
+      "noodles",
+      "comfort"
+    ],
+    "hue": 233,
+    "glyph": "soup",
+    "sourceUrl": "https://web.archive.org/web/20231211091645/https://www.foodnetwork.com/healthyeats/recipes/2016/10/quick-weeknight-pho-ga",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "colander"
+      },
+      {
+        "id": "tongs"
+      },
+      {
+        "id": "ladle"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-breast",
+        "qty": 1.25,
+        "unit": "lb"
+      },
+      {
+        "id": "rice-noodle",
+        "qty": 10,
+        "unit": "oz"
+      },
+      {
+        "id": "chicken-broth",
+        "qty": 6,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "ginger",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "star-anise",
+        "qty": 3,
+        "unit": "each"
+      },
+      {
+        "id": "cinnamon",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "coriander",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "fish-sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "basil",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "jalapeno",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "lime",
+        "qty": 1,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the chicken to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Soak the rice noodles in a bowl of hot tap water for 25 minutes, until bendy, then drain. Flat ones about ¼ inch wide are right.",
+      "Halve the onions and slice the ginger. Lay them in a dry pot over medium-high heat for about 6 minutes, until black in spots. That char is where the flavor comes from.",
+      "Stir in the star anise, cinnamon and ground coriander for 30 seconds. Add the broth, 3 cups water and the whole chicken breasts and bring to a bare simmer.",
+      "Cover and simmer gently 15 to 18 minutes, until the chicken reads 165°F. Take it out and shred it. Let the broth simmer 10 more minutes.",
+      "Scoop out the onion, ginger and star anise. Stir in the fish sauce and sugar and taste. It should be a little too salty on its own, because the noodles are bland.",
+      "Boil the broth and cook the noodles in it for 1 to 2 minutes, until tender. Lift them into four bowls, add the chicken and ladle the broth over.",
+      "Top with the sliced green onion, cilantro, basil and sliced jalapeño, and squeeze in the lime."
+    ]
+  },
+  {
+    "id": "bun-cha",
+    "name": "Bun Cha (Pork Patties with Rice Noodles)",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 25,
+    "cookMinutes": 25,
+    "caloriesPerServing": 700,
+    "cuisine": "vietnamese",
+    "tags": [
+      "noodles",
+      "skillet"
+    ],
+    "hue": 250,
+    "glyph": "bowl",
+    "sourceUrl": "https://www.splendidtable.org/story/2024/08/28/bn-cha",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "pot"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "colander"
+      },
+      {
+        "id": "spatula"
+      },
+      {
+        "id": "grater"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "ground-pork",
+        "qty": 1.25,
+        "unit": "lb"
+      },
+      {
+        "id": "rice-noodle",
+        "qty": 8,
+        "unit": "oz"
+      },
+      {
+        "id": "fish-sauce",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "lime",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "clove"
+      },
+      {
+        "id": "green-onion",
+        "qty": 4,
+        "unit": "stalk"
+      },
+      {
+        "id": "red-pepper-flake",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "lettuce",
+        "qty": 0.5,
+        "unit": "head"
+      },
+      {
+        "id": "cucumber",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "carrot",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "mint",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the ground pork to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Mix the pork with 1 tbsp of the fish sauce, 1 tbsp of the sugar, half the minced garlic, the sliced green onion and ½ tsp pepper. Shape into 16 small patties about ½ inch thick.",
+      "In a big bowl, stir the rest of the fish sauce, sugar and garlic with the lime juice, red pepper flakes and ⅔ cup warm water until the sugar melts. That's the sauce.",
+      "Boil the rice noodles in a pot of water until just tender, 3 to 5 minutes for thin ones. Drain, rinse cold and drain well.",
+      "Fry the patties in the oil in a skillet over medium-high heat, in two batches, about 4 minutes a side, until browned and 160°F inside.",
+      "Drop the hot patties into the sauce for 2 minutes so they soak some up.",
+      "Fill four bowls with the noodles, torn lettuce, sliced cucumber, grated carrot, mint and cilantro. Add the patties and spoon the sauce over."
+    ]
+  },
+  {
+    "id": "goi-cuon",
+    "name": "Goi Cuon (Shrimp Summer Rolls)",
+    "meals": [
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 40,
+    "cookMinutes": 10,
+    "caloriesPerServing": 540,
+    "cuisine": "vietnamese",
+    "tags": [
+      "seafood",
+      "handheld",
+      "healthy"
+    ],
+    "hue": 21,
+    "glyph": "wrap",
+    "sourceUrl": "https://www.onceuponachef.com/recipes/vietnamese-summer-rolls.html",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "colander"
+      },
+      {
+        "id": "tongs"
+      },
+      {
+        "id": "whisk"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "rice-paper",
+        "qty": 12,
+        "unit": "sheet"
+      },
+      {
+        "id": "shrimp",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "id": "rice-noodle",
+        "qty": 6,
+        "unit": "oz"
+      },
+      {
+        "id": "lettuce",
+        "qty": 0.5,
+        "unit": "head"
+      },
+      {
+        "id": "carrot",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "cucumber",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "mint",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "peanut-butter",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "hoisin",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "rice-vinegar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "hot-sauce",
+        "qty": 2,
+        "unit": "tsp"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the shrimp to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Boil the rice noodles in a pot of water until just tender, 3 to 5 minutes for thin ones. Lift them into a colander with tongs, rinse cold and drain well. Keep the water boiling.",
+      "Boil the shrimp in the same water for 2 to 3 minutes, until pink and firm with no gray left. Cool them under cold water and slice each in half lengthwise.",
+      "Whisk the peanut butter, hoisin, rice vinegar, hot sauce and ⅓ cup warm water into a smooth dip.",
+      "Cut the carrots and cucumber into thin matchsticks and tear the lettuce into 12 pieces.",
+      "Dip one rice paper in a wide bowl of warm water for 5 to 10 seconds and lay it on a damp cutting board. It should still feel a bit stiff. It softens while you fill it.",
+      "Near the bottom edge, stack some lettuce, noodles, carrot, cucumber, mint and cilantro. Roll over once, tuck in the sides, lay a few shrimp halves in front and roll up tight.",
+      "Make the other 11. Keep them apart under a damp towel, because they glue themselves together. Eat them the same day with the dip."
+    ]
+  },
+  {
+    "id": "dau-sot-ca-chua",
+    "name": "Dau Sot Ca Chua (Tofu in Tomato Sauce)",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "caloriesPerServing": 610,
+    "cuisine": "vietnamese",
+    "tags": [
+      "skillet",
+      "comfort",
+      "vegetarian"
+    ],
+    "hue": 294,
+    "glyph": "rice",
+    "sourceUrl": "https://messyvegancook.com/vietnamese-tofu-and-tomato-sauce/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "tofu",
+        "qty": 28,
+        "unit": "oz"
+      },
+      {
+        "id": "tomato",
+        "qty": 6,
+        "unit": "each"
+      },
+      {
+        "id": "tomato-paste",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "onion",
+        "qty": 0.5,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 5,
+        "unit": "clove"
+      },
+      {
+        "id": "green-onion",
+        "qty": 4,
+        "unit": "stalk"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Start the rice in a saucepan. Drain the tofu, press it dry with a towel and cut it into 1-inch cubes.",
+      "Heat 3 tbsp of the oil in a skillet over medium-high heat. Fry the tofu in two batches, about 7 minutes each, turning, until golden on most sides. Take it out.",
+      "Turn the heat to medium. Soften the chopped onion in the rest of the oil for 3 minutes, then add the minced garlic and the sliced white parts of the green onions for 1 minute.",
+      "Add the chopped tomatoes, tomato paste, soy sauce, sugar and ½ cup water. Cover and cook 8 to 10 minutes, mashing now and then, until the tomatoes collapse into a sauce.",
+      "Slide the tofu back in and simmer 5 minutes with the lid off, so it drinks up the sauce. Add lots of black pepper.",
+      "Scatter the green onion tops and cilantro over and serve with the rice."
+    ]
+  },
+  {
+    "id": "lemongrass-chili-chicken",
+    "name": "Lemongrass Chili Chicken (Ga Xao Sa Ot)",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 25,
+    "caloriesPerServing": 620,
+    "cuisine": "vietnamese",
+    "tags": [
+      "spicy",
+      "skillet"
+    ],
+    "hue": 79,
+    "glyph": "rice",
+    "sourceUrl": "https://www.jamesbeard.org/recipes/vietnamese-lemongrass-chicken",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "tongs"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "id": "lemongrass",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "clove"
+      },
+      {
+        "id": "fish-sauce",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "jalapeno",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cucumber",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "lime",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the chicken to the fridge to thaw",
+        "hoursBefore": 24
+      },
+      {
+        "type": "marinate",
+        "text": "Mix the chicken with its lemongrass marinade and chill it",
+        "hoursBefore": 4
+      }
+    ],
+    "steps": [
+      "Peel the lemongrass down to the pale soft core and mince it very fine. Any stringy bits stay stringy.",
+      "Cut the chicken into 1-inch pieces. Mix it in a bowl with the fish sauce, sugar, minced garlic and half the lemongrass. Cover and chill 1 to 4 hours.",
+      "Start the rice in a saucepan. Heat the oil in a large skillet over medium-high heat.",
+      "Lift the chicken out of the marinade into the skillet in one layer. Leave it alone for 3 minutes, then stir now and then for 5 minutes, until browned.",
+      "Add the sliced onion, sliced jalapeños and the rest of the lemongrass for 3 minutes, until the onion softens.",
+      "Pour in the leftover marinade and ½ cup water. Boil it hard for 4 minutes, because it held raw chicken, until it is a sticky glaze and the chicken reads 165°F.",
+      "Squeeze the lime over, top with the cilantro and serve with the rice and sliced cucumber."
+    ]
+  },
+  {
+    "id": "canh-chua",
+    "name": "Canh Chua (Sweet & Sour Fish Soup)",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "caloriesPerServing": 620,
+    "cuisine": "vietnamese",
+    "tags": [
+      "soup",
+      "seafood",
+      "healthy"
+    ],
+    "hue": 62,
+    "glyph": "soup",
+    "sourceUrl": "https://www.food.com/recipe/canh-chua-ca-sweet-and-sour-fish-soup-181043",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "ladle"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "white-fish",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "id": "pineapple",
+        "qty": 1,
+        "unit": "can"
+      },
+      {
+        "id": "tomato",
+        "qty": 3,
+        "unit": "each"
+      },
+      {
+        "id": "celery",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "clove"
+      },
+      {
+        "id": "red-pepper-flake",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "chicken-broth",
+        "qty": 4,
+        "unit": "cup"
+      },
+      {
+        "id": "fish-sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "lime",
+        "qty": 3,
+        "unit": "each"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "basil",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the fish to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Start the rice in a saucepan. In a pot, soften the sliced onion in the oil over medium heat for 4 minutes. Add the minced garlic and red pepper flakes for 1 minute.",
+      "Pour in the broth, 2 cups water, the fish sauce and the pineapple with its juice. Bring to a boil and simmer 8 minutes.",
+      "Add the sliced celery and the tomatoes, cut in wedges, for 3 minutes. The tomatoes should soften but keep their shape.",
+      "Cut the fish into 2-inch pieces and slip them in. Simmer gently 4 to 6 minutes without stirring, until the fish is opaque and flakes with a fork.",
+      "Take it off the heat and stir in the juice of 2 limes and the basil. Taste: sour should come first, then sweet, then salty. Use the third lime if it needs it.",
+      "Top with the cilantro and serve with the rice, in the bowl or on the side."
+    ]
+  },
+  {
+    "id": "bo-kho",
+    "name": "Bo Kho (Vietnamese Beef & Carrot Stew)",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 145,
+    "caloriesPerServing": 720,
+    "cuisine": "vietnamese",
+    "tags": [
+      "comfort",
+      "weekend",
+      "make-ahead",
+      "freezes-well"
+    ],
+    "hue": 66,
+    "glyph": "pot",
+    "sourceUrl": "https://www.food.com/recipe/vietnamese-beef-stew-bo-kho-108893",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "tongs"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "dutch-oven",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "stew-beef",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "id": "carrot",
+        "qty": 5,
+        "unit": "each"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "lemongrass",
+        "qty": 2,
+        "unit": "stalk"
+      },
+      {
+        "id": "star-anise",
+        "qty": 3,
+        "unit": "each"
+      },
+      {
+        "id": "cinnamon",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "paprika",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "tomato-paste",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "beef-broth",
+        "qty": 3,
+        "unit": "cup"
+      },
+      {
+        "id": "fish-sauce",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "brown-sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "baguette",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "basil",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "lime",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the beef to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "In a bowl, toss the beef with 1 tbsp of the fish sauce, the brown sugar, paprika, cinnamon and ½ tsp pepper. Let it sit while you cut the vegetables.",
+      "Brown the beef in the oil in a pot over medium-high heat, in two batches of about 5 minutes. Turn the heat down if the sugar starts to burn. Take the beef out.",
+      "Cook the chopped onion, minced garlic and minced ginger for 3 minutes. Stir in the tomato paste for 1 minute.",
+      "Bash the lemongrass with the back of a knife and cut each stalk in three. Add it with the beef, broth, star anise, the rest of the fish sauce and 1 cup water. Bring to a boil.",
+      "Cover and simmer on low for 75 minutes.",
+      "Add the carrots in thick chunks. Simmer 40 to 45 minutes with the lid half off, until the beef comes apart with a fork.",
+      "Fish out the lemongrass and star anise. Top with the basil and serve with lime wedges and the baguette for dunking."
+    ]
+  },
+  {
+    "id": "kai-jeow",
+    "name": "Kai Jeow (Crispy Thai Omelette over Rice)",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "caloriesPerServing": 570,
+    "cuisine": "thai",
+    "tags": [
+      "skillet"
+    ],
+    "hue": 341,
+    "glyph": "egg",
+    "sourceUrl": "https://www.simplysuwanee.com/thai-omelet/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "whisk"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "egg",
+        "qty": 8,
+        "unit": "each"
+      },
+      {
+        "id": "fish-sauce",
+        "qty": 4,
+        "unit": "tsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 4,
+        "unit": "stalk"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cucumber",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "hot-sauce",
+        "qty": 4,
+        "unit": "tsp"
+      },
+      {
+        "id": "lime",
+        "qty": 1,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Start the rice in a saucepan. Slice the cucumber and the green onions.",
+      "Whisk the eggs in a bowl with the fish sauce and green onions for a full minute, until frothy. The bubbles are what make it puff.",
+      "Heat 2 tbsp of the oil in a skillet over medium-high heat until a drop of egg puffs up the moment it lands. Pour in a quarter of the eggs.",
+      "Fry 1 to 2 minutes, until the bottom is deep gold and the edges are crisp. Flip it and fry 1 more minute, until no runny egg is left in the middle.",
+      "Make three more the same way, adding 1 tbsp of the oil before each one.",
+      "Lay each omelette over a bowl of rice. Add the cucumber, cilantro, hot sauce and a squeeze of lime."
+    ]
+  },
+  {
+    "id": "pad-kra-pao",
+    "name": "Pad Kra Pao (Basil Pork with Fried Egg)",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "caloriesPerServing": 840,
+    "cuisine": "thai",
+    "tags": [
+      "spicy",
+      "skillet"
+    ],
+    "hue": 257,
+    "glyph": "rice",
+    "sourceUrl": "https://hungryinthailand.com/pad-kra-pao/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "spatula"
+      },
+      {
+        "id": "wok",
+        "optional": true
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "ground-pork",
+        "qty": 1.25,
+        "unit": "lb"
+      },
+      {
+        "id": "green-bean",
+        "qty": 0.5,
+        "unit": "lb"
+      },
+      {
+        "id": "basil",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "id": "garlic",
+        "qty": 6,
+        "unit": "clove"
+      },
+      {
+        "id": "jalapeno",
+        "qty": 3,
+        "unit": "each"
+      },
+      {
+        "id": "oyster-sauce",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "fish-sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "brown-sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "egg",
+        "qty": 4,
+        "unit": "each"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the ground pork to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Start the rice in a saucepan. Stir the oyster sauce, soy sauce, fish sauce and brown sugar in a small bowl. Mince the garlic and jalapeños together.",
+      "Heat 2 tbsp of the oil in a large skillet over medium-high heat. Fry the eggs 3 to 4 minutes, until lacy at the edges and no clear egg white is left. Leave the yolks soft or cook them through. Take them out.",
+      "Add the rest of the oil, the garlic and the jalapeños. Stir 30 seconds. Turn the fan on, because the chile gets in your throat.",
+      "Turn the heat to high and add the pork. Break it up and cook 5 to 6 minutes, until it browns in spots, no pink is left and it reads 160°F.",
+      "Add the green beans, cut into ½-inch pieces, for 3 minutes. Pour in the sauce and toss 1 minute.",
+      "Take it off the heat and stir in the basil until it wilts. Spoon over the rice and top each plate with an egg."
+    ]
+  },
+  {
+    "id": "larb-moo",
+    "name": "Larb Moo (Pork with Lime & Herbs)",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 25,
+    "caloriesPerServing": 690,
+    "cuisine": "thai",
+    "tags": [
+      "spicy",
+      "salad",
+      "skillet"
+    ],
+    "hue": 13,
+    "glyph": "salad",
+    "sourceUrl": "https://www.tastingtable.com/1301371/thai-pork-larb-recipe/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "blender"
+      },
+      {
+        "id": "spatula"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "ground-pork",
+        "qty": 1.25,
+        "unit": "lb"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "lime",
+        "qty": 3,
+        "unit": "each"
+      },
+      {
+        "id": "fish-sauce",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "red-pepper-flake",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "red-onion",
+        "qty": 0.5,
+        "unit": "each"
+      },
+      {
+        "id": "green-onion",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "mint",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "lettuce",
+        "qty": 1,
+        "unit": "head"
+      },
+      {
+        "id": "cucumber",
+        "qty": 1,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the ground pork to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Start 1¼ cups of the rice in a saucepan.",
+      "Toast the other ¼ cup of dry rice in a skillet over medium heat for 8 to 10 minutes, stirring, until deep gold. Let it cool, then grind it in a blender to a coarse sand. Don't skip it: this is what makes it larb.",
+      "Stir the lime juice, fish sauce, red pepper flakes and sugar together in a small bowl.",
+      "Cook the pork in the same skillet with ¼ cup water over medium-high heat for 5 to 6 minutes, breaking it up, until no pink is left and it reads 160°F.",
+      "Take it off the heat for 3 minutes. Stir in the dressing, thinly sliced red onion, sliced green onions, mint, cilantro and most of the rice powder.",
+      "Sprinkle on the last of the powder. Serve warm with the rice, sliced cucumber and lettuce leaves for scooping."
+    ]
+  },
+  {
+    "id": "weeknight-tom-kha-gai",
+    "name": "Weeknight Tom Kha Gai (Coconut Chicken Soup)",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "caloriesPerServing": 810,
+    "cuisine": "thai",
+    "tags": [
+      "soup",
+      "comfort"
+    ],
+    "hue": 10,
+    "glyph": "soup",
+    "sourceUrl": "https://www.williams-sonoma.com/recipe/chicken-coconut-soup-with-lemongrass.html",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "grater"
+      },
+      {
+        "id": "ladle"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "qty": 1.25,
+        "unit": "lb"
+      },
+      {
+        "id": "coconut-milk",
+        "qty": 2,
+        "unit": "can"
+      },
+      {
+        "id": "chicken-broth",
+        "qty": 3,
+        "unit": "cup"
+      },
+      {
+        "id": "mushroom",
+        "qty": 8,
+        "unit": "oz"
+      },
+      {
+        "id": "lemongrass",
+        "qty": 2,
+        "unit": "stalk"
+      },
+      {
+        "id": "ginger",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "lime",
+        "qty": 3,
+        "unit": "each"
+      },
+      {
+        "id": "fish-sauce",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "brown-sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "jalapeno",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "rice",
+        "qty": 1.25,
+        "unit": "cup"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the chicken to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Start the rice in a saucepan. Bash the lemongrass with the back of a knife and cut it into 3-inch pieces. Slice the ginger and grate the zest off 1 lime.",
+      "Simmer the lemongrass, ginger, lime zest and broth in a pot for 10 minutes. Scoop out the lemongrass and ginger, which are too tough to eat.",
+      "Stir in the coconut milk, fish sauce and brown sugar and bring back to a gentle simmer. A hard boil can make the coconut milk split.",
+      "Add the chicken, sliced thin, and the sliced mushrooms. Simmer gently 8 to 10 minutes, until the chicken reads 165°F and has no pink left.",
+      "Turn off the heat. Stir in the juice of all 3 limes and the sliced jalapeños, and taste. It should be sour and salty with the coconut behind it.",
+      "Ladle into bowls, top with the cilantro and serve with the rice."
+    ]
+  },
+  {
+    "id": "weeknight-pad-see-ew",
+    "name": "Weeknight Pad See Ew with Chicken",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 20,
+    "caloriesPerServing": 710,
+    "cuisine": "thai",
+    "tags": [
+      "noodles",
+      "wok"
+    ],
+    "hue": 87,
+    "glyph": "pasta",
+    "sourceUrl": "https://www.recipetineats.com/thai-stir-fried-noodles-pad-see-ew/",
+    "gear": [
+      {
+        "id": "wok"
+      },
+      {
+        "id": "pot"
+      },
+      {
+        "id": "colander"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "rice-noodle",
+        "qty": 12,
+        "unit": "oz"
+      },
+      {
+        "id": "chicken-thigh",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "id": "broccoli",
+        "qty": 0.75,
+        "unit": "lb"
+      },
+      {
+        "id": "egg",
+        "qty": 3,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "clove"
+      },
+      {
+        "id": "oyster-sauce",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "brown-sugar",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "rice-vinegar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the chicken to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Boil the rice noodles in a pot of water until just tender, 5 to 8 minutes for wide ones. Drain and rinse cold. Buy the widest you can find.",
+      "Stir the oyster sauce, soy sauce, brown sugar and rice vinegar in a bowl until the sugar melts.",
+      "Slice the chicken thin. Stir-fry it in 1 tbsp of the oil in a wok over high heat for 4 minutes. Add the minced garlic for 1 minute, until the chicken is browned and 165°F inside.",
+      "Add the broccoli in small florets with a splash of water for 3 minutes, until bright green. Push it aside and scramble the eggs in the gap until set. Tip everything onto a plate.",
+      "Wipe out the wok and heat the rest of the oil until it just smokes. Add the noodles and sauce. Toss gently for 2 minutes, letting them sit in between so they char a little.",
+      "Toss everything back in for 1 minute with a good grind of pepper. If your wok is small, fry the noodles in two rounds."
+    ]
+  },
+  {
+    "id": "chicken-satay",
+    "name": "Chicken Satay with Peanut Sauce",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 25,
+    "cookMinutes": 25,
+    "caloriesPerServing": 790,
+    "cuisine": "thai",
+    "tags": [
+      "oven",
+      "sheet-pan"
+    ],
+    "hue": 86,
+    "glyph": "skewer",
+    "sourceUrl": "https://www.onceuponachef.com/recipes/chicken-satay.html",
+    "gear": [
+      {
+        "id": "sheet-pan"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "pot"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "whisk"
+      },
+      {
+        "id": "tongs"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "id": "coconut-milk",
+        "qty": 1,
+        "unit": "can"
+      },
+      {
+        "id": "peanut-butter",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "curry-paste",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "brown-sugar",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "clove"
+      },
+      {
+        "id": "turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "coriander",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "lime",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "cucumber",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "skewer",
+        "qty": 12,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the chicken to the fridge to thaw",
+        "hoursBefore": 24
+      },
+      {
+        "type": "marinate",
+        "text": "Mix the chicken with the coconut marinade and chill it",
+        "hoursBefore": 4
+      }
+    ],
+    "steps": [
+      "Cut the chicken into 1-inch strips. Mix in a bowl with ¼ cup of the coconut milk, 2 tbsp of the soy sauce, 1 tbsp of the brown sugar, the minced garlic, turmeric and coriander. Cover and chill 2 to 12 hours.",
+      "Soak the skewers in water for 30 minutes so they don't catch fire. Start the rice in a pot.",
+      "Heat the broiler with a rack about 6 inches under it. Thread the chicken onto the skewers, lay them on an oiled sheet pan and throw out the used marinade.",
+      "Broil 5 to 6 minutes a side, until charred at the edges and 165°F inside.",
+      "Meanwhile, whisk the rest of the coconut milk, soy sauce and brown sugar with the peanut butter and curry paste in a saucepan. Simmer on low 4 minutes, until thick. Take it off the heat and add the lime juice.",
+      "Serve the skewers with the rice, sliced cucumber and a lot of the peanut sauce."
+    ]
+  },
+  {
+    "id": "weeknight-khao-soi",
+    "name": "Weeknight Khao Soi (Curry Noodle Soup)",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 50,
+    "caloriesPerServing": 730,
+    "cuisine": "thai",
+    "tags": [
+      "soup",
+      "noodles",
+      "spicy",
+      "comfort"
+    ],
+    "hue": 36,
+    "glyph": "bowl",
+    "sourceUrl": "https://www.cbc.ca/life/food/weeknight-chicken-khao-soi-pailin-chongchitnant-sabai-1.6833348",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "colander"
+      },
+      {
+        "id": "ladle"
+      },
+      {
+        "id": "whisk"
+      },
+      {
+        "id": "tongs"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "drumstick",
+        "qty": 2,
+        "unit": "lb"
+      },
+      {
+        "id": "egg-noodle",
+        "qty": 10,
+        "unit": "oz"
+      },
+      {
+        "id": "coconut-milk",
+        "qty": 1,
+        "unit": "can"
+      },
+      {
+        "id": "chicken-broth",
+        "qty": 3,
+        "unit": "cup"
+      },
+      {
+        "id": "curry-paste",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "curry-powder",
+        "qty": 3,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "brown-sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "red-onion",
+        "qty": 0.5,
+        "unit": "each"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "lime",
+        "qty": 1,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the chicken to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Don't shake the can. Bubble ¼ cup of the thick coconut milk in a pot over medium heat. Stir in the curry paste, curry powder and turmeric for 2 to 3 minutes, until thick and dark.",
+      "Whisk in the rest of the coconut milk, the broth, brown sugar and soy sauce, and bring to a boil.",
+      "Add the drumsticks. Simmer on medium-low 35 to 40 minutes with the lid half off, until the meat pulls away from the bone and reads at least 165°F.",
+      "Near the end, boil the egg noodles in a saucepan as the pack says, usually 6 to 8 minutes. Drain them and divide among four bowls.",
+      "Set 2 drumsticks in each bowl and ladle the curry over the noodles.",
+      "Top with thinly sliced red onion and cilantro and squeeze in the lime. The sharp stuff matters, because the soup is rich."
+    ]
+  },
+  {
+    "id": "shortcut-massaman-beef",
+    "name": "Shortcut Massaman Beef Curry",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 135,
+    "caloriesPerServing": 900,
+    "cuisine": "thai",
+    "tags": [
+      "comfort",
+      "weekend",
+      "make-ahead",
+      "freezes-well"
+    ],
+    "hue": 13,
+    "glyph": "pot",
+    "sourceUrl": "https://www.wellplated.com/massaman-curry/",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "tongs"
+      },
+      {
+        "id": "dutch-oven",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "stew-beef",
+        "qty": 1.25,
+        "unit": "lb"
+      },
+      {
+        "id": "baby-potato",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "curry-paste",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "coriander",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "cinnamon",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "star-anise",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "coconut-milk",
+        "qty": 1,
+        "unit": "can"
+      },
+      {
+        "id": "beef-broth",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "peanut-butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "fish-sauce",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "brown-sugar",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "peanut",
+        "qty": 0.33,
+        "unit": "cup"
+      },
+      {
+        "id": "lime",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "rice",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the beef to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Brown the beef in the oil in a pot over medium-high heat, in two batches of about 5 minutes. Take it out.",
+      "Turn the heat to medium and soften the chopped onion for 3 minutes. Stir in the curry paste, cumin, coriander and cinnamon for 2 minutes, until dark and toasty.",
+      "Add the coconut milk, broth, star anise, fish sauce, brown sugar and the beef. Cover and simmer on low 75 to 90 minutes, stirring now and then.",
+      "Stir in the peanut butter and the potatoes, halved. Simmer 25 to 30 minutes with the lid off, until the potatoes are tender and the beef comes apart with a fork. Start the rice in a saucepan.",
+      "Take out the star anise. Stir in the lime juice and half the peanuts. A little red oil on top is normal.",
+      "Serve over the rice with the rest of the peanuts, chopped."
+    ]
   }
 ]
