@@ -10,7 +10,8 @@
     "build": "vite build",
     "serve": "node server/server.mjs",
     "apk": "node tools/build-apk.mjs",
-    "package": "node tools/package.mjs"
+    "package": "node tools/package.mjs",
+    "recipes": "node tools/recipes.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^7.6.11",

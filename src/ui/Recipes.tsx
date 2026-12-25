@@ -16,7 +16,7 @@ import type { Route } from './nav.ts';
 export const tagLabel = (t: string) => (t[0].toUpperCase() + t.slice(1)).replace(/-/g, ' ').replace('Bbq', 'BBQ');
 export const priceLabel = (r: Recipe, servings: number) => { const c = recipeCost(r, servings); return c ? `$${Math.max(1, Math.round(c))}` : 'Free'; };
 const TAGS = ['quick', 'vegetarian', 'healthy', 'comfort', 'one-pot', 'sheet-pan', 'make-ahead', 'no-cook', 'spicy', 'seafood'];
-const cuisineLabel = (c: Cuisine) => (c === 'mystery' ? 'Origin unknown' : tagLabel(c));
+const cuisineLabel = (c: Cuisine) => (c === 'mystery' ? 'Origin unknown' : c.split('-').map(tagLabel).join(' '));
 const styles = (r: Recipe) => [cuisineLabel(r.cuisine), ...r.tags.map(tagLabel)];
 
 export function Facts({ r, servings }: { r: Recipe; servings: number }) {

@@ -60,6 +60,14 @@ npm run typecheck
 | `src/platform.ts` | Everything that differs between Android and a browser |
 | `server/server.mjs` | The web server, no dependencies |
 
-To add a recipe, add an object to `src/data/recipes.json` that uses ingredient and gear ids from the other two files, then run `npm test`. The tests catch unknown ids, units that can't be merged, absurd amounts, wrong calories and meat in vegetarian recipes.
+To add recipes in bulk, hand [the recipe mission](docs/RECIPE-MISSION.md) to a person or an AI agent and put the JSON files they return in `recipes-inbox/`. Then (Node.js 24):
+
+```
+npm run recipes -- check    # what is wrong with them, changes nothing
+npm run recipes -- merge    # add the ones that pass, leave out the rest
+npm test
+```
+
+To add one by hand, add an object to `src/data/recipes.json` that uses ingredient and gear ids from the other two files, then run `npm test`. The tests catch unknown ids, units that can't be merged, absurd amounts, wrong calories and meat in vegetarian recipes.
 
 Prices are rough US averages, not live. Staples like eggs, milk, chicken and beef follow 2026 averages that price trackers publish from Bureau of Labor Statistics data; the rest are estimates of store-brand prices.

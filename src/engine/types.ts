@@ -57,10 +57,13 @@ export interface Advance {
 }
 
 /** In the order they are listed. */
-export const CUISINES = ['american', 'mexican', 'italian', 'chinese', 'japanese', 'korean', 'thai', 'indian', 'mediterranean', 'european', 'mystery'] as const;
+export const CUISINES = [
+  'american', 'southern', 'mexican', 'latin-american', 'caribbean', 'italian', 'french', 'european', 'mediterranean', 'middle-eastern', 'african',
+  'indian', 'chinese', 'japanese', 'korean', 'vietnamese', 'thai', 'filipino', 'mystery',
+] as const;
 export type Cuisine = (typeof CUISINES)[number];
 /** So searching "asian" still finds them. */
-export const ASIAN: Cuisine[] = ['chinese', 'japanese', 'korean', 'thai', 'indian'];
+export const ASIAN: Cuisine[] = ['chinese', 'japanese', 'korean', 'vietnamese', 'thai', 'filipino', 'indian'];
 
 export interface Recipe {
   id: string;

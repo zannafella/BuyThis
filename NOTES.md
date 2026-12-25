@@ -18,6 +18,10 @@ Started 2026-12-24 from ZannaFella's "BuyThis concept v2" and the HTML prototype
 
 - **Logo:** ZannaFella's mockup, redrawn in `src/art/mark.svg`. The screens read that file directly; after changing it run `node tools/make-icons.mjs` for the app icons and README logo, and copy the paths into `ic_stat_buythis.xml` (notification icon).
 
+- **More recipes come from agents** the user runs with `docs/RECIPE-MISSION.md` (since 2026-12-24). They write to `recipes-inbox/` (git-ignored: unreviewed). `src/engine/rules.ts` decides what passes and works out calories, "quick" and "vegetarian"; `tools/recipes.mjs` checks and merges. The rules can't judge taste, copied wording, or whether a link is real: read the batches before merging. After a merge: `npm test`, read `git diff`, then raise the version and release.
+- No ready-made recipe database was used: RecipeNLG is for non-commercial research only, and TheMealDB's terms were not confirmed.
+- **Releases:** `npm run apk`, `npm run package`, then `../General Tools/gh_release.py` with `--zip` for the APK and for the website zip.
+
 ## Traps
 
 - **Bars and notches:** `MainActivity` pads the page by the size of the status bar, gesture bar, notch and keyboard; `BarsPlugin` colours those strips. The official status bar plugin was removed: by default it drew the page behind the bar, which cut off every header on a real phone (first phone test, 2026-12-24).
