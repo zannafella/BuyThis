@@ -1,6 +1,8 @@
 // Serves the built website (dist/) to this PC and to phones on the same network. No dependencies.
-//   node server/server.mjs [--port 8080] [--local]
+//   node server/server.mjs [--port 8080] [--local] [--background]
 // --local: only this PC can open it.
+// --background: no window. What it would have printed goes to buythis-server.log in the temp folder.
+import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import http from 'node:http';
 import os from 'node:os';
@@ -22,6 +24,13 @@ const TYPES = {
 if (!fs.existsSync(path.join(dist, 'index.html'))) {
   console.error('The website has not been built yet. Run:  npm install  then  npm run build');
   process.exit(1);
+}
+
+if (args.includes('--background')) {
+  const log = fs.openSync(path.join(os.tmpdir(), 'buythis-server.log'), 'w');
+  // "--hidden" does nothing itself: it is how server/startup.ps1 recognises this copy when turning it off.
+  spawn(process.execPath, [process.argv[1], ...args.filter((a) => a !== '--background'), '--hidden'], { cwd: root, detached: true, windowsHide: true, stdio: ['ignore', log, log] }).unref();
+  process.exit(0);
 }
 
 /** Addresses other devices on the same network can use, the likeliest first. Looked up each time: Wi-Fi can change. */
@@ -83,5 +92,5 @@ server.listen(port, local ? '127.0.0.1' : '0.0.0.0', () => {
     if (fs.existsSync(apk)) console.log(`\n  Android app:     add /BuyThis.apk to the phone address`);
     console.log('\n  "localhost" only works on this PC. Phones need the other address and the same Wi-Fi. If Windows asks, allow access.');
   }
-  console.log('  Close this window to stop.\n');
+  if (!args.includes('--hidden')) console.log('  Close this window to stop.\n');
 });

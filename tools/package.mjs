@@ -10,7 +10,7 @@ for (const f of ['dist/index.html', 'release/BuyThis.apk']) if (!fs.existsSync(p
 
 fs.rmSync(dir, { recursive: true, force: true });
 fs.rmSync(zip, { force: true });
-for (const f of ['dist', 'server', 'Start BuyThis.bat', 'release/BuyThis.apk']) fs.cpSync(path.join(root, f), path.join(dir, f), { recursive: true });
+for (const f of ['dist', 'server', 'Start BuyThis.bat', 'Start with Windows.bat', 'release/BuyThis.apk']) fs.cpSync(path.join(root, f), path.join(dir, f), { recursive: true });
 fs.writeFileSync(path.join(dir, 'README.txt'), [
   'BuyThis, by ZannaFella', '',
   '1. Install Node.js 22 or newer: https://nodejs.org',

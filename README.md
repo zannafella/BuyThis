@@ -21,7 +21,7 @@ The [latest release](https://github.com/zannafella/BuyThis/releases/latest) has:
 
 Needs [Node.js](https://nodejs.org) 22 or newer.
 
-On Windows, double-click `Start BuyThis.bat`. Anywhere else:
+On Windows, double-click `Start BuyThis.bat`. To have it start with Windows and run without a window, double-click `Start with Windows.bat`; do it again to turn that off. Anywhere else:
 
 ```
 npm install
