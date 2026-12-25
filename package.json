@@ -1,6 +1,6 @@
 {
   "name": "buythis",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,7 +9,8 @@
     "test": "node --test tests/*.test.ts",
     "build": "vite build",
     "serve": "node server/server.mjs",
-    "apk": "node tools/build-apk.mjs"
+    "apk": "node tools/build-apk.mjs",
+    "package": "node tools/package.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^7.6.11",

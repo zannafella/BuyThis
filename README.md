@@ -10,7 +10,14 @@ By ZannaFella. Runs as a website you host yourself and as an Android app, from t
 - **Gear you're missing**, and only that
 - **Reminders** counted back from dinner, plus "thaw the chicken" the night before
 
-## Website
+## Download
+
+The [latest release](https://github.com/zannafella/BuyThis/releases/latest) has:
+
+- **BuyThis.apk:** the Android app (Android 6 or newer)
+- **BuyThis-website.zip:** the website, ready to run. Unzip it and double-click `Start BuyThis.bat`. It needs [Node.js](https://nodejs.org) 22 or newer, nothing else.
+
+## Website from source
 
 Needs [Node.js](https://nodejs.org) 22 or newer.
 
@@ -26,7 +33,7 @@ It prints the address for this PC and for phones on the same Wi-Fi. Add `-- --po
 
 Browsers only allow notifications on HTTPS or on the PC itself, and only while the page is open. For real reminders use the Android app, or add them to your calendar from the Week screen.
 
-## Android app
+## Android app from source
 
 Build the APK with JDK 21 and an Android SDK (platform 35):
 
