@@ -1,0 +1,4558 @@
+[
+  {
+    "id": "pancakes",
+    "name": "Fluffy Pancakes",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 530,
+    "tags": [
+      "weekend",
+      "griddle",
+      "vegetarian"
+    ],
+    "hue": 40,
+    "glyph": "pancake",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "bowl" },
+      { "id": "whisk" },
+      { "id": "skillet" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "flour", "qty": 2, "unit": "cup" },
+      { "id": "sugar", "qty": 2, "unit": "tbsp" },
+      { "id": "baking-powder", "qty": 4, "unit": "tsp" },
+      { "id": "egg", "qty": 2, "unit": "each" },
+      { "id": "milk", "qty": 1.5, "unit": "cup" },
+      { "id": "butter", "qty": 3, "unit": "tbsp" },
+      { "id": "maple-syrup", "qty": 0.5, "unit": "cup" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Whisk the flour, sugar, baking powder and a pinch of salt.",
+      "Beat in the eggs, milk and 2 tbsp melted butter. Lumps are fine.",
+      "Pour ¼-cup rounds into a buttered skillet over medium heat.",
+      "Flip when the bubbles pop, about 2 minutes. Serve with syrup."
+    ]
+  },
+  {
+    "id": "cheesy-eggs",
+    "name": "Cheesy Eggs & Toast",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "caloriesPerServing": 400,
+    "tags": [
+      "stovetop",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 50,
+    "glyph": "egg",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "spatula" },
+      { "id": "toaster" }
+    ],
+    "ingredients": [
+      { "id": "egg", "qty": 8, "unit": "each" },
+      { "id": "cheddar", "qty": 2, "unit": "oz" },
+      { "id": "butter", "qty": 2, "unit": "tbsp" },
+      { "id": "bread", "qty": 8, "unit": "slice" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Start the toast.",
+      "Whisk the eggs with salt and pepper.",
+      "Cook low in a buttered skillet, stirring, until just set.",
+      "Fold in the cheddar off the heat."
+    ]
+  },
+  {
+    "id": "overnight-oats",
+    "name": "PB Banana Overnight Oats",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "caloriesPerServing": 400,
+    "tags": [
+      "make-ahead",
+      "no-cook",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 30,
+    "glyph": "bowl",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "oats", "qty": 2, "unit": "cup" },
+      { "id": "milk", "qty": 2, "unit": "cup" },
+      { "id": "peanut-butter", "qty": 4, "unit": "tbsp" },
+      { "id": "banana", "qty": 2, "unit": "each" },
+      { "id": "honey", "qty": 2, "unit": "tbsp" }
+    ],
+    "advance": [
+      { "type": "prep", "text": "Mix the overnight oats", "hoursBefore": 12 }
+    ],
+    "steps": [
+      "The night before, stir the oats, milk, peanut butter and honey.",
+      "Cover and refrigerate overnight.",
+      "Top with sliced banana in the morning."
+    ]
+  },
+  {
+    "id": "breakfast-burritos",
+    "name": "Breakfast Burritos",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 530,
+    "tags": [
+      "handheld",
+      "freezes-well"
+    ],
+    "hue": 22,
+    "glyph": "wrap",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "egg", "qty": 6, "unit": "each" },
+      { "id": "flour-tortilla", "qty": 4, "unit": "each" },
+      { "id": "smoked-sausage", "qty": 7, "unit": "oz" },
+      { "id": "cheddar", "qty": 4, "unit": "oz" },
+      { "id": "bell-pepper", "qty": 1, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Brown the diced sausage and pepper.",
+      "Add the beaten eggs and scramble until set.",
+      "Fill warm tortillas, top with cheddar and roll tight."
+    ]
+  },
+  {
+    "id": "french-toast",
+    "name": "Cinnamon French Toast",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "caloriesPerServing": 410,
+    "tags": [
+      "weekend",
+      "griddle",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 34,
+    "glyph": "pancake",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "bowl" },
+      { "id": "whisk" },
+      { "id": "skillet" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "bread", "qty": 8, "unit": "slice" },
+      { "id": "egg", "qty": 4, "unit": "each" },
+      { "id": "milk", "qty": 0.75, "unit": "cup" },
+      { "id": "cinnamon", "qty": 1, "unit": "tsp" },
+      { "id": "vanilla", "qty": 1, "unit": "tsp" },
+      { "id": "butter", "qty": 2, "unit": "tbsp" },
+      { "id": "maple-syrup", "qty": 0.5, "unit": "cup" }
+    ],
+    "advance": [],
+    "steps": [
+      "Whisk the eggs, milk, cinnamon and vanilla.",
+      "Soak each slice for about 20 seconds a side.",
+      "Fry in butter over medium heat until golden, 2 to 3 minutes a side.",
+      "Serve with syrup."
+    ]
+  },
+  {
+    "id": "yogurt-parfaits",
+    "name": "Berry Yogurt Parfaits",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 0,
+    "caloriesPerServing": 450,
+    "tags": [
+      "no-cook",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 330,
+    "glyph": "bowl",
+    "sourceUrl": null,
+    "gear": [],
+    "ingredients": [
+      { "id": "yogurt", "qty": 3, "unit": "cup" },
+      { "id": "blueberry", "qty": 2, "unit": "cup" },
+      { "id": "granola", "qty": 1.5, "unit": "cup" },
+      { "id": "honey", "qty": 4, "unit": "tbsp" }
+    ],
+    "advance": [],
+    "steps": [
+      "Spoon a layer of yogurt into four glasses.",
+      "Add berries and granola, then repeat.",
+      "Drizzle with honey and eat before the granola goes soft."
+    ]
+  },
+  {
+    "id": "hash-skillet",
+    "name": "Sausage Hash Skillet",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 490,
+    "tags": [
+      "one-pan",
+      "hearty"
+    ],
+    "hue": 18,
+    "glyph": "pan",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "hash-brown", "qty": 20, "unit": "oz" },
+      { "id": "smoked-sausage", "qty": 7, "unit": "oz" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "bell-pepper", "qty": 1, "unit": "each" },
+      { "id": "egg", "qty": 4, "unit": "each" },
+      { "id": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "cheddar", "qty": 2, "unit": "oz" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Heat the oil and press the hash browns into the skillet. Leave them alone for 6 minutes.",
+      "Add the sliced sausage, onion and pepper; turn everything now and then for 8 minutes.",
+      "Make four wells, crack in the eggs and cover until the whites set.",
+      "Scatter over the cheddar."
+    ]
+  },
+  {
+    "id": "banana-pancakes",
+    "name": "Banana Oat Pancakes",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "caloriesPerServing": 420,
+    "tags": [
+      "griddle",
+      "healthy",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 46,
+    "glyph": "pancake",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "blender" },
+      { "id": "skillet" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "banana", "qty": 3, "unit": "each" },
+      { "id": "egg", "qty": 4, "unit": "each" },
+      { "id": "oats", "qty": 2, "unit": "cup" },
+      { "id": "milk", "qty": 0.5, "unit": "cup" },
+      { "id": "baking-powder", "qty": 2, "unit": "tsp" },
+      { "id": "cinnamon", "qty": 1, "unit": "tsp" },
+      { "id": "butter", "qty": 1, "unit": "tbsp" },
+      { "id": "maple-syrup", "qty": 0.33, "unit": "cup" }
+    ],
+    "advance": [],
+    "steps": [
+      "Blend everything except the butter and syrup until smooth.",
+      "Let the batter sit for 3 minutes to thicken.",
+      "Cook small rounds in butter over medium-low, 2 minutes a side.",
+      "Serve with syrup."
+    ]
+  },
+  {
+    "id": "avocado-toast",
+    "name": "Avocado Toast with Eggs",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "caloriesPerServing": 500,
+    "tags": [
+      "healthy",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 90,
+    "glyph": "egg",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "toaster" },
+      { "id": "skillet" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "bread", "qty": 8, "unit": "slice" },
+      { "id": "avocado", "qty": 3, "unit": "each" },
+      { "id": "egg", "qty": 8, "unit": "each" },
+      { "id": "lemon", "qty": 0.5, "unit": "each" },
+      { "id": "red-pepper-flake", "qty": 0.5, "unit": "tsp" },
+      { "id": "butter", "qty": 1, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Toast the bread.",
+      "Mash the avocado with lemon juice and salt.",
+      "Fry the eggs in butter until the whites are set.",
+      "Spread, top with the eggs and finish with pepper flakes."
+    ]
+  },
+  {
+    "id": "egg-muffins",
+    "name": "Ham & Cheese Egg Muffins",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 450,
+    "tags": [
+      "make-ahead",
+      "oven"
+    ],
+    "hue": 52,
+    "glyph": "egg",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "muffin-tin" },
+      { "id": "bowl" },
+      { "id": "whisk" }
+    ],
+    "ingredients": [
+      { "id": "egg", "qty": 10, "unit": "each" },
+      { "id": "ham", "qty": 5, "unit": "oz" },
+      { "id": "cheddar", "qty": 4, "unit": "oz" },
+      { "id": "spinach", "qty": 3, "unit": "oz" },
+      { "id": "milk", "qty": 0.25, "unit": "cup" },
+      { "id": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" },
+      { "id": "bread", "qty": 4, "unit": "slice" }
+    ],
+    "advance": [],
+    "steps": [
+      "Heat the oven to 350°F and oil a 12-cup muffin tin.",
+      "Whisk the eggs and milk with salt and pepper.",
+      "Divide the chopped ham, spinach and cheddar between the cups and pour in the egg.",
+      "Bake 18 to 20 minutes, until set in the middle. Serve with toast."
+    ]
+  },
+  {
+    "id": "breakfast-sandwiches",
+    "name": "Bacon Egg Breakfast Sandwiches",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "caloriesPerServing": 400,
+    "tags": [
+      "handheld",
+      "quick"
+    ],
+    "hue": 26,
+    "glyph": "sandwich",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "spatula" },
+      { "id": "toaster" }
+    ],
+    "ingredients": [
+      { "id": "english-muffin", "qty": 4, "unit": "each" },
+      { "id": "bacon", "qty": 8, "unit": "slice" },
+      { "id": "egg", "qty": 4, "unit": "each" },
+      { "id": "sliced-cheese", "qty": 4, "unit": "slice" },
+      { "id": "butter", "qty": 1, "unit": "tbsp" }
+    ],
+    "advance": [],
+    "steps": [
+      "Cook the bacon until crisp, then pour off most of the fat.",
+      "Toast and butter the muffins.",
+      "Fry the eggs, breaking the yolks if you want less mess.",
+      "Stack the egg, cheese and bacon while everything is hot."
+    ]
+  },
+  {
+    "id": "baked-oatmeal",
+    "name": "Blueberry Baked Oatmeal",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 35,
+    "caloriesPerServing": 510,
+    "tags": [
+      "make-ahead",
+      "oven",
+      "vegetarian"
+    ],
+    "hue": 250,
+    "glyph": "bowl",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "bowl" },
+      { "id": "baking-dish" }
+    ],
+    "ingredients": [
+      { "id": "oats", "qty": 3, "unit": "cup" },
+      { "id": "milk", "qty": 2, "unit": "cup" },
+      { "id": "egg", "qty": 2, "unit": "each" },
+      { "id": "blueberry", "qty": 1.5, "unit": "cup" },
+      { "id": "brown-sugar", "qty": 5, "unit": "tbsp" },
+      { "id": "baking-powder", "qty": 1, "unit": "tsp" },
+      { "id": "cinnamon", "qty": 2, "unit": "tsp" },
+      { "id": "butter", "qty": 3, "unit": "tbsp" }
+    ],
+    "advance": [],
+    "steps": [
+      "Heat the oven to 375°F and butter the baking dish.",
+      "Mix the oats, sugar, baking powder and cinnamon, then stir in the milk, eggs and melted butter.",
+      "Fold in the blueberries and spread in the dish.",
+      "Bake 35 minutes, until the top is golden and the middle is set."
+    ]
+  },
+  {
+    "id": "berry-smoothies",
+    "name": "Berry Banana Smoothies",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "caloriesPerServing": 330,
+    "tags": [
+      "no-cook",
+      "healthy",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 310,
+    "glyph": "cup",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "blender" }
+    ],
+    "ingredients": [
+      { "id": "frozen-berry", "qty": 3, "unit": "cup" },
+      { "id": "banana", "qty": 2, "unit": "each" },
+      { "id": "yogurt", "qty": 1.5, "unit": "cup" },
+      { "id": "milk", "qty": 2, "unit": "cup" },
+      { "id": "honey", "qty": 2, "unit": "tbsp" },
+      { "id": "oats", "qty": 0.5, "unit": "cup" }
+    ],
+    "advance": [],
+    "steps": [
+      "Put the milk and yogurt in the blender first.",
+      "Add everything else and blend until smooth, about a minute.",
+      "Too thick? Add a splash more milk."
+    ]
+  },
+  {
+    "id": "waffles",
+    "name": "Crispy Waffles",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 600,
+    "tags": [
+      "weekend",
+      "vegetarian"
+    ],
+    "hue": 42,
+    "glyph": "pancake",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "bowl" },
+      { "id": "whisk" },
+      { "id": "waffle-iron" }
+    ],
+    "ingredients": [
+      { "id": "flour", "qty": 2, "unit": "cup" },
+      { "id": "baking-powder", "qty": 3, "unit": "tsp" },
+      { "id": "sugar", "qty": 1, "unit": "tbsp" },
+      { "id": "egg", "qty": 2, "unit": "each" },
+      { "id": "milk", "qty": 1.75, "unit": "cup" },
+      { "id": "butter", "qty": 6, "unit": "tbsp" },
+      { "id": "maple-syrup", "qty": 0.5, "unit": "cup" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Whisk the dry ingredients.",
+      "Add the eggs, milk and melted butter and stir until just combined.",
+      "Cook in a hot waffle iron until the steam stops.",
+      "Keep them in a single layer, not a stack, so they stay crisp."
+    ]
+  },
+  {
+    "id": "biscuits-gravy",
+    "name": "Biscuits & Sausage Gravy",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 25,
+    "caloriesPerServing": 780,
+    "tags": [
+      "comfort",
+      "hearty"
+    ],
+    "hue": 24,
+    "glyph": "pan",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" },
+      { "id": "skillet" },
+      { "id": "whisk" }
+    ],
+    "ingredients": [
+      { "id": "biscuit-dough", "qty": 1, "unit": "can" },
+      { "id": "italian-sausage", "qty": 1, "unit": "lb" },
+      { "id": "flour", "qty": 0.25, "unit": "cup" },
+      { "id": "milk", "qty": 2.5, "unit": "cup" },
+      { "id": "butter", "qty": 1, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Bake the biscuits following the can.",
+      "Brown the sausage in the skillet, breaking it up small.",
+      "Stir in the butter and flour and cook for 1 minute.",
+      "Whisk in the milk slowly and simmer until thick, about 5 minutes. Season with plenty of pepper.",
+      "Ladle over split biscuits."
+    ]
+  },
+  {
+    "id": "shakshuka",
+    "name": "Shakshuka",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "caloriesPerServing": 590,
+    "tags": [
+      "one-pan",
+      "mediterranean",
+      "vegetarian"
+    ],
+    "hue": 8,
+    "glyph": "pan",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "crushed-tomato", "qty": 1, "unit": "can" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "bell-pepper", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "cumin", "qty": 2, "unit": "tsp" },
+      { "id": "paprika", "qty": 2, "unit": "tsp" },
+      { "id": "egg", "qty": 8, "unit": "each" },
+      { "id": "feta", "qty": 4, "unit": "oz" },
+      { "id": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "baguette", "qty": 1, "unit": "each" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Soften the sliced onion and pepper in the oil for 8 minutes.",
+      "Add the garlic, cumin and paprika for 1 minute, then the tomatoes. Simmer 8 minutes.",
+      "Make eight wells and crack in the eggs. Cover until the whites set, about 6 minutes.",
+      "Crumble over the feta and scoop up with bread."
+    ]
+  },
+  {
+    "id": "breakfast-tacos",
+    "name": "Potato & Egg Breakfast Tacos",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 510,
+    "tags": [
+      "mexican",
+      "handheld",
+      "vegetarian"
+    ],
+    "hue": 48,
+    "glyph": "taco",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "hash-brown", "qty": 12, "unit": "oz" },
+      { "id": "egg", "qty": 6, "unit": "each" },
+      { "id": "corn-tortilla", "qty": 12, "unit": "each" },
+      { "id": "cheddar", "qty": 3, "unit": "oz" },
+      { "id": "salsa", "qty": 1, "unit": "cup" },
+      { "id": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Crisp the hash browns in the oil, about 8 minutes.",
+      "Push them aside, scramble the eggs, then mix together.",
+      "Warm the tortillas in a dry pan or over a flame.",
+      "Fill and top with cheddar and salsa."
+    ]
+  },
+  {
+    "id": "granola-pb-toast",
+    "name": "Peanut Butter Granola Toast",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "caloriesPerServing": 480,
+    "tags": [
+      "no-cook",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 32,
+    "glyph": "sandwich",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "toaster" }
+    ],
+    "ingredients": [
+      { "id": "bread", "qty": 8, "unit": "slice" },
+      { "id": "peanut-butter", "qty": 8, "unit": "tbsp" },
+      { "id": "banana", "qty": 2, "unit": "each" },
+      { "id": "granola", "qty": 0.5, "unit": "cup" },
+      { "id": "honey", "qty": 2, "unit": "tbsp" }
+    ],
+    "advance": [],
+    "steps": [
+      "Toast the bread.",
+      "Spread with peanut butter and cover with sliced banana.",
+      "Add a crunch of granola and a thread of honey."
+    ]
+  },
+  {
+    "id": "grilled-cheese",
+    "name": "Grilled Cheese & Tomato Soup",
+    "meals": [
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "caloriesPerServing": 600,
+    "tags": [
+      "comfort",
+      "stovetop",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 10,
+    "glyph": "sandwich",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "saucepan" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "bread", "qty": 8, "unit": "slice" },
+      { "id": "cheddar", "qty": 8, "unit": "oz" },
+      { "id": "butter", "qty": 3, "unit": "tbsp" },
+      { "id": "tomato-soup", "qty": 2, "unit": "can" },
+      { "id": "milk", "qty": 1, "unit": "cup" }
+    ],
+    "advance": [],
+    "steps": [
+      "Warm the soup with the milk in the saucepan.",
+      "Butter the bread and fill with cheddar.",
+      "Cook in the skillet over medium-low, 3 minutes a side.",
+      "Cut diagonally. This is non-negotiable."
+    ]
+  },
+  {
+    "id": "turkey-club-wraps",
+    "name": "Turkey Club Wraps",
+    "meals": [
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 5,
+    "caloriesPerServing": 390,
+    "tags": [
+      "handheld",
+      "quick"
+    ],
+    "hue": 110,
+    "glyph": "wrap",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "tongs" }
+    ],
+    "ingredients": [
+      { "id": "flour-tortilla", "qty": 4, "unit": "each" },
+      { "id": "deli-turkey", "qty": 9, "unit": "oz" },
+      { "id": "bacon", "qty": 8, "unit": "slice" },
+      { "id": "lettuce", "qty": 0.5, "unit": "head" },
+      { "id": "tomato", "qty": 2, "unit": "each" },
+      { "id": "mayo", "qty": 3, "unit": "tbsp" }
+    ],
+    "advance": [],
+    "steps": [
+      "Crisp the bacon in the skillet.",
+      "Spread the tortillas with mayo, then layer turkey, bacon, lettuce and sliced tomato.",
+      "Roll tight and halve."
+    ]
+  },
+  {
+    "id": "chicken-caesar",
+    "name": "Chicken Caesar Salad",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 550,
+    "tags": [
+      "salad",
+      "skillet"
+    ],
+    "hue": 80,
+    "glyph": "salad",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "bowl" },
+      { "id": "tongs" }
+    ],
+    "ingredients": [
+      { "id": "chicken-breast", "qty": 1.5, "unit": "lb" },
+      { "id": "romaine", "qty": 2, "unit": "head" },
+      { "id": "parmesan", "qty": 0.5, "unit": "cup" },
+      { "id": "crouton", "qty": 2, "unit": "cup" },
+      { "id": "caesar-dressing", "qty": 0.5, "unit": "cup" },
+      { "id": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Season the chicken and sear in the oil, about 6 minutes a side, to 165°F inside.",
+      "Rest it for 5 minutes, then slice.",
+      "Toss the chopped romaine with the dressing, parmesan and croutons.",
+      "Top with the chicken."
+    ]
+  },
+  {
+    "id": "chili-dogs",
+    "name": "Chili Dogs",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "caloriesPerServing": 790,
+    "tags": [
+      "american",
+      "stovetop",
+      "quick"
+    ],
+    "hue": 28,
+    "glyph": "hotdog",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "saucepan" },
+      { "id": "skillet" },
+      { "id": "tongs" }
+    ],
+    "ingredients": [
+      { "id": "hot-dog", "qty": 8, "unit": "each" },
+      { "id": "hot-dog-bun", "qty": 8, "unit": "each" },
+      { "id": "canned-chili", "qty": 1, "unit": "can" },
+      { "id": "cheddar", "qty": 4, "unit": "oz" },
+      { "id": "onion", "qty": 1, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Warm the chili in the saucepan.",
+      "Sear the hot dogs in the skillet, about 5 minutes.",
+      "Toast the buns.",
+      "Bun, dog, chili, cheddar, diced onion."
+    ]
+  },
+  {
+    "id": "hamburgers",
+    "name": "Classic Hamburgers",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 660,
+    "tags": [
+      "american",
+      "skillet"
+    ],
+    "hue": 20,
+    "glyph": "burger",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "ground-beef", "qty": 1.5, "unit": "lb" },
+      { "id": "burger-bun", "qty": 4, "unit": "each" },
+      { "id": "cheddar", "qty": 4, "unit": "oz" },
+      { "id": "lettuce", "qty": 0.5, "unit": "head" },
+      { "id": "tomato", "qty": 1, "unit": "each" },
+      { "id": "onion", "qty": 0.5, "unit": "each" },
+      { "id": "ketchup", "qty": 4, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground beef to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Form the beef into 4 patties and salt both sides.",
+      "Sear in a hot skillet, about 4 minutes a side, to 160°F inside.",
+      "Add the cheese for the last minute.",
+      "Build on toasted buns with ketchup, lettuce, tomato and onion."
+    ]
+  },
+  {
+    "id": "veggie-stir-fry",
+    "name": "Veggie Stir-Fry",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 10,
+    "caloriesPerServing": 510,
+    "tags": [
+      "asian",
+      "healthy",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 95,
+    "glyph": "rice",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "wok" },
+      { "id": "saucepan" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "tofu", "qty": 14, "unit": "oz" },
+      { "id": "broccoli", "qty": 1, "unit": "lb" },
+      { "id": "bell-pepper", "qty": 2, "unit": "each" },
+      { "id": "carrot", "qty": 2, "unit": "each" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "soy-sauce", "qty": 4, "unit": "tbsp" },
+      { "id": "rice", "qty": 1.5, "unit": "cup" },
+      { "id": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "id": "cornstarch", "qty": 1, "unit": "tbsp" }
+    ],
+    "advance": [],
+    "steps": [
+      "Start the rice. Press the tofu, cube it and toss it in the cornstarch.",
+      "Sear the tofu in a hot wok until golden, then set it aside.",
+      "Stir-fry the vegetables and garlic for 4 minutes.",
+      "Return the tofu, add the soy sauce and toss for 1 minute."
+    ]
+  },
+  {
+    "id": "tuna-melts",
+    "name": "Tuna Melts",
+    "meals": [
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 10,
+    "caloriesPerServing": 570,
+    "tags": [
+      "comfort",
+      "stovetop",
+      "quick"
+    ],
+    "hue": 200,
+    "glyph": "sandwich",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "bowl" },
+      { "id": "skillet" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "canned-tuna", "qty": 3, "unit": "can" },
+      { "id": "mayo", "qty": 5, "unit": "tbsp" },
+      { "id": "celery", "qty": 2, "unit": "stalk" },
+      { "id": "bread", "qty": 8, "unit": "slice" },
+      { "id": "sliced-cheese", "qty": 8, "unit": "slice" },
+      { "id": "butter", "qty": 2, "unit": "tbsp" },
+      { "id": "lemon", "qty": 0.5, "unit": "each" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Mix the drained tuna, mayo, diced celery and a squeeze of lemon.",
+      "Build the sandwiches with cheese on both sides of the tuna.",
+      "Fry in butter over medium-low until golden, 3 minutes a side."
+    ]
+  },
+  {
+    "id": "quesadillas",
+    "name": "Black Bean Quesadillas",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "caloriesPerServing": 720,
+    "tags": [
+      "mexican",
+      "handheld",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 36,
+    "glyph": "taco",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "spatula" },
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "flour-tortilla", "qty": 8, "unit": "each" },
+      { "id": "black-bean", "qty": 1, "unit": "can" },
+      { "id": "cheddar", "qty": 8, "unit": "oz" },
+      { "id": "frozen-corn", "qty": 1, "unit": "cup" },
+      { "id": "cumin", "qty": 1, "unit": "tsp" },
+      { "id": "salsa", "qty": 1, "unit": "cup" },
+      { "id": "sour-cream", "qty": 0.5, "unit": "cup" }
+    ],
+    "advance": [],
+    "steps": [
+      "Mix the drained beans, corn, cumin and cheddar.",
+      "Spread over half of each tortilla and fold.",
+      "Cook in a dry skillet over medium until crisp, 2 minutes a side.",
+      "Serve with salsa and sour cream."
+    ]
+  },
+  {
+    "id": "greek-salad-pitas",
+    "name": "Greek Salad Pitas",
+    "meals": [
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 0,
+    "caloriesPerServing": 470,
+    "tags": [
+      "no-cook",
+      "mediterranean",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 170,
+    "glyph": "salad",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "pita", "qty": 4, "unit": "each" },
+      { "id": "cucumber", "qty": 1, "unit": "each" },
+      { "id": "tomato", "qty": 2, "unit": "each" },
+      { "id": "red-onion", "qty": 0.5, "unit": "each" },
+      { "id": "feta", "qty": 5, "unit": "oz" },
+      { "id": "chickpea", "qty": 1, "unit": "can" },
+      { "id": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "id": "lemon", "qty": 1, "unit": "each" },
+      { "id": "oregano", "qty": 1, "unit": "tsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Dice the cucumber, tomato and onion.",
+      "Toss with the drained chickpeas, oil, lemon juice and oregano.",
+      "Fold in the feta.",
+      "Stuff into halved pitas."
+    ]
+  },
+  {
+    "id": "chicken-salad",
+    "name": "Chicken Salad Sandwiches",
+    "meals": [
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 460,
+    "tags": [
+      "make-ahead",
+      "handheld"
+    ],
+    "hue": 60,
+    "glyph": "sandwich",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "chicken-breast", "qty": 1, "unit": "lb" },
+      { "id": "mayo", "qty": 6, "unit": "tbsp" },
+      { "id": "celery", "qty": 2, "unit": "stalk" },
+      { "id": "apple", "qty": 1, "unit": "each" },
+      { "id": "bread", "qty": 8, "unit": "slice" },
+      { "id": "lettuce", "qty": 0.25, "unit": "head" },
+      { "id": "lemon", "qty": 0.5, "unit": "each" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Simmer the chicken in salted water for 15 minutes, to 165°F inside. Cool and shred it.",
+      "Mix with the mayo, celery, diced apple and lemon.",
+      "Pile onto bread with lettuce."
+    ]
+  },
+  {
+    "id": "ramen-upgrade",
+    "name": "Actually Good Ramen",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "caloriesPerServing": 530,
+    "tags": [
+      "asian",
+      "comfort",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 16,
+    "glyph": "soup",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "saucepan" }
+    ],
+    "ingredients": [
+      { "id": "ramen", "qty": 4, "unit": "pack" },
+      { "id": "egg", "qty": 4, "unit": "each" },
+      { "id": "green-onion", "qty": 4, "unit": "stalk" },
+      { "id": "spinach", "qty": 4, "unit": "oz" },
+      { "id": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "id": "sesame-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "hot-sauce", "qty": 2, "unit": "tsp" },
+      { "id": "frozen-corn", "qty": 1, "unit": "cup" }
+    ],
+    "advance": [],
+    "steps": [
+      "Boil the eggs for 7 minutes, then cool and peel.",
+      "Cook the ramen with its seasoning, using a little less water than the packet says.",
+      "Stir in the spinach, corn, soy sauce and sesame oil.",
+      "Top with halved eggs, green onion and hot sauce."
+    ]
+  },
+  {
+    "id": "lentil-soup",
+    "name": "Lentil Soup",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 35,
+    "caloriesPerServing": 470,
+    "tags": [
+      "one-pot",
+      "freezes-well",
+      "vegetarian"
+    ],
+    "hue": 32,
+    "glyph": "soup",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "dutch-oven" }
+    ],
+    "ingredients": [
+      { "id": "lentil", "qty": 1.5, "unit": "cup" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "carrot", "qty": 3, "unit": "each" },
+      { "id": "celery", "qty": 2, "unit": "stalk" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "diced-tomato", "qty": 1, "unit": "can" },
+      { "id": "vegetable-broth", "qty": 6, "unit": "cup" },
+      { "id": "cumin", "qty": 2, "unit": "tsp" },
+      { "id": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "spinach", "qty": 3, "unit": "oz" },
+      { "id": "bread", "qty": 4, "unit": "slice" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Soften the diced onion, carrot and celery in the oil, 6 minutes.",
+      "Stir in the garlic and cumin, then the lentils, tomatoes and broth.",
+      "Simmer 25 to 30 minutes, until the lentils are tender.",
+      "Wilt in the spinach and serve with bread."
+    ]
+  },
+  {
+    "id": "minestrone",
+    "name": "Minestrone",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "caloriesPerServing": 460,
+    "tags": [
+      "one-pot",
+      "italian",
+      "vegetarian"
+    ],
+    "hue": 14,
+    "glyph": "soup",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" }
+    ],
+    "ingredients": [
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "carrot", "qty": 2, "unit": "each" },
+      { "id": "celery", "qty": 2, "unit": "stalk" },
+      { "id": "zucchini", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "diced-tomato", "qty": 2, "unit": "can" },
+      { "id": "white-bean", "qty": 1, "unit": "can" },
+      { "id": "macaroni", "qty": 6, "unit": "oz" },
+      { "id": "vegetable-broth", "qty": 6, "unit": "cup" },
+      { "id": "italian-seasoning", "qty": 2, "unit": "tsp" },
+      { "id": "parmesan", "qty": 0.5, "unit": "cup" },
+      { "id": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Cook the diced onion, carrot and celery in the oil for 6 minutes.",
+      "Add the garlic, seasoning, tomatoes and broth and simmer 10 minutes.",
+      "Add the zucchini, beans and macaroni and cook until the pasta is tender, about 9 minutes.",
+      "Serve under a pile of parmesan."
+    ]
+  },
+  {
+    "id": "chicken-noodle-soup",
+    "name": "Chicken Noodle Soup",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "caloriesPerServing": 460,
+    "tags": [
+      "one-pot",
+      "comfort"
+    ],
+    "hue": 45,
+    "glyph": "soup",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "tongs" }
+    ],
+    "ingredients": [
+      { "id": "chicken-breast", "qty": 1, "unit": "lb" },
+      { "id": "egg-noodle", "qty": 8, "unit": "oz" },
+      { "id": "carrot", "qty": 3, "unit": "each" },
+      { "id": "celery", "qty": 3, "unit": "stalk" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 2, "unit": "clove" },
+      { "id": "chicken-broth", "qty": 8, "unit": "cup" },
+      { "id": "thyme", "qty": 1, "unit": "tsp" },
+      { "id": "bay-leaf", "qty": 1, "unit": "each" },
+      { "id": "butter", "qty": 2, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Soften the diced vegetables in the butter for 6 minutes.",
+      "Add the broth, garlic, thyme, bay leaf and whole chicken. Simmer 15 minutes, to 165°F inside.",
+      "Pull out the chicken and shred it. Boil the noodles in the soup until tender.",
+      "Return the chicken and fish out the bay leaf."
+    ]
+  },
+  {
+    "id": "caprese-sandwiches",
+    "name": "Pesto Caprese Sandwiches",
+    "meals": [
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 5,
+    "caloriesPerServing": 490,
+    "tags": [
+      "italian",
+      "handheld",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 120,
+    "glyph": "sandwich",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" }
+    ],
+    "ingredients": [
+      { "id": "baguette", "qty": 1, "unit": "each" },
+      { "id": "pesto", "qty": 0.33, "unit": "cup" },
+      { "id": "mozzarella", "qty": 8, "unit": "oz" },
+      { "id": "tomato", "qty": 3, "unit": "each" },
+      { "id": "basil", "qty": 0.5, "unit": "cup" },
+      { "id": "balsamic", "qty": 1, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Split the baguette lengthwise and spread with pesto.",
+      "Top one side with mozzarella and broil for 2 minutes, watching it.",
+      "Add sliced tomato, basil, salt and the balsamic.",
+      "Close it up and cut into four."
+    ]
+  },
+  {
+    "id": "chickpea-salad",
+    "name": "Lemony Chickpea Salad",
+    "meals": [
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 0,
+    "caloriesPerServing": 600,
+    "tags": [
+      "no-cook",
+      "healthy",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 75,
+    "glyph": "salad",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "chickpea", "qty": 2, "unit": "can" },
+      { "id": "cucumber", "qty": 1, "unit": "each" },
+      { "id": "cherry-tomato", "qty": 1, "unit": "cup" },
+      { "id": "red-onion", "qty": 0.5, "unit": "each" },
+      { "id": "parsley", "qty": 0.5, "unit": "cup" },
+      { "id": "feta", "qty": 5, "unit": "oz" },
+      { "id": "olive-oil", "qty": 4, "unit": "tbsp" },
+      { "id": "lemon", "qty": 1, "unit": "each" },
+      { "id": "cumin", "qty": 1, "unit": "tsp" },
+      { "id": "pita", "qty": 4, "unit": "each" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Whisk the oil, lemon juice, cumin and salt in the bowl.",
+      "Add the drained chickpeas and chopped vegetables.",
+      "Toss with the parsley and feta. Better after 10 minutes.",
+      "Scoop up with pita."
+    ]
+  },
+  {
+    "id": "blts",
+    "name": "BLTs",
+    "meals": [
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "caloriesPerServing": 400,
+    "tags": [
+      "american",
+      "handheld",
+      "quick"
+    ],
+    "hue": 6,
+    "glyph": "sandwich",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "tongs" },
+      { "id": "toaster" }
+    ],
+    "ingredients": [
+      { "id": "bacon", "qty": 12, "unit": "slice" },
+      { "id": "bread", "qty": 8, "unit": "slice" },
+      { "id": "tomato", "qty": 2, "unit": "each" },
+      { "id": "lettuce", "qty": 0.5, "unit": "head" },
+      { "id": "mayo", "qty": 4, "unit": "tbsp" }
+    ],
+    "advance": [],
+    "steps": [
+      "Cook the bacon until crisp.",
+      "Toast the bread and spread it with mayo.",
+      "Salt the tomato slices. This is the whole trick.",
+      "Stack and eat right away."
+    ]
+  },
+  {
+    "id": "egg-fried-rice",
+    "name": "Egg Fried Rice",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 10,
+    "caloriesPerServing": 510,
+    "tags": [
+      "asian",
+      "one-pan",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 50,
+    "glyph": "rice",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "wok" },
+      { "id": "saucepan" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "rice", "qty": 1.5, "unit": "cup" },
+      { "id": "egg", "qty": 5, "unit": "each" },
+      { "id": "mixed-veg", "qty": 2, "unit": "cup" },
+      { "id": "green-onion", "qty": 5, "unit": "stalk" },
+      { "id": "soy-sauce", "qty": 4, "unit": "tbsp" },
+      { "id": "sesame-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "vegetable-oil", "qty": 2, "unit": "tbsp" }
+    ],
+    "advance": [
+      { "type": "prep", "text": "Cook the rice for tomorrow's fried rice and chill it", "hoursBefore": 12 }
+    ],
+    "steps": [
+      "Use cooked rice that has been chilled overnight. Fresh rice goes mushy.",
+      "Scramble the eggs in half the oil and set them aside.",
+      "Fry the garlic, vegetables and rice over high heat for 5 minutes.",
+      "Add the soy sauce, sesame oil, eggs and green onion and toss."
+    ]
+  },
+  {
+    "id": "loaded-nachos",
+    "name": "Sheet Pan Nachos",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 10,
+    "caloriesPerServing": 940,
+    "tags": [
+      "mexican",
+      "sheet-pan",
+      "quick"
+    ],
+    "hue": 38,
+    "glyph": "plate",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" },
+      { "id": "skillet" }
+    ],
+    "ingredients": [
+      { "id": "tortilla-chip", "qty": 10, "unit": "oz" },
+      { "id": "ground-beef", "qty": 0.75, "unit": "lb" },
+      { "id": "taco-seasoning", "qty": 1, "unit": "packet" },
+      { "id": "black-bean", "qty": 1, "unit": "can" },
+      { "id": "cheddar", "qty": 8, "unit": "oz" },
+      { "id": "tomato", "qty": 2, "unit": "each" },
+      { "id": "jalapeno", "qty": 1, "unit": "each" },
+      { "id": "sour-cream", "qty": 0.5, "unit": "cup" },
+      { "id": "foil", "qty": 1, "unit": "sheet" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground beef to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 400°F and line the pan with foil.",
+      "Brown the beef with the taco seasoning and a splash of water.",
+      "Layer the chips, beef, drained beans and cheddar. Two thin layers beat one thick one.",
+      "Bake 6 to 8 minutes, then top with tomato, jalapeño and sour cream."
+    ]
+  },
+  {
+    "id": "smashed-chickpea-wraps",
+    "name": "Smashed Chickpea Wraps",
+    "meals": [
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 0,
+    "caloriesPerServing": 410,
+    "tags": [
+      "no-cook",
+      "handheld",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 100,
+    "glyph": "wrap",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "bowl" },
+      { "id": "grater" }
+    ],
+    "ingredients": [
+      { "id": "chickpea", "qty": 1, "unit": "can" },
+      { "id": "mayo", "qty": 3, "unit": "tbsp" },
+      { "id": "lemon", "qty": 0.5, "unit": "each" },
+      { "id": "flour-tortilla", "qty": 4, "unit": "each" },
+      { "id": "cucumber", "qty": 0.5, "unit": "each" },
+      { "id": "carrot", "qty": 2, "unit": "each" },
+      { "id": "spinach", "qty": 3, "unit": "oz" },
+      { "id": "feta", "qty": 4, "unit": "oz" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Mash the drained chickpeas with the mayo and lemon, leaving some lumps.",
+      "Spread over the tortillas.",
+      "Add the sliced cucumber, grated carrot, spinach and feta.",
+      "Roll tight and halve."
+    ]
+  },
+  {
+    "id": "baked-ham-cheese",
+    "name": "Baked Ham & Cheese Sandwiches",
+    "meals": [
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 520,
+    "tags": [
+      "oven",
+      "comfort"
+    ],
+    "hue": 44,
+    "glyph": "sandwich",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" }
+    ],
+    "ingredients": [
+      { "id": "sub-roll", "qty": 4, "unit": "each" },
+      { "id": "ham", "qty": 9, "unit": "oz" },
+      { "id": "sliced-cheese", "qty": 8, "unit": "slice" },
+      { "id": "dijon", "qty": 2, "unit": "tbsp" },
+      { "id": "butter", "qty": 3, "unit": "tbsp" },
+      { "id": "foil", "qty": 1, "unit": "sheet" }
+    ],
+    "advance": [],
+    "steps": [
+      "Heat the oven to 350°F.",
+      "Fill the rolls with ham and cheese.",
+      "Mix the melted butter and dijon and brush it over the tops.",
+      "Cover with foil and bake 10 minutes, then uncover for 5."
+    ]
+  },
+  {
+    "id": "potsticker-soup",
+    "name": "Potsticker Soup",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "caloriesPerServing": 380,
+    "tags": [
+      "asian",
+      "one-pot",
+      "quick"
+    ],
+    "hue": 190,
+    "glyph": "soup",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" }
+    ],
+    "ingredients": [
+      { "id": "potsticker", "qty": 24, "unit": "each" },
+      { "id": "chicken-broth", "qty": 6, "unit": "cup" },
+      { "id": "mushroom", "qty": 8, "unit": "oz" },
+      { "id": "spinach", "qty": 5, "unit": "oz" },
+      { "id": "ginger", "qty": 1, "unit": "tbsp" },
+      { "id": "garlic", "qty": 2, "unit": "clove" },
+      { "id": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "id": "green-onion", "qty": 3, "unit": "stalk" },
+      { "id": "sesame-oil", "qty": 1, "unit": "tbsp" }
+    ],
+    "advance": [],
+    "steps": [
+      "Simmer the broth with the ginger, garlic, soy sauce and mushrooms for 5 minutes.",
+      "Add the frozen potstickers and cook until they float and are hot through, about 6 minutes.",
+      "Wilt in the spinach.",
+      "Finish with sesame oil and green onion."
+    ]
+  },
+  {
+    "id": "tomato-white-bean-soup",
+    "name": "Tomato White Bean Soup",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 20,
+    "caloriesPerServing": 500,
+    "tags": [
+      "one-pot",
+      "mediterranean",
+      "vegetarian"
+    ],
+    "hue": 4,
+    "glyph": "soup",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" }
+    ],
+    "ingredients": [
+      { "id": "white-bean", "qty": 2, "unit": "can" },
+      { "id": "crushed-tomato", "qty": 1, "unit": "can" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 4, "unit": "clove" },
+      { "id": "vegetable-broth", "qty": 3, "unit": "cup" },
+      { "id": "italian-seasoning", "qty": 2, "unit": "tsp" },
+      { "id": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "id": "parmesan", "qty": 0.33, "unit": "cup" },
+      { "id": "baguette", "qty": 0.5, "unit": "each" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Soften the diced onion in the oil, then add the garlic and seasoning.",
+      "Add the tomatoes, broth and drained beans.",
+      "Simmer 15 minutes and crush some of the beans against the side to thicken it.",
+      "Top with parmesan and serve with bread."
+    ]
+  },
+  {
+    "id": "pasta-salad",
+    "name": "Italian Pasta Salad",
+    "meals": [
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 10,
+    "caloriesPerServing": 750,
+    "tags": [
+      "make-ahead",
+      "italian",
+      "quick"
+    ],
+    "hue": 70,
+    "glyph": "pasta",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "colander" },
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "penne", "qty": 12, "unit": "oz" },
+      { "id": "cherry-tomato", "qty": 2, "unit": "cup" },
+      { "id": "mozzarella", "qty": 6, "unit": "oz" },
+      { "id": "pepperoni", "qty": 3, "unit": "oz" },
+      { "id": "black-olive", "qty": 1, "unit": "can" },
+      { "id": "red-onion", "qty": 0.5, "unit": "each" },
+      { "id": "olive-oil", "qty": 5, "unit": "tbsp" },
+      { "id": "balsamic", "qty": 3, "unit": "tbsp" },
+      { "id": "italian-seasoning", "qty": 2, "unit": "tsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Boil the pasta, then rinse it cold and drain well.",
+      "Whisk the oil, vinegar and seasoning in the bowl.",
+      "Toss everything together.",
+      "Chill if you have time. It improves."
+    ]
+  },
+  {
+    "id": "chicken-parmesan",
+    "name": "Chicken Parmesan",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 35,
+    "caloriesPerServing": 1000,
+    "tags": [
+      "italian",
+      "oven"
+    ],
+    "hue": 12,
+    "glyph": "drumstick",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "baking-dish" },
+      { "id": "pot" },
+      { "id": "colander" },
+      { "id": "mallet", "optional": true }
+    ],
+    "ingredients": [
+      { "id": "chicken-breast", "qty": 1.5, "unit": "lb" },
+      { "id": "egg", "qty": 2, "unit": "each" },
+      { "id": "panko", "qty": 1, "unit": "cup" },
+      { "id": "parmesan", "qty": 0.5, "unit": "cup" },
+      { "id": "mozzarella", "qty": 8, "unit": "oz" },
+      { "id": "marinara", "qty": 3, "unit": "cup" },
+      { "id": "spaghetti", "qty": 12, "unit": "oz" },
+      { "id": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 425°F. Pound the chicken to an even ½ inch.",
+      "Dip in beaten egg, then in the panko mixed with the parmesan.",
+      "Brown in the oil, 3 minutes a side.",
+      "Move to the baking dish and top with marinara and mozzarella.",
+      "Bake 20 minutes, to 165°F inside. Boil the spaghetti meanwhile."
+    ]
+  },
+  {
+    "id": "meatloaf",
+    "name": "Meatloaf",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 60,
+    "caloriesPerServing": 770,
+    "tags": [
+      "comfort",
+      "oven"
+    ],
+    "hue": 8,
+    "glyph": "steak",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "bowl" },
+      { "id": "loaf-pan" },
+      { "id": "pot" },
+      { "id": "masher", "optional": true },
+      { "id": "thermometer" }
+    ],
+    "ingredients": [
+      { "id": "ground-beef", "qty": 1.5, "unit": "lb" },
+      { "id": "egg", "qty": 2, "unit": "each" },
+      { "id": "breadcrumb", "qty": 0.75, "unit": "cup" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "milk", "qty": 0.5, "unit": "cup" },
+      { "id": "ketchup", "qty": 8, "unit": "tbsp" },
+      { "id": "brown-sugar", "qty": 2, "unit": "tbsp" },
+      { "id": "worcestershire", "qty": 1, "unit": "tbsp" },
+      { "id": "potato", "qty": 1.5, "unit": "lb" },
+      { "id": "butter", "qty": 2, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground beef to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 350°F.",
+      "Mix the beef, eggs, breadcrumbs, diced onion, milk and Worcestershire with your hands. Stop once it holds together.",
+      "Press into the loaf pan and glaze with the ketchup and brown sugar.",
+      "Bake about 60 minutes, to 160°F inside.",
+      "Boil and mash the potatoes with the butter while it rests for 10 minutes."
+    ]
+  },
+  {
+    "id": "honey-garlic-salmon",
+    "name": "Honey Garlic Salmon",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 720,
+    "tags": [
+      "seafood",
+      "sheet-pan"
+    ],
+    "hue": 200,
+    "glyph": "fish",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" },
+      { "id": "saucepan" }
+    ],
+    "ingredients": [
+      { "id": "salmon", "qty": 1.5, "unit": "lb" },
+      { "id": "honey", "qty": 3, "unit": "tbsp" },
+      { "id": "garlic", "qty": 4, "unit": "clove" },
+      { "id": "soy-sauce", "qty": 3, "unit": "tbsp" },
+      { "id": "rice", "qty": 1.5, "unit": "cup" },
+      { "id": "broccoli", "qty": 1, "unit": "lb" },
+      { "id": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "parchment", "qty": 1, "unit": "sheet" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the salmon to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 400°F and start the rice.",
+      "Whisk the honey, minced garlic and soy sauce.",
+      "Lay the salmon and oiled broccoli on a lined sheet pan and brush with the glaze.",
+      "Roast 12 to 15 minutes, until the salmon flakes."
+    ]
+  },
+  {
+    "id": "beef-chili",
+    "name": "Beef Chili",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 75,
+    "caloriesPerServing": 690,
+    "tags": [
+      "one-pot",
+      "freezes-well"
+    ],
+    "hue": 4,
+    "glyph": "pot",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "dutch-oven" }
+    ],
+    "ingredients": [
+      { "id": "ground-beef", "qty": 1.25, "unit": "lb" },
+      { "id": "kidney-bean", "qty": 2, "unit": "can" },
+      { "id": "diced-tomato", "qty": 2, "unit": "can" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "bell-pepper", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "chili-powder", "qty": 6, "unit": "tsp" },
+      { "id": "cumin", "qty": 2, "unit": "tsp" },
+      { "id": "cheddar", "qty": 4, "unit": "oz" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground beef to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Brown the beef with the onion and pepper in the Dutch oven.",
+      "Add the garlic and spices for 1 minute, then the tomatoes and drained beans.",
+      "Simmer covered for 60 to 75 minutes.",
+      "Serve topped with cheddar."
+    ]
+  },
+  {
+    "id": "sausage-potato-sheet-pan",
+    "name": "Sausage & Potato Sheet Pan",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "caloriesPerServing": 550,
+    "tags": [
+      "sheet-pan",
+      "easy-cleanup"
+    ],
+    "hue": 38,
+    "glyph": "plate",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" }
+    ],
+    "ingredients": [
+      { "id": "smoked-sausage", "qty": 14, "unit": "oz" },
+      { "id": "baby-potato", "qty": 1.5, "unit": "lb" },
+      { "id": "bell-pepper", "qty": 2, "unit": "each" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "id": "paprika", "qty": 2, "unit": "tsp" },
+      { "id": "foil", "qty": 1, "unit": "sheet" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Heat the oven to 425°F and line the pan with foil.",
+      "Halve the potatoes and slice the sausage, peppers and onion.",
+      "Toss everything with the oil, paprika and salt.",
+      "Roast 30 minutes, flipping once."
+    ]
+  },
+  {
+    "id": "pork-chops-apples",
+    "name": "Pork Chops & Apples",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "caloriesPerServing": 520,
+    "tags": [
+      "skillet",
+      "fall"
+    ],
+    "hue": 48,
+    "glyph": "steak",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "cast-iron" },
+      { "id": "pot" },
+      { "id": "thermometer" },
+      { "id": "tongs" }
+    ],
+    "ingredients": [
+      { "id": "pork-chop", "qty": 4, "unit": "each" },
+      { "id": "apple", "qty": 2, "unit": "each" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "butter", "qty": 3, "unit": "tbsp" },
+      { "id": "thyme", "qty": 1, "unit": "tsp" },
+      { "id": "baby-potato", "qty": 1.5, "unit": "lb" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the pork chops to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Start the potatoes in boiling salted water.",
+      "Season the chops and sear in cast iron, 4 minutes a side. Set them aside.",
+      "Add the butter, sliced apple, onion and thyme and cook 8 minutes, until soft.",
+      "Return the chops and cook to 145°F inside. Rest for 3 minutes."
+    ]
+  },
+  {
+    "id": "spaghetti-bolognese",
+    "name": "Spaghetti Bolognese",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 35,
+    "caloriesPerServing": 770,
+    "tags": [
+      "italian",
+      "freezes-well"
+    ],
+    "hue": 6,
+    "glyph": "pasta",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "skillet" },
+      { "id": "colander" }
+    ],
+    "ingredients": [
+      { "id": "ground-beef", "qty": 1, "unit": "lb" },
+      { "id": "spaghetti", "qty": 14, "unit": "oz" },
+      { "id": "crushed-tomato", "qty": 1, "unit": "can" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "carrot", "qty": 1, "unit": "each" },
+      { "id": "celery", "qty": 1, "unit": "stalk" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "tomato-paste", "qty": 2, "unit": "tbsp" },
+      { "id": "italian-seasoning", "qty": 2, "unit": "tsp" },
+      { "id": "parmesan", "qty": 0.33, "unit": "cup" },
+      { "id": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground beef to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Soften the finely diced onion, carrot and celery in the oil.",
+      "Brown the beef, then stir in the garlic, tomato paste and seasoning.",
+      "Add the tomatoes and simmer 25 minutes.",
+      "Toss with the pasta and a splash of its water. Top with parmesan."
+    ]
+  },
+  {
+    "id": "beef-tacos",
+    "name": "Ground Beef Tacos",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 710,
+    "tags": [
+      "mexican",
+      "handheld"
+    ],
+    "hue": 30,
+    "glyph": "taco",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "ground-beef", "qty": 1.25, "unit": "lb" },
+      { "id": "taco-seasoning", "qty": 1, "unit": "packet" },
+      { "id": "taco-shell", "qty": 12, "unit": "each" },
+      { "id": "lettuce", "qty": 0.5, "unit": "head" },
+      { "id": "tomato", "qty": 2, "unit": "each" },
+      { "id": "cheddar", "qty": 4, "unit": "oz" },
+      { "id": "sour-cream", "qty": 0.5, "unit": "cup" },
+      { "id": "salsa", "qty": 0.5, "unit": "cup" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground beef to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Brown the beef and drain it if it looks greasy.",
+      "Add the seasoning and ⅔ cup water and simmer until thick.",
+      "Warm the shells for 5 minutes in a 350°F oven.",
+      "Set everything out and let people build their own."
+    ]
+  },
+  {
+    "id": "chicken-tikka",
+    "name": "Weeknight Chicken Tikka Masala",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "caloriesPerServing": 760,
+    "tags": [
+      "indian",
+      "spicy"
+    ],
+    "hue": 18,
+    "glyph": "rice",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "saucepan" },
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "chicken-thigh", "qty": 1.5, "unit": "lb" },
+      { "id": "yogurt", "qty": 0.5, "unit": "cup" },
+      { "id": "curry-powder", "qty": 5, "unit": "tsp" },
+      { "id": "cumin", "qty": 2, "unit": "tsp" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 4, "unit": "clove" },
+      { "id": "ginger", "qty": 1, "unit": "tbsp" },
+      { "id": "crushed-tomato", "qty": 1, "unit": "can" },
+      { "id": "heavy-cream", "qty": 0.5, "unit": "cup" },
+      { "id": "rice", "qty": 1.5, "unit": "cup" },
+      { "id": "butter", "qty": 2, "unit": "tbsp" },
+      { "id": "cilantro", "qty": 0.25, "unit": "cup" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 },
+      { "type": "marinate", "text": "Marinate the chicken in the yogurt and spices", "hoursBefore": 2 }
+    ],
+    "steps": [
+      "Coat the cubed chicken in the yogurt, half the spices and salt. Two hours is great, 15 minutes will do.",
+      "Start the rice. Sear the chicken in the butter and set it aside.",
+      "Cook the onion, garlic, ginger and remaining spices for 6 minutes. Add the tomatoes and simmer 10.",
+      "Stir in the cream and chicken and simmer until cooked through, 165°F inside. Top with cilantro."
+    ]
+  },
+  {
+    "id": "chickpea-curry",
+    "name": "Coconut Chickpea Curry",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 730,
+    "tags": [
+      "indian",
+      "one-pot",
+      "vegetarian"
+    ],
+    "hue": 36,
+    "glyph": "bowl",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "saucepan" }
+    ],
+    "ingredients": [
+      { "id": "chickpea", "qty": 2, "unit": "can" },
+      { "id": "coconut-milk", "qty": 1, "unit": "can" },
+      { "id": "diced-tomato", "qty": 1, "unit": "can" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 4, "unit": "clove" },
+      { "id": "ginger", "qty": 1, "unit": "tbsp" },
+      { "id": "curry-powder", "qty": 6, "unit": "tsp" },
+      { "id": "spinach", "qty": 5, "unit": "oz" },
+      { "id": "rice", "qty": 1.5, "unit": "cup" },
+      { "id": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "lime", "qty": 1, "unit": "each" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Start the rice.",
+      "Soften the onion in the oil, then add the garlic, ginger and curry powder for 1 minute.",
+      "Add the tomatoes, coconut milk and drained chickpeas. Simmer 12 minutes.",
+      "Wilt in the spinach and finish with lime."
+    ]
+  },
+  {
+    "id": "thai-red-curry",
+    "name": "Thai Red Curry Chicken",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 690,
+    "tags": [
+      "asian",
+      "spicy"
+    ],
+    "hue": 2,
+    "glyph": "bowl",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "saucepan" }
+    ],
+    "ingredients": [
+      { "id": "chicken-breast", "qty": 1.25, "unit": "lb" },
+      { "id": "curry-paste", "qty": 3, "unit": "tbsp" },
+      { "id": "coconut-milk", "qty": 1, "unit": "can" },
+      { "id": "bell-pepper", "qty": 2, "unit": "each" },
+      { "id": "green-bean", "qty": 0.5, "unit": "lb" },
+      { "id": "brown-sugar", "qty": 1, "unit": "tbsp" },
+      { "id": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "id": "lime", "qty": 1, "unit": "each" },
+      { "id": "basil", "qty": 0.5, "unit": "cup" },
+      { "id": "rice", "qty": 1.5, "unit": "cup" },
+      { "id": "vegetable-oil", "qty": 1, "unit": "tbsp" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Start the rice.",
+      "Fry the curry paste in the oil for 1 minute, then stir in half the coconut milk.",
+      "Add the sliced chicken, then the vegetables and the rest of the coconut milk. Simmer 10 minutes, until the chicken is cooked through.",
+      "Season with the sugar, soy sauce and lime. Tear in the basil."
+    ]
+  },
+  {
+    "id": "chicken-fajitas",
+    "name": "Sheet Pan Chicken Fajitas",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 690,
+    "tags": [
+      "mexican",
+      "sheet-pan"
+    ],
+    "hue": 22,
+    "glyph": "taco",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" }
+    ],
+    "ingredients": [
+      { "id": "chicken-breast", "qty": 1.5, "unit": "lb" },
+      { "id": "bell-pepper", "qty": 3, "unit": "each" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "chili-powder", "qty": 4, "unit": "tsp" },
+      { "id": "cumin", "qty": 2, "unit": "tsp" },
+      { "id": "garlic-powder", "qty": 1, "unit": "tsp" },
+      { "id": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "id": "lime", "qty": 1, "unit": "each" },
+      { "id": "flour-tortilla", "qty": 8, "unit": "each" },
+      { "id": "sour-cream", "qty": 0.5, "unit": "cup" },
+      { "id": "foil", "qty": 1, "unit": "sheet" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 425°F and line the pan with foil.",
+      "Slice the chicken, peppers and onion thin and toss with the oil and spices.",
+      "Roast 18 to 20 minutes, until the chicken is cooked through.",
+      "Squeeze over the lime and serve in warm tortillas with sour cream."
+    ]
+  },
+  {
+    "id": "mac-and-cheese",
+    "name": "Stovetop Mac & Cheese",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 20,
+    "caloriesPerServing": 940,
+    "tags": [
+      "comfort",
+      "stovetop",
+      "vegetarian"
+    ],
+    "hue": 46,
+    "glyph": "pasta",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "saucepan" },
+      { "id": "whisk" },
+      { "id": "colander" }
+    ],
+    "ingredients": [
+      { "id": "macaroni", "qty": 14, "unit": "oz" },
+      { "id": "butter", "qty": 3, "unit": "tbsp" },
+      { "id": "flour", "qty": 0.2, "unit": "cup" },
+      { "id": "milk", "qty": 2.5, "unit": "cup" },
+      { "id": "cheddar", "qty": 12, "unit": "oz" },
+      { "id": "dijon", "qty": 1, "unit": "tbsp" },
+      { "id": "frozen-pea", "qty": 1, "unit": "cup" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Boil the macaroni, adding the peas for the last 2 minutes.",
+      "Melt the butter, whisk in the flour and cook for 1 minute.",
+      "Whisk in the milk slowly and simmer until it coats a spoon.",
+      "Off the heat, stir in the cheddar and dijon. Fold in the pasta."
+    ]
+  },
+  {
+    "id": "lasagna",
+    "name": "Classic Lasagna",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 25,
+    "cookMinutes": 50,
+    "caloriesPerServing": 1060,
+    "tags": [
+      "italian",
+      "oven"
+    ],
+    "hue": 10,
+    "glyph": "pasta",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "skillet" },
+      { "id": "baking-dish" },
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "lasagna-noodle", "qty": 9, "unit": "each" },
+      { "id": "ground-beef", "qty": 1, "unit": "lb" },
+      { "id": "marinara", "qty": 3, "unit": "cup" },
+      { "id": "ricotta", "qty": 1.9, "unit": "cup" },
+      { "id": "egg", "qty": 1, "unit": "each" },
+      { "id": "mozzarella", "qty": 12, "unit": "oz" },
+      { "id": "parmesan", "qty": 0.5, "unit": "cup" },
+      { "id": "italian-seasoning", "qty": 1, "unit": "tsp" },
+      { "id": "foil", "qty": 1, "unit": "sheet" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground beef to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 375°F. Boil the noodles until just bendy.",
+      "Brown the beef and stir in the marinara.",
+      "Mix the ricotta, egg, seasoning and half the parmesan.",
+      "Layer sauce, noodles, ricotta and mozzarella three times. End with cheese.",
+      "Cover with foil and bake 25 minutes, uncover for 20, then rest 10 before cutting."
+    ]
+  },
+  {
+    "id": "beef-stroganoff",
+    "name": "Beef Stroganoff",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "caloriesPerServing": 710,
+    "tags": [
+      "comfort",
+      "skillet"
+    ],
+    "hue": 28,
+    "glyph": "pasta",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "pot" },
+      { "id": "colander" }
+    ],
+    "ingredients": [
+      { "id": "ground-beef", "qty": 1, "unit": "lb" },
+      { "id": "mushroom", "qty": 8, "unit": "oz" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 2, "unit": "clove" },
+      { "id": "flour", "qty": 0.15, "unit": "cup" },
+      { "id": "beef-broth", "qty": 2, "unit": "cup" },
+      { "id": "sour-cream", "qty": 0.75, "unit": "cup" },
+      { "id": "dijon", "qty": 1, "unit": "tbsp" },
+      { "id": "egg-noodle", "qty": 10, "unit": "oz" },
+      { "id": "butter", "qty": 2, "unit": "tbsp" },
+      { "id": "worcestershire", "qty": 1, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground beef to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Boil the noodles.",
+      "Brown the beef and set it aside. Cook the mushrooms and onion in the butter until browned.",
+      "Stir in the garlic and flour, then the broth and Worcestershire. Simmer until thick.",
+      "Return the beef. Off the heat, stir in the sour cream and dijon and serve over noodles."
+    ]
+  },
+  {
+    "id": "shrimp-scampi",
+    "name": "Shrimp Scampi",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 640,
+    "tags": [
+      "seafood",
+      "italian"
+    ],
+    "hue": 55,
+    "glyph": "pasta",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "skillet" },
+      { "id": "colander" },
+      { "id": "tongs" }
+    ],
+    "ingredients": [
+      { "id": "shrimp", "qty": 1, "unit": "lb" },
+      { "id": "spaghetti", "qty": 12, "unit": "oz" },
+      { "id": "garlic", "qty": 6, "unit": "clove" },
+      { "id": "butter", "qty": 5, "unit": "tbsp" },
+      { "id": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "lemon", "qty": 1, "unit": "each" },
+      { "id": "red-pepper-flake", "qty": 0.5, "unit": "tsp" },
+      { "id": "parsley", "qty": 0.33, "unit": "cup" },
+      { "id": "parmesan", "qty": 0.25, "unit": "cup" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the shrimp to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Boil the spaghetti and save a cup of the water.",
+      "Cook the garlic and pepper flakes gently in half the butter and the oil, 1 minute.",
+      "Add the shrimp and cook until pink, about 2 minutes a side.",
+      "Toss in the pasta, lemon, remaining butter and enough water to make it glossy. Finish with parsley and parmesan."
+    ]
+  },
+  {
+    "id": "fish-tacos",
+    "name": "Crispy Fish Stick Tacos",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 610,
+    "tags": [
+      "seafood",
+      "handheld"
+    ],
+    "hue": 195,
+    "glyph": "taco",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" },
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "fish-stick", "qty": 24, "unit": "each" },
+      { "id": "corn-tortilla", "qty": 12, "unit": "each" },
+      { "id": "slaw-mix", "qty": 7, "unit": "oz" },
+      { "id": "mayo", "qty": 4, "unit": "tbsp" },
+      { "id": "lime", "qty": 2, "unit": "each" },
+      { "id": "hot-sauce", "qty": 2, "unit": "tsp" },
+      { "id": "avocado", "qty": 1, "unit": "each" },
+      { "id": "cilantro", "qty": 0.25, "unit": "cup" }
+    ],
+    "advance": [],
+    "steps": [
+      "Bake the fish sticks following the box, plus 2 minutes for crunch.",
+      "Mix the mayo, half the lime juice and hot sauce. Toss half of it with the slaw.",
+      "Warm the tortillas.",
+      "Fill with fish, slaw, avocado, cilantro and the rest of the sauce."
+    ]
+  },
+  {
+    "id": "lemon-herb-fish",
+    "name": "Lemon Butter White Fish",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 540,
+    "tags": [
+      "seafood",
+      "healthy"
+    ],
+    "hue": 185,
+    "glyph": "fish",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "baking-dish" },
+      { "id": "saucepan" }
+    ],
+    "ingredients": [
+      { "id": "white-fish", "qty": 1.5, "unit": "lb" },
+      { "id": "butter", "qty": 4, "unit": "tbsp" },
+      { "id": "lemon", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "parsley", "qty": 0.25, "unit": "cup" },
+      { "id": "asparagus", "qty": 1, "unit": "lb" },
+      { "id": "couscous", "qty": 1.5, "unit": "cup" },
+      { "id": "paprika", "qty": 1, "unit": "tsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the fish to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 400°F. Put the fish and asparagus in the baking dish.",
+      "Melt the butter with the garlic, paprika and half the lemon juice and pour it over.",
+      "Bake 12 to 15 minutes, until the fish flakes.",
+      "Pour boiling water over the couscous, cover for 5 minutes and fluff. Finish with parsley and lemon."
+    ]
+  },
+  {
+    "id": "teriyaki-chicken",
+    "name": "Teriyaki Chicken Bowls",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 620,
+    "tags": [
+      "asian",
+      "skillet"
+    ],
+    "hue": 24,
+    "glyph": "rice",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "saucepan" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "chicken-thigh", "qty": 1.5, "unit": "lb" },
+      { "id": "teriyaki", "qty": 0.75, "unit": "cup" },
+      { "id": "broccoli", "qty": 1, "unit": "lb" },
+      { "id": "carrot", "qty": 2, "unit": "each" },
+      { "id": "rice", "qty": 1.5, "unit": "cup" },
+      { "id": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "green-onion", "qty": 3, "unit": "stalk" },
+      { "id": "garlic", "qty": 2, "unit": "clove" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Start the rice. Steam the broccoli and carrots over it, or in the microwave.",
+      "Sear the cubed chicken in the oil until browned and cooked through, 8 to 10 minutes.",
+      "Add the garlic and teriyaki sauce and bubble until sticky.",
+      "Pile onto rice with the vegetables and green onion."
+    ]
+  },
+  {
+    "id": "beef-broccoli",
+    "name": "Beef & Broccoli",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "caloriesPerServing": 670,
+    "tags": [
+      "asian",
+      "skillet"
+    ],
+    "hue": 105,
+    "glyph": "rice",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "wok" },
+      { "id": "saucepan" }
+    ],
+    "ingredients": [
+      { "id": "steak", "qty": 1, "unit": "lb" },
+      { "id": "broccoli", "qty": 1.25, "unit": "lb" },
+      { "id": "soy-sauce", "qty": 5, "unit": "tbsp" },
+      { "id": "brown-sugar", "qty": 3, "unit": "tbsp" },
+      { "id": "garlic", "qty": 4, "unit": "clove" },
+      { "id": "ginger", "qty": 1, "unit": "tbsp" },
+      { "id": "cornstarch", "qty": 2, "unit": "tbsp" },
+      { "id": "sesame-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "rice", "qty": 1.5, "unit": "cup" },
+      { "id": "vegetable-oil", "qty": 2, "unit": "tbsp" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the steak to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Start the rice. Slice the steak thin across the grain and toss with half the cornstarch.",
+      "Mix the soy sauce, sugar, garlic, ginger, remaining cornstarch and ½ cup water.",
+      "Sear the beef in a very hot wok for 2 minutes. Set it aside.",
+      "Cook the broccoli with a splash of water for 3 minutes. Add the sauce and beef and bubble until glossy.",
+      "Drizzle with the sesame oil."
+    ]
+  },
+  {
+    "id": "bbq-drumsticks",
+    "name": "BBQ Baked Drumsticks",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 45,
+    "caloriesPerServing": 740,
+    "tags": [
+      "oven",
+      "american"
+    ],
+    "hue": 14,
+    "glyph": "drumstick",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" },
+      { "id": "bowl" },
+      { "id": "thermometer" }
+    ],
+    "ingredients": [
+      { "id": "drumstick", "qty": 3, "unit": "lb" },
+      { "id": "bbq-sauce", "qty": 0.75, "unit": "cup" },
+      { "id": "paprika", "qty": 2, "unit": "tsp" },
+      { "id": "garlic-powder", "qty": 2, "unit": "tsp" },
+      { "id": "potato", "qty": 1.5, "unit": "lb" },
+      { "id": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "foil", "qty": 1, "unit": "sheet" },
+      { "id": "slaw-mix", "qty": 14, "unit": "oz" },
+      { "id": "mayo", "qty": 3, "unit": "tbsp" },
+      { "id": "cider-vinegar", "qty": 1, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 425°F and line the pan with foil.",
+      "Season the drumsticks and toss potato wedges in the oil. Roast together for 30 minutes.",
+      "Brush the chicken with sauce and roast 12 to 15 minutes more, to at least 175°F inside.",
+      "Toss the slaw mix with the mayo and vinegar."
+    ]
+  },
+  {
+    "id": "pulled-pork",
+    "name": "Slow Cooker Pulled Pork",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 480,
+    "caloriesPerServing": 800,
+    "tags": [
+      "slow-cooker",
+      "make-ahead"
+    ],
+    "hue": 16,
+    "glyph": "burger",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "slow-cooker" },
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "pork-shoulder", "qty": 2, "unit": "lb" },
+      { "id": "bbq-sauce", "qty": 1, "unit": "cup" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "brown-sugar", "qty": 2, "unit": "tbsp" },
+      { "id": "paprika", "qty": 3, "unit": "tsp" },
+      { "id": "garlic-powder", "qty": 2, "unit": "tsp" },
+      { "id": "cider-vinegar", "qty": 3, "unit": "tbsp" },
+      { "id": "burger-bun", "qty": 4, "unit": "each" },
+      { "id": "slaw-mix", "qty": 7, "unit": "oz" },
+      { "id": "mayo", "qty": 2, "unit": "tbsp" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the pork to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Rub the pork with the sugar, paprika and garlic powder.",
+      "Put it on the sliced onion with the vinegar. Cook on low for 8 hours.",
+      "Shred it, discard the fat and stir in the sauce.",
+      "Pile onto buns with dressed slaw."
+    ]
+  },
+  {
+    "id": "beef-stew",
+    "name": "Beef Stew",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 120,
+    "caloriesPerServing": 560,
+    "tags": [
+      "one-pot",
+      "comfort"
+    ],
+    "hue": 12,
+    "glyph": "pot",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "dutch-oven" },
+      { "id": "tongs" }
+    ],
+    "ingredients": [
+      { "id": "stew-beef", "qty": 1.25, "unit": "lb" },
+      { "id": "potato", "qty": 1.5, "unit": "lb" },
+      { "id": "carrot", "qty": 4, "unit": "each" },
+      { "id": "celery", "qty": 2, "unit": "stalk" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "tomato-paste", "qty": 3, "unit": "tbsp" },
+      { "id": "beef-broth", "qty": 4, "unit": "cup" },
+      { "id": "flour", "qty": 0.2, "unit": "cup" },
+      { "id": "thyme", "qty": 1, "unit": "tsp" },
+      { "id": "bay-leaf", "qty": 2, "unit": "each" },
+      { "id": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the beef to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Toss the beef in the flour and brown it in batches in the oil.",
+      "Soften the onion, then stir in the garlic and tomato paste.",
+      "Add the broth, thyme and bay leaves. Cover and simmer 70 minutes.",
+      "Add the chunked vegetables and cook 40 minutes more, until tender. Remove the bay leaves."
+    ]
+  },
+  {
+    "id": "pepperoni-pizza",
+    "name": "Homemade Pepperoni Pizza",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "caloriesPerServing": 810,
+    "tags": [
+      "italian",
+      "oven"
+    ],
+    "hue": 10,
+    "glyph": "pizza",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pizza-pan" }
+    ],
+    "ingredients": [
+      { "id": "pizza-dough", "qty": 1.5, "unit": "lb" },
+      { "id": "marinara", "qty": 0.75, "unit": "cup" },
+      { "id": "mozzarella", "qty": 10, "unit": "oz" },
+      { "id": "pepperoni", "qty": 3, "unit": "oz" },
+      { "id": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "flour", "qty": 0.1, "unit": "cup" }
+    ],
+    "advance": [
+      { "type": "prep", "text": "Take the pizza dough out of the fridge", "hoursBefore": 2 }
+    ],
+    "steps": [
+      "Heat the oven as hot as it goes, 475°F or more, with the pan inside.",
+      "Stretch the dough on a floured surface. If it springs back, wait 5 minutes.",
+      "Top lightly with sauce, mozzarella and pepperoni.",
+      "Bake 10 to 13 minutes, until the edges char."
+    ]
+  },
+  {
+    "id": "naan-pizza",
+    "name": "Pesto Naan Pizzas",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "caloriesPerServing": 520,
+    "tags": [
+      "oven",
+      "italian",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 115,
+    "glyph": "pizza",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" }
+    ],
+    "ingredients": [
+      { "id": "naan", "qty": 4, "unit": "each" },
+      { "id": "pesto", "qty": 0.33, "unit": "cup" },
+      { "id": "mozzarella", "qty": 8, "unit": "oz" },
+      { "id": "cherry-tomato", "qty": 1, "unit": "cup" },
+      { "id": "spinach", "qty": 2, "unit": "oz" },
+      { "id": "red-pepper-flake", "qty": 0.5, "unit": "tsp" }
+    ],
+    "advance": [],
+    "steps": [
+      "Heat the oven to 425°F.",
+      "Spread the naan with pesto and top with spinach, mozzarella and halved tomatoes.",
+      "Bake 8 to 10 minutes, until bubbling.",
+      "Finish with pepper flakes."
+    ]
+  },
+  {
+    "id": "stuffed-peppers",
+    "name": "Stuffed Peppers",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 40,
+    "caloriesPerServing": 500,
+    "tags": [
+      "oven",
+      "freezes-well"
+    ],
+    "hue": 2,
+    "glyph": "plate",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "saucepan" },
+      { "id": "baking-dish" }
+    ],
+    "ingredients": [
+      { "id": "bell-pepper", "qty": 4, "unit": "each" },
+      { "id": "ground-turkey", "qty": 1, "unit": "lb" },
+      { "id": "rice", "qty": 0.75, "unit": "cup" },
+      { "id": "tomato-sauce", "qty": 2, "unit": "can" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 2, "unit": "clove" },
+      { "id": "italian-seasoning", "qty": 2, "unit": "tsp" },
+      { "id": "mozzarella", "qty": 6, "unit": "oz" },
+      { "id": "foil", "qty": 1, "unit": "sheet" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground turkey to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 375°F. Cook the rice.",
+      "Brown the turkey with the onion and garlic, then stir in the seasoning, rice and half the sauce.",
+      "Halve and seed the peppers, fill them and pour the rest of the sauce into the dish.",
+      "Cover with foil and bake 30 minutes. Add the cheese and bake 10 more."
+    ]
+  },
+  {
+    "id": "turkey-burgers",
+    "name": "Turkey Burgers & Fries",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "caloriesPerServing": 680,
+    "tags": [
+      "american",
+      "skillet"
+    ],
+    "hue": 33,
+    "glyph": "burger",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "sheet-pan" },
+      { "id": "spatula" },
+      { "id": "thermometer", "optional": true }
+    ],
+    "ingredients": [
+      { "id": "ground-turkey", "qty": 1.25, "unit": "lb" },
+      { "id": "burger-bun", "qty": 4, "unit": "each" },
+      { "id": "fries", "qty": 16, "unit": "oz" },
+      { "id": "garlic-powder", "qty": 1, "unit": "tsp" },
+      { "id": "worcestershire", "qty": 1, "unit": "tbsp" },
+      { "id": "avocado", "qty": 1, "unit": "each" },
+      { "id": "tomato", "qty": 1, "unit": "each" },
+      { "id": "lettuce", "qty": 0.25, "unit": "head" },
+      { "id": "mayo", "qty": 2, "unit": "tbsp" },
+      { "id": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground turkey to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Bake the fries following the bag.",
+      "Mix the turkey, garlic powder, Worcestershire and salt. Shape 4 patties.",
+      "Cook in the oil over medium heat, about 6 minutes a side, to 165°F inside.",
+      "Stack with avocado, tomato, lettuce and mayo."
+    ]
+  },
+  {
+    "id": "sloppy-joes",
+    "name": "Sloppy Joes",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 20,
+    "caloriesPerServing": 470,
+    "tags": [
+      "american",
+      "comfort"
+    ],
+    "hue": 15,
+    "glyph": "burger",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "ground-beef", "qty": 1, "unit": "lb" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "bell-pepper", "qty": 1, "unit": "each" },
+      { "id": "tomato-sauce", "qty": 1, "unit": "can" },
+      { "id": "ketchup", "qty": 6, "unit": "tbsp" },
+      { "id": "brown-sugar", "qty": 2, "unit": "tbsp" },
+      { "id": "mustard", "qty": 1, "unit": "tbsp" },
+      { "id": "worcestershire", "qty": 1, "unit": "tbsp" },
+      { "id": "burger-bun", "qty": 4, "unit": "each" },
+      { "id": "garlic-powder", "qty": 1, "unit": "tsp" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground beef to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Brown the beef with the finely diced onion and pepper.",
+      "Stir in everything except the buns.",
+      "Simmer 10 minutes, until it mounds on a spoon.",
+      "Serve on toasted buns with too many napkins."
+    ]
+  },
+  {
+    "id": "chicken-alfredo",
+    "name": "Chicken Alfredo",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 900,
+    "tags": [
+      "italian",
+      "comfort"
+    ],
+    "hue": 50,
+    "glyph": "pasta",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "skillet" },
+      { "id": "colander" }
+    ],
+    "ingredients": [
+      { "id": "chicken-breast", "qty": 1, "unit": "lb" },
+      { "id": "penne", "qty": 12, "unit": "oz" },
+      { "id": "heavy-cream", "qty": 1, "unit": "cup" },
+      { "id": "butter", "qty": 3, "unit": "tbsp" },
+      { "id": "parmesan", "qty": 1, "unit": "cup" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "broccoli", "qty": 0.75, "unit": "lb" },
+      { "id": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Boil the pasta, adding the broccoli for the last 3 minutes.",
+      "Sear the chicken in the oil, about 6 minutes a side, to 165°F inside. Slice it.",
+      "Melt the butter with the garlic, add the cream and simmer 3 minutes. Stir in the parmesan off the heat.",
+      "Toss it all together."
+    ]
+  },
+  {
+    "id": "tortellini-soup",
+    "name": "Sausage Tortellini Soup",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 25,
+    "caloriesPerServing": 710,
+    "tags": [
+      "one-pot",
+      "italian"
+    ],
+    "hue": 11,
+    "glyph": "soup",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" }
+    ],
+    "ingredients": [
+      { "id": "italian-sausage", "qty": 1, "unit": "lb" },
+      { "id": "tortellini", "qty": 10, "unit": "oz" },
+      { "id": "crushed-tomato", "qty": 1, "unit": "can" },
+      { "id": "chicken-broth", "qty": 4, "unit": "cup" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "spinach", "qty": 4, "unit": "oz" },
+      { "id": "heavy-cream", "qty": 0.5, "unit": "cup" },
+      { "id": "italian-seasoning", "qty": 1, "unit": "tsp" }
+    ],
+    "advance": [],
+    "steps": [
+      "Brown the sausage with the diced onion.",
+      "Add the garlic and seasoning, then the tomatoes and broth. Simmer 10 minutes.",
+      "Add the tortellini and cook until they float.",
+      "Stir in the spinach and cream."
+    ]
+  },
+  {
+    "id": "gnocchi-skillet",
+    "name": "Crispy Gnocchi with Sausage",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 20,
+    "caloriesPerServing": 610,
+    "tags": [
+      "one-pan",
+      "italian"
+    ],
+    "hue": 26,
+    "glyph": "pan",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "gnocchi", "qty": 16, "unit": "oz" },
+      { "id": "italian-sausage", "qty": 1, "unit": "lb" },
+      { "id": "spinach", "qty": 5, "unit": "oz" },
+      { "id": "cherry-tomato", "qty": 2, "unit": "cup" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "parmesan", "qty": 0.33, "unit": "cup" },
+      { "id": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "red-pepper-flake", "qty": 0.5, "unit": "tsp" }
+    ],
+    "advance": [],
+    "steps": [
+      "Fry the gnocchi straight from the pack in the oil until crisp, about 7 minutes. Set aside.",
+      "Brown the sausage, breaking it up.",
+      "Add the garlic and tomatoes and cook until the tomatoes burst.",
+      "Wilt in the spinach, return the gnocchi and top with parmesan and pepper flakes."
+    ]
+  },
+  {
+    "id": "baked-ziti",
+    "name": "Baked Ziti",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "caloriesPerServing": 920,
+    "tags": [
+      "italian",
+      "oven"
+    ],
+    "hue": 7,
+    "glyph": "pasta",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "skillet" },
+      { "id": "baking-dish" },
+      { "id": "colander" }
+    ],
+    "ingredients": [
+      { "id": "penne", "qty": 14, "unit": "oz" },
+      { "id": "marinara", "qty": 3, "unit": "cup" },
+      { "id": "ricotta", "qty": 1, "unit": "cup" },
+      { "id": "mozzarella", "qty": 8, "unit": "oz" },
+      { "id": "parmesan", "qty": 0.33, "unit": "cup" },
+      { "id": "italian-sausage", "qty": 0.5, "unit": "lb" },
+      { "id": "garlic", "qty": 2, "unit": "clove" },
+      { "id": "basil", "qty": 0.25, "unit": "cup" }
+    ],
+    "advance": [],
+    "steps": [
+      "Heat the oven to 400°F. Boil the pasta 2 minutes short of done.",
+      "Brown the sausage with the garlic and stir in the marinara.",
+      "Mix with the pasta and drop in spoonfuls of ricotta.",
+      "Top with the cheeses and bake 20 minutes. Scatter over the basil."
+    ]
+  },
+  {
+    "id": "enchiladas",
+    "name": "Chicken Enchiladas",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 30,
+    "caloriesPerServing": 890,
+    "tags": [
+      "mexican",
+      "oven"
+    ],
+    "hue": 13,
+    "glyph": "wrap",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "baking-dish" },
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "chicken-breast", "qty": 1.25, "unit": "lb" },
+      { "id": "flour-tortilla", "qty": 8, "unit": "each" },
+      { "id": "enchilada-sauce", "qty": 2, "unit": "can" },
+      { "id": "cheddar", "qty": 8, "unit": "oz" },
+      { "id": "green-chile", "qty": 1, "unit": "can" },
+      { "id": "black-bean", "qty": 1, "unit": "can" },
+      { "id": "sour-cream", "qty": 0.5, "unit": "cup" },
+      { "id": "cilantro", "qty": 0.25, "unit": "cup" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 375°F. Simmer the chicken 15 minutes, to 165°F inside, then shred it.",
+      "Mix with the chiles, drained beans, half the cheddar and a little sauce.",
+      "Roll up in the tortillas, seam down, in the baking dish.",
+      "Cover with the sauce and cheddar and bake 20 minutes. Top with sour cream and cilantro."
+    ]
+  },
+  {
+    "id": "burrito-bowls",
+    "name": "Chicken Burrito Bowls",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "caloriesPerServing": 710,
+    "tags": [
+      "mexican",
+      "healthy"
+    ],
+    "hue": 34,
+    "glyph": "bowl",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "saucepan" }
+    ],
+    "ingredients": [
+      { "id": "chicken-thigh", "qty": 1.25, "unit": "lb" },
+      { "id": "rice", "qty": 1.25, "unit": "cup" },
+      { "id": "black-bean", "qty": 1, "unit": "can" },
+      { "id": "frozen-corn", "qty": 1, "unit": "cup" },
+      { "id": "salsa", "qty": 1, "unit": "cup" },
+      { "id": "avocado", "qty": 1, "unit": "each" },
+      { "id": "lime", "qty": 1, "unit": "each" },
+      { "id": "chili-powder", "qty": 3, "unit": "tsp" },
+      { "id": "cumin", "qty": 2, "unit": "tsp" },
+      { "id": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "cheddar", "qty": 2, "unit": "oz" },
+      { "id": "cilantro", "qty": 0.25, "unit": "cup" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Start the rice, then stir in half the lime and the cilantro when it is done.",
+      "Rub the chicken with the spices and sear in the oil, 6 minutes a side, to 165°F inside.",
+      "Warm the drained beans and corn.",
+      "Slice the chicken and build the bowls."
+    ]
+  },
+  {
+    "id": "white-chicken-chili",
+    "name": "White Chicken Chili",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "caloriesPerServing": 660,
+    "tags": [
+      "one-pot",
+      "mexican"
+    ],
+    "hue": 58,
+    "glyph": "pot",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "tongs" }
+    ],
+    "ingredients": [
+      { "id": "chicken-breast", "qty": 1.25, "unit": "lb" },
+      { "id": "white-bean", "qty": 2, "unit": "can" },
+      { "id": "green-chile", "qty": 2, "unit": "can" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "chicken-broth", "qty": 3, "unit": "cup" },
+      { "id": "cumin", "qty": 3, "unit": "tsp" },
+      { "id": "cream-cheese", "qty": 4, "unit": "oz" },
+      { "id": "frozen-corn", "qty": 1, "unit": "cup" },
+      { "id": "lime", "qty": 1, "unit": "each" },
+      { "id": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "tortilla-chip", "qty": 3, "unit": "oz" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Soften the onion in the oil. Add the garlic, cumin and chiles.",
+      "Add the broth, drained beans and whole chicken. Simmer 18 minutes, to 165°F inside.",
+      "Shred the chicken and return it with the corn and cream cheese. Stir until smooth.",
+      "Finish with lime and crushed chips."
+    ]
+  },
+  {
+    "id": "sweet-potato-black-bean-chili",
+    "name": "Sweet Potato Black Bean Chili",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "caloriesPerServing": 810,
+    "tags": [
+      "one-pot",
+      "healthy",
+      "vegetarian"
+    ],
+    "hue": 23,
+    "glyph": "pot",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "dutch-oven" },
+      { "id": "muffin-tin" },
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "sweet-potato", "qty": 1.5, "unit": "lb" },
+      { "id": "black-bean", "qty": 2, "unit": "can" },
+      { "id": "crushed-tomato", "qty": 1, "unit": "can" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "bell-pepper", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "chili-powder", "qty": 6, "unit": "tsp" },
+      { "id": "cumin", "qty": 2, "unit": "tsp" },
+      { "id": "vegetable-broth", "qty": 2, "unit": "cup" },
+      { "id": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "sour-cream", "qty": 0.5, "unit": "cup" },
+      { "id": "cornbread-mix", "qty": 1, "unit": "box" },
+      { "id": "egg", "qty": 1, "unit": "each" },
+      { "id": "milk", "qty": 0.33, "unit": "cup" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Bake the cornbread mix with the egg and milk in the muffin tin.",
+      "Soften the onion and pepper in the oil, then add the garlic and spices.",
+      "Add the diced sweet potato, tomatoes and broth. Simmer 20 minutes.",
+      "Add the drained beans for 5 minutes and top with sour cream."
+    ]
+  },
+  {
+    "id": "spinach-lasagna",
+    "name": "Spinach Ricotta Lasagna",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 45,
+    "caloriesPerServing": 810,
+    "tags": [
+      "italian",
+      "oven",
+      "vegetarian"
+    ],
+    "hue": 130,
+    "glyph": "pasta",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "skillet" },
+      { "id": "baking-dish" },
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "lasagna-noodle", "qty": 9, "unit": "each" },
+      { "id": "ricotta", "qty": 1.9, "unit": "cup" },
+      { "id": "spinach", "qty": 10, "unit": "oz" },
+      { "id": "egg", "qty": 1, "unit": "each" },
+      { "id": "marinara", "qty": 3, "unit": "cup" },
+      { "id": "mozzarella", "qty": 10, "unit": "oz" },
+      { "id": "parmesan", "qty": 0.5, "unit": "cup" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "foil", "qty": 1, "unit": "sheet" }
+    ],
+    "advance": [],
+    "steps": [
+      "Heat the oven to 375°F. Boil the noodles until just bendy.",
+      "Wilt the spinach with the garlic in the oil, then squeeze out the water. Really squeeze.",
+      "Mix it with the ricotta, egg and half the parmesan.",
+      "Layer three times with the marinara and mozzarella, cover with foil and bake 25 minutes. Uncover for 20."
+    ]
+  },
+  {
+    "id": "veggie-burgers",
+    "name": "Veggie Burgers & Sweet Potato Wedges",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "caloriesPerServing": 670,
+    "tags": [
+      "american",
+      "sheet-pan",
+      "vegetarian"
+    ],
+    "hue": 85,
+    "glyph": "burger",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" },
+      { "id": "skillet" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "veggie-burger", "qty": 4, "unit": "each" },
+      { "id": "burger-bun", "qty": 4, "unit": "each" },
+      { "id": "sweet-potato", "qty": 1.5, "unit": "lb" },
+      { "id": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "id": "paprika", "qty": 2, "unit": "tsp" },
+      { "id": "lettuce", "qty": 0.25, "unit": "head" },
+      { "id": "tomato", "qty": 1, "unit": "each" },
+      { "id": "sliced-cheese", "qty": 4, "unit": "slice" },
+      { "id": "mayo", "qty": 3, "unit": "tbsp" },
+      { "id": "hot-sauce", "qty": 2, "unit": "tsp" },
+      { "id": "parchment", "qty": 1, "unit": "sheet" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Heat the oven to 425°F. Toss sweet potato wedges in the oil and paprika and roast on parchment for 28 minutes, flipping once.",
+      "Cook the burgers following the box, adding the cheese at the end.",
+      "Stir the hot sauce into the mayo.",
+      "Build the burgers and dip the wedges in the leftover mayo."
+    ]
+  },
+  {
+    "id": "pad-thai",
+    "name": "Easy Pad Thai",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "caloriesPerServing": 660,
+    "tags": [
+      "asian",
+      "wok"
+    ],
+    "hue": 20,
+    "glyph": "pasta",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "wok" },
+      { "id": "bowl" },
+      { "id": "grater" }
+    ],
+    "ingredients": [
+      { "id": "rice-noodle", "qty": 10, "unit": "oz" },
+      { "id": "shrimp", "qty": 0.75, "unit": "lb" },
+      { "id": "egg", "qty": 3, "unit": "each" },
+      { "id": "green-onion", "qty": 5, "unit": "stalk" },
+      { "id": "soy-sauce", "qty": 4, "unit": "tbsp" },
+      { "id": "brown-sugar", "qty": 3, "unit": "tbsp" },
+      { "id": "lime", "qty": 2, "unit": "each" },
+      { "id": "peanut-butter", "qty": 2, "unit": "tbsp" },
+      { "id": "peanut", "qty": 0.33, "unit": "cup" },
+      { "id": "carrot", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "id": "hot-sauce", "qty": 1, "unit": "tsp" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the shrimp to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Soak the noodles in hot water until bendy. Mix the soy sauce, sugar, peanut butter, hot sauce and half the lime.",
+      "Cook the shrimp and garlic in the oil for 3 minutes, then push them aside and scramble the eggs.",
+      "Add the noodles and sauce and toss until they soften, 3 minutes.",
+      "Fold in the green onion and grated carrot. Top with chopped peanuts and lime."
+    ]
+  },
+  {
+    "id": "peanut-noodles",
+    "name": "Cold Peanut Noodles",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 10,
+    "caloriesPerServing": 560,
+    "tags": [
+      "asian",
+      "make-ahead",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 32,
+    "glyph": "pasta",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "colander" },
+      { "id": "bowl" },
+      { "id": "whisk" }
+    ],
+    "ingredients": [
+      { "id": "spaghetti", "qty": 12, "unit": "oz" },
+      { "id": "peanut-butter", "qty": 6, "unit": "tbsp" },
+      { "id": "soy-sauce", "qty": 4, "unit": "tbsp" },
+      { "id": "rice-vinegar", "qty": 2, "unit": "tbsp" },
+      { "id": "honey", "qty": 2, "unit": "tbsp" },
+      { "id": "sesame-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "garlic", "qty": 1, "unit": "clove" },
+      { "id": "cucumber", "qty": 1, "unit": "each" },
+      { "id": "carrot", "qty": 2, "unit": "each" },
+      { "id": "green-onion", "qty": 3, "unit": "stalk" },
+      { "id": "hot-sauce", "qty": 2, "unit": "tsp" }
+    ],
+    "advance": [],
+    "steps": [
+      "Boil the spaghetti, then rinse it cold.",
+      "Whisk the peanut butter, soy sauce, vinegar, honey, sesame oil, grated garlic and hot sauce. Loosen it with warm water.",
+      "Toss with the noodles.",
+      "Top with the cucumber, carrot and green onion."
+    ]
+  },
+  {
+    "id": "korean-beef-bowls",
+    "name": "Korean-Style Beef Bowls",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "caloriesPerServing": 610,
+    "tags": [
+      "asian",
+      "skillet",
+      "quick"
+    ],
+    "hue": 5,
+    "glyph": "rice",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "saucepan" }
+    ],
+    "ingredients": [
+      { "id": "ground-beef", "qty": 1, "unit": "lb" },
+      { "id": "soy-sauce", "qty": 4, "unit": "tbsp" },
+      { "id": "brown-sugar", "qty": 4, "unit": "tbsp" },
+      { "id": "garlic", "qty": 4, "unit": "clove" },
+      { "id": "ginger", "qty": 1, "unit": "tbsp" },
+      { "id": "sesame-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "red-pepper-flake", "qty": 0.5, "unit": "tsp" },
+      { "id": "rice", "qty": 1.5, "unit": "cup" },
+      { "id": "cucumber", "qty": 1, "unit": "each" },
+      { "id": "rice-vinegar", "qty": 2, "unit": "tbsp" },
+      { "id": "green-onion", "qty": 4, "unit": "stalk" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground beef to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Start the rice. Toss the sliced cucumber with the vinegar and a pinch of salt.",
+      "Brown the beef hard and leave it alone long enough to crisp.",
+      "Add the garlic, ginger, soy sauce, sugar and pepper flakes and bubble for 2 minutes.",
+      "Finish with sesame oil and serve on rice with the cucumber and green onion."
+    ]
+  },
+  {
+    "id": "steak-potatoes",
+    "name": "Steak & Crispy Potatoes",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "caloriesPerServing": 640,
+    "tags": [
+      "skillet",
+      "date-night"
+    ],
+    "hue": 0,
+    "glyph": "steak",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "cast-iron" },
+      { "id": "sheet-pan" },
+      { "id": "tongs" },
+      { "id": "thermometer" }
+    ],
+    "ingredients": [
+      { "id": "steak", "qty": 1.5, "unit": "lb" },
+      { "id": "baby-potato", "qty": 1.5, "unit": "lb" },
+      { "id": "butter", "qty": 4, "unit": "tbsp" },
+      { "id": "garlic", "qty": 4, "unit": "clove" },
+      { "id": "thyme", "qty": 1, "unit": "tsp" },
+      { "id": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "green-bean", "qty": 0.75, "unit": "lb" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the steak to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 425°F. Toss the halved potatoes in the oil and roast 25 to 30 minutes, adding the beans halfway.",
+      "Dry the steak well and salt it. Get the cast iron properly hot.",
+      "Sear 3 to 4 minutes a side, then baste with the butter, garlic and thyme.",
+      "Pull at 135°F for medium-rare or 145°F, the USDA minimum. Rest for 5 minutes and slice across the grain."
+    ]
+  },
+  {
+    "id": "pork-tenderloin",
+    "name": "Honey Mustard Pork Tenderloin",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "caloriesPerServing": 470,
+    "tags": [
+      "oven",
+      "sheet-pan"
+    ],
+    "hue": 47,
+    "glyph": "steak",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" },
+      { "id": "thermometer" }
+    ],
+    "ingredients": [
+      { "id": "pork-tenderloin", "qty": 1.25, "unit": "lb" },
+      { "id": "dijon", "qty": 3, "unit": "tbsp" },
+      { "id": "honey", "qty": 3, "unit": "tbsp" },
+      { "id": "garlic", "qty": 2, "unit": "clove" },
+      { "id": "green-bean", "qty": 1, "unit": "lb" },
+      { "id": "sweet-potato", "qty": 1.25, "unit": "lb" },
+      { "id": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "id": "foil", "qty": 1, "unit": "sheet" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the pork to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 425°F and line the pan with foil.",
+      "Mix the dijon, honey and garlic and brush it over the pork.",
+      "Surround with cubed sweet potato in the oil. Roast 15 minutes, add the green beans and roast 10 to 12 more.",
+      "Pull the pork at 145°F and rest it 5 minutes before slicing."
+    ]
+  },
+  {
+    "id": "pork-stir-fry",
+    "name": "Pork & Cabbage Stir-Fry",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 600,
+    "tags": [
+      "asian",
+      "wok"
+    ],
+    "hue": 88,
+    "glyph": "rice",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "wok" },
+      { "id": "saucepan" }
+    ],
+    "ingredients": [
+      { "id": "pork-chop", "qty": 3, "unit": "each" },
+      { "id": "cabbage", "qty": 0.5, "unit": "head" },
+      { "id": "carrot", "qty": 2, "unit": "each" },
+      { "id": "garlic", "qty": 4, "unit": "clove" },
+      { "id": "ginger", "qty": 1, "unit": "tbsp" },
+      { "id": "soy-sauce", "qty": 4, "unit": "tbsp" },
+      { "id": "hoisin", "qty": 3, "unit": "tbsp" },
+      { "id": "cornstarch", "qty": 1, "unit": "tbsp" },
+      { "id": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "rice", "qty": 1.5, "unit": "cup" },
+      { "id": "green-onion", "qty": 3, "unit": "stalk" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the pork chops to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Start the rice. Slice the pork into strips and toss with the cornstarch.",
+      "Stir-fry the pork in the hot oil until cooked through, 3 to 4 minutes. Set aside.",
+      "Cook the shredded cabbage, carrot, garlic and ginger for 4 minutes, keeping some crunch.",
+      "Return the pork with the soy sauce and hoisin and toss with the green onion."
+    ]
+  },
+  {
+    "id": "chicken-pot-pie",
+    "name": "Biscuit-Topped Chicken Pot Pie",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "caloriesPerServing": 700,
+    "tags": [
+      "comfort",
+      "oven"
+    ],
+    "hue": 43,
+    "glyph": "pot",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "baking-dish" },
+      { "id": "whisk" }
+    ],
+    "ingredients": [
+      { "id": "chicken-breast", "qty": 1, "unit": "lb" },
+      { "id": "mixed-veg", "qty": 2.5, "unit": "cup" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "butter", "qty": 4, "unit": "tbsp" },
+      { "id": "flour", "qty": 0.33, "unit": "cup" },
+      { "id": "chicken-broth", "qty": 2, "unit": "cup" },
+      { "id": "milk", "qty": 0.5, "unit": "cup" },
+      { "id": "thyme", "qty": 1, "unit": "tsp" },
+      { "id": "biscuit-dough", "qty": 1, "unit": "can" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 375°F. Cook the onion and diced chicken in the butter until the chicken is no longer pink.",
+      "Stir in the flour and thyme, then slowly add the broth and milk. Simmer until thick.",
+      "Add the vegetables and pour into the baking dish.",
+      "Top with the biscuits and bake 18 to 22 minutes, until they are browned and cooked underneath."
+    ]
+  },
+  {
+    "id": "shepherds-pie",
+    "name": "Shepherd's Pie",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 40,
+    "caloriesPerServing": 690,
+    "tags": [
+      "comfort",
+      "oven"
+    ],
+    "hue": 19,
+    "glyph": "pot",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "skillet" },
+      { "id": "baking-dish" },
+      { "id": "masher" }
+    ],
+    "ingredients": [
+      { "id": "ground-beef", "qty": 1, "unit": "lb" },
+      { "id": "potato", "qty": 2, "unit": "lb" },
+      { "id": "mixed-veg", "qty": 2, "unit": "cup" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "tomato-paste", "qty": 2, "unit": "tbsp" },
+      { "id": "worcestershire", "qty": 1, "unit": "tbsp" },
+      { "id": "beef-broth", "qty": 1, "unit": "cup" },
+      { "id": "flour", "qty": 0.12, "unit": "cup" },
+      { "id": "butter", "qty": 3, "unit": "tbsp" },
+      { "id": "milk", "qty": 0.33, "unit": "cup" },
+      { "id": "cheddar", "qty": 3, "unit": "oz" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground beef to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Boil the potatoes, then mash them with the butter and milk. Heat the oven to 400°F.",
+      "Brown the beef and onion. Stir in the flour, tomato paste, Worcestershire and broth.",
+      "Add the vegetables, simmer until thick and tip into the dish.",
+      "Spread the mash on top, rough it up with a fork and add the cheddar. Bake 20 minutes."
+    ]
+  },
+  {
+    "id": "tuna-noodle-casserole",
+    "name": "Tuna Noodle Casserole",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "caloriesPerServing": 750,
+    "tags": [
+      "comfort",
+      "oven"
+    ],
+    "hue": 198,
+    "glyph": "pot",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "baking-dish" },
+      { "id": "colander" }
+    ],
+    "ingredients": [
+      { "id": "egg-noodle", "qty": 10, "unit": "oz" },
+      { "id": "canned-tuna", "qty": 3, "unit": "can" },
+      { "id": "mushroom-soup", "qty": 1, "unit": "can" },
+      { "id": "milk", "qty": 1, "unit": "cup" },
+      { "id": "frozen-pea", "qty": 1.5, "unit": "cup" },
+      { "id": "cheddar", "qty": 6, "unit": "oz" },
+      { "id": "panko", "qty": 0.5, "unit": "cup" },
+      { "id": "butter", "qty": 2, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Heat the oven to 400°F. Boil the noodles 2 minutes short of done.",
+      "Mix the soup, milk, drained tuna, peas and most of the cheddar. Fold in the noodles.",
+      "Top with the rest of the cheddar and the panko tossed in melted butter.",
+      "Bake 20 minutes, until bubbling and brown."
+    ]
+  },
+  {
+    "id": "chicken-stuffing-bake",
+    "name": "Chicken & Stuffing Bake",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 35,
+    "caloriesPerServing": 570,
+    "tags": [
+      "comfort",
+      "oven"
+    ],
+    "hue": 37,
+    "glyph": "pot",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "baking-dish" },
+      { "id": "bowl" },
+      { "id": "thermometer", "optional": true }
+    ],
+    "ingredients": [
+      { "id": "chicken-breast", "qty": 1.5, "unit": "lb" },
+      { "id": "stuffing-mix", "qty": 1, "unit": "box" },
+      { "id": "mushroom-soup", "qty": 1, "unit": "can" },
+      { "id": "sour-cream", "qty": 0.33, "unit": "cup" },
+      { "id": "green-bean", "qty": 0.75, "unit": "lb" },
+      { "id": "butter", "qty": 3, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 400°F. Put the cubed chicken and green beans in the dish.",
+      "Stir the soup and sour cream together and spread it over.",
+      "Mix the stuffing with the butter and hot water from the box, then scatter it on top.",
+      "Bake 30 to 35 minutes, until the chicken reaches 165°F."
+    ]
+  },
+  {
+    "id": "chicken-skewers",
+    "name": "Chicken Souvlaki Skewers",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "caloriesPerServing": 540,
+    "tags": [
+      "mediterranean",
+      "handheld"
+    ],
+    "hue": 65,
+    "glyph": "skewer",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" },
+      { "id": "bowl" },
+      { "id": "grater" }
+    ],
+    "ingredients": [
+      { "id": "chicken-breast", "qty": 1.5, "unit": "lb" },
+      { "id": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "id": "lemon", "qty": 1, "unit": "each" },
+      { "id": "oregano", "qty": 2, "unit": "tsp" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "yogurt", "qty": 1, "unit": "cup" },
+      { "id": "cucumber", "qty": 1, "unit": "each" },
+      { "id": "pita", "qty": 4, "unit": "each" },
+      { "id": "red-onion", "qty": 0.5, "unit": "each" },
+      { "id": "tomato", "qty": 1, "unit": "each" },
+      { "id": "skewer", "qty": 8, "unit": "each" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 },
+      { "type": "marinate", "text": "Marinate the chicken and soak the skewers", "hoursBefore": 2 }
+    ],
+    "steps": [
+      "Cube the chicken and marinate it in the oil, lemon, oregano and half the garlic. Soak the skewers in water.",
+      "Grate the cucumber, squeeze it dry and mix it with the yogurt and the remaining garlic.",
+      "Thread the chicken and broil close to the heat, 5 to 6 minutes a side, to 165°F inside.",
+      "Serve in warm pita with onion, tomato and the sauce."
+    ]
+  },
+  {
+    "id": "greek-sheet-pan-chicken",
+    "name": "Greek Sheet Pan Chicken",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 35,
+    "caloriesPerServing": 580,
+    "tags": [
+      "mediterranean",
+      "sheet-pan"
+    ],
+    "hue": 60,
+    "glyph": "drumstick",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" },
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "chicken-thigh", "qty": 1.5, "unit": "lb" },
+      { "id": "baby-potato", "qty": 1.5, "unit": "lb" },
+      { "id": "zucchini", "qty": 1, "unit": "each" },
+      { "id": "red-onion", "qty": 1, "unit": "each" },
+      { "id": "cherry-tomato", "qty": 1, "unit": "cup" },
+      { "id": "olive-oil", "qty": 4, "unit": "tbsp" },
+      { "id": "lemon", "qty": 1, "unit": "each" },
+      { "id": "oregano", "qty": 3, "unit": "tsp" },
+      { "id": "garlic", "qty": 4, "unit": "clove" },
+      { "id": "feta", "qty": 3, "unit": "oz" },
+      { "id": "parchment", "qty": 1, "unit": "sheet" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Heat the oven to 425°F. Toss the halved potatoes in half the oil and roast on parchment for 12 minutes.",
+      "Toss the chicken and vegetables with the remaining oil, lemon, oregano and garlic.",
+      "Add to the pan and roast 22 minutes, until the chicken reaches 165°F.",
+      "Crumble over the feta."
+    ]
+  },
+  {
+    "id": "quinoa-power-bowls",
+    "name": "Roasted Veggie Quinoa Bowls",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "caloriesPerServing": 670,
+    "tags": [
+      "healthy",
+      "make-ahead",
+      "vegetarian"
+    ],
+    "hue": 125,
+    "glyph": "bowl",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" },
+      { "id": "saucepan" }
+    ],
+    "ingredients": [
+      { "id": "quinoa", "qty": 1.25, "unit": "cup" },
+      { "id": "sweet-potato", "qty": 1, "unit": "lb" },
+      { "id": "broccoli", "qty": 0.75, "unit": "lb" },
+      { "id": "chickpea", "qty": 1, "unit": "can" },
+      { "id": "olive-oil", "qty": 4, "unit": "tbsp" },
+      { "id": "lemon", "qty": 1, "unit": "each" },
+      { "id": "paprika", "qty": 1, "unit": "tsp" },
+      { "id": "avocado", "qty": 1, "unit": "each" },
+      { "id": "feta", "qty": 3, "unit": "oz" },
+      { "id": "honey", "qty": 1, "unit": "tbsp" },
+      { "id": "parchment", "qty": 1, "unit": "sheet" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Heat the oven to 425°F. Simmer the quinoa in 2½ cups water for 15 minutes.",
+      "Toss the cubed sweet potato, broccoli and drained chickpeas in half the oil and the paprika. Roast 25 minutes.",
+      "Shake the remaining oil with the lemon and honey.",
+      "Build the bowls and top with avocado, feta and dressing."
+    ]
+  },
+  {
+    "id": "cauliflower-tacos",
+    "name": "Roasted Cauliflower Tacos",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "caloriesPerServing": 530,
+    "tags": [
+      "mexican",
+      "sheet-pan",
+      "vegetarian"
+    ],
+    "hue": 56,
+    "glyph": "taco",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" },
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "cauliflower", "qty": 1, "unit": "head" },
+      { "id": "corn-tortilla", "qty": 12, "unit": "each" },
+      { "id": "chili-powder", "qty": 3, "unit": "tsp" },
+      { "id": "cumin", "qty": 2, "unit": "tsp" },
+      { "id": "olive-oil", "qty": 3, "unit": "tbsp" },
+      { "id": "black-bean", "qty": 1, "unit": "can" },
+      { "id": "slaw-mix", "qty": 7, "unit": "oz" },
+      { "id": "lime", "qty": 2, "unit": "each" },
+      { "id": "sour-cream", "qty": 0.5, "unit": "cup" },
+      { "id": "avocado", "qty": 1, "unit": "each" },
+      { "id": "foil", "qty": 1, "unit": "sheet" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Heat the oven to 425°F. Toss small florets in the oil and spices.",
+      "Roast on foil for 22 to 25 minutes, until the edges are dark.",
+      "Dress the slaw with half the lime. Warm the drained beans.",
+      "Fill the tortillas and finish with sour cream, avocado and lime."
+    ]
+  },
+  {
+    "id": "mushroom-risotto",
+    "name": "Mushroom Risotto-ish Rice",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "caloriesPerServing": 510,
+    "tags": [
+      "comfort",
+      "one-pot",
+      "vegetarian"
+    ],
+    "hue": 42,
+    "glyph": "rice",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "ladle" }
+    ],
+    "ingredients": [
+      { "id": "rice", "qty": 1.5, "unit": "cup" },
+      { "id": "mushroom", "qty": 12, "unit": "oz" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "vegetable-broth", "qty": 5, "unit": "cup" },
+      { "id": "parmesan", "qty": 0.75, "unit": "cup" },
+      { "id": "butter", "qty": 4, "unit": "tbsp" },
+      { "id": "olive-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "thyme", "qty": 1, "unit": "tsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Brown the mushrooms in the oil and half the butter. Do not crowd or rush them. Set aside.",
+      "Soften the onion, then stir in the garlic, thyme and rice for 1 minute.",
+      "Add the hot broth a ladle at a time, stirring often, for about 20 minutes. Purists use arborio.",
+      "Beat in the parmesan and remaining butter and fold in the mushrooms."
+    ]
+  },
+  {
+    "id": "black-bean-soup",
+    "name": "Smoky Black Bean Soup",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 550,
+    "tags": [
+      "one-pot",
+      "mexican",
+      "vegetarian"
+    ],
+    "hue": 270,
+    "glyph": "soup",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "masher", "optional": true }
+    ],
+    "ingredients": [
+      { "id": "black-bean", "qty": 3, "unit": "can" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "bell-pepper", "qty": 1, "unit": "each" },
+      { "id": "garlic", "qty": 4, "unit": "clove" },
+      { "id": "cumin", "qty": 3, "unit": "tsp" },
+      { "id": "paprika", "qty": 2, "unit": "tsp" },
+      { "id": "vegetable-broth", "qty": 3, "unit": "cup" },
+      { "id": "lime", "qty": 1, "unit": "each" },
+      { "id": "sour-cream", "qty": 0.33, "unit": "cup" },
+      { "id": "olive-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "tortilla-chip", "qty": 4, "unit": "oz" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Soften the diced onion and pepper in the oil, 7 minutes.",
+      "Add the garlic and spices, then the beans with their liquid and the broth.",
+      "Simmer 12 minutes and mash some of it for body.",
+      "Finish with lime, sour cream and crushed chips."
+    ]
+  },
+  {
+    "id": "buffalo-chicken-wraps",
+    "name": "Buffalo Chicken Wraps",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 440,
+    "tags": [
+      "spicy",
+      "handheld"
+    ],
+    "hue": 17,
+    "glyph": "wrap",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "bowl" },
+      { "id": "grater" }
+    ],
+    "ingredients": [
+      { "id": "chicken-breast", "qty": 1.25, "unit": "lb" },
+      { "id": "buffalo-sauce", "qty": 0.5, "unit": "cup" },
+      { "id": "butter", "qty": 1, "unit": "tbsp" },
+      { "id": "flour-tortilla", "qty": 4, "unit": "each" },
+      { "id": "romaine", "qty": 0.5, "unit": "head" },
+      { "id": "carrot", "qty": 2, "unit": "each" },
+      { "id": "celery", "qty": 2, "unit": "stalk" },
+      { "id": "yogurt", "qty": 0.5, "unit": "cup" },
+      { "id": "ranch-mix", "qty": 0.5, "unit": "packet" },
+      { "id": "vegetable-oil", "qty": 1, "unit": "tbsp" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Mix the yogurt with the ranch seasoning.",
+      "Cook the diced chicken in the oil until browned and cooked through, 8 minutes.",
+      "Toss with the buffalo sauce and butter.",
+      "Wrap with the romaine, grated carrot, celery and ranch."
+    ]
+  },
+  {
+    "id": "cobb-salad",
+    "name": "Cobb Salad",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "caloriesPerServing": 580,
+    "tags": [
+      "salad",
+      "american"
+    ],
+    "hue": 78,
+    "glyph": "salad",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "saucepan" },
+      { "id": "bowl" },
+      { "id": "tongs" }
+    ],
+    "ingredients": [
+      { "id": "romaine", "qty": 2, "unit": "head" },
+      { "id": "chicken-breast", "qty": 1, "unit": "lb" },
+      { "id": "bacon", "qty": 6, "unit": "slice" },
+      { "id": "egg", "qty": 4, "unit": "each" },
+      { "id": "avocado", "qty": 1, "unit": "each" },
+      { "id": "tomato", "qty": 2, "unit": "each" },
+      { "id": "feta", "qty": 3, "unit": "oz" },
+      { "id": "olive-oil", "qty": 4, "unit": "tbsp" },
+      { "id": "cider-vinegar", "qty": 2, "unit": "tbsp" },
+      { "id": "dijon", "qty": 1, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Boil the eggs for 10 minutes, then cool, peel and quarter them.",
+      "Crisp the bacon, then cook the chicken in the same pan, 6 minutes a side, to 165°F inside.",
+      "Shake the oil, vinegar and dijon together.",
+      "Line everything up on the chopped romaine and dress it."
+    ]
+  },
+  {
+    "id": "taco-salad",
+    "name": "Taco Salad",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 10,
+    "caloriesPerServing": 660,
+    "tags": [
+      "mexican",
+      "salad",
+      "quick"
+    ],
+    "hue": 68,
+    "glyph": "salad",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "ground-turkey", "qty": 1, "unit": "lb" },
+      { "id": "taco-seasoning", "qty": 1, "unit": "packet" },
+      { "id": "romaine", "qty": 2, "unit": "head" },
+      { "id": "black-bean", "qty": 1, "unit": "can" },
+      { "id": "cherry-tomato", "qty": 1, "unit": "cup" },
+      { "id": "cheddar", "qty": 4, "unit": "oz" },
+      { "id": "tortilla-chip", "qty": 4, "unit": "oz" },
+      { "id": "salsa", "qty": 0.75, "unit": "cup" },
+      { "id": "sour-cream", "qty": 0.5, "unit": "cup" },
+      { "id": "lime", "qty": 1, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground turkey to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Brown the turkey with the taco seasoning and a splash of water.",
+      "Stir the salsa, sour cream and lime into a dressing.",
+      "Toss the romaine, drained beans, tomatoes and cheddar.",
+      "Top with the turkey and crushed chips."
+    ]
+  },
+  {
+    "id": "italian-subs",
+    "name": "Hot Italian Sausage Subs",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "caloriesPerServing": 700,
+    "tags": [
+      "italian",
+      "handheld"
+    ],
+    "hue": 9,
+    "glyph": "hotdog",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "sheet-pan" },
+      { "id": "tongs" }
+    ],
+    "ingredients": [
+      { "id": "italian-sausage", "qty": 1, "unit": "lb" },
+      { "id": "sub-roll", "qty": 4, "unit": "each" },
+      { "id": "bell-pepper", "qty": 2, "unit": "each" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "marinara", "qty": 1, "unit": "cup" },
+      { "id": "mozzarella", "qty": 5, "unit": "oz" },
+      { "id": "olive-oil", "qty": 1, "unit": "tbsp" }
+    ],
+    "advance": [],
+    "steps": [
+      "Brown the sausages in the oil, then add a splash of water and cover until they reach 160°F, about 10 minutes.",
+      "Cook the sliced peppers and onion in the same pan until soft.",
+      "Fill the rolls with sausage, vegetables, sauce and mozzarella.",
+      "Broil until the cheese bubbles."
+    ]
+  },
+  {
+    "id": "philly-cheesesteaks",
+    "name": "Philly-Style Cheesesteaks",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "caloriesPerServing": 710,
+    "tags": [
+      "american",
+      "handheld"
+    ],
+    "hue": 25,
+    "glyph": "sandwich",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "cast-iron" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "steak", "qty": 1.25, "unit": "lb" },
+      { "id": "sub-roll", "qty": 4, "unit": "each" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "bell-pepper", "qty": 1, "unit": "each" },
+      { "id": "mushroom", "qty": 4, "unit": "oz" },
+      { "id": "sliced-cheese", "qty": 8, "unit": "slice" },
+      { "id": "vegetable-oil", "qty": 2, "unit": "tbsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the steak to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Freeze the steak for 15 minutes if you can, then slice it as thin as possible.",
+      "Cook the onion, pepper and mushrooms until browned. Set aside.",
+      "Sear the steak in one layer for 2 minutes and chop it up with the spatula.",
+      "Mix the vegetables back in, melt the cheese on top and scoop into rolls."
+    ]
+  },
+  {
+    "id": "chicken-fried-rice",
+    "name": "Chicken Fried Rice",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 660,
+    "tags": [
+      "asian",
+      "wok"
+    ],
+    "hue": 49,
+    "glyph": "rice",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "wok" },
+      { "id": "saucepan" },
+      { "id": "spatula" }
+    ],
+    "ingredients": [
+      { "id": "chicken-thigh", "qty": 1, "unit": "lb" },
+      { "id": "rice", "qty": 1.5, "unit": "cup" },
+      { "id": "egg", "qty": 3, "unit": "each" },
+      { "id": "mixed-veg", "qty": 2, "unit": "cup" },
+      { "id": "soy-sauce", "qty": 4, "unit": "tbsp" },
+      { "id": "garlic", "qty": 3, "unit": "clove" },
+      { "id": "ginger", "qty": 1, "unit": "tbsp" },
+      { "id": "green-onion", "qty": 4, "unit": "stalk" },
+      { "id": "vegetable-oil", "qty": 3, "unit": "tbsp" },
+      { "id": "sesame-oil", "qty": 1, "unit": "tbsp" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 },
+      { "type": "prep", "text": "Cook the rice for tomorrow's fried rice and chill it", "hoursBefore": 12 }
+    ],
+    "steps": [
+      "Use cooked rice that has been chilled overnight.",
+      "Stir-fry the diced chicken until cooked through, about 6 minutes. Set aside.",
+      "Scramble the eggs, then add the garlic, ginger, vegetables and rice over high heat.",
+      "Return the chicken with the soy sauce, sesame oil and green onion."
+    ]
+  },
+  {
+    "id": "sweet-sour-chicken",
+    "name": "Sweet & Sour Chicken",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "caloriesPerServing": 750,
+    "tags": [
+      "asian",
+      "skillet"
+    ],
+    "hue": 21,
+    "glyph": "rice",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" },
+      { "id": "saucepan" },
+      { "id": "bowl" }
+    ],
+    "ingredients": [
+      { "id": "chicken-breast", "qty": 1.25, "unit": "lb" },
+      { "id": "pineapple", "qty": 1, "unit": "can" },
+      { "id": "bell-pepper", "qty": 2, "unit": "each" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "ketchup", "qty": 5, "unit": "tbsp" },
+      { "id": "rice-vinegar", "qty": 4, "unit": "tbsp" },
+      { "id": "brown-sugar", "qty": 4, "unit": "tbsp" },
+      { "id": "soy-sauce", "qty": 2, "unit": "tbsp" },
+      { "id": "cornstarch", "qty": 4, "unit": "tbsp" },
+      { "id": "vegetable-oil", "qty": 4, "unit": "tbsp" },
+      { "id": "rice", "qty": 1.5, "unit": "cup" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the chicken to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Start the rice. Toss the cubed chicken in 3 tbsp cornstarch and salt.",
+      "Fry it in the oil until crisp and cooked through, 7 minutes. Set aside.",
+      "Cook the pepper and onion for 3 minutes. Add the ketchup, vinegar, sugar, soy sauce, pineapple and half its juice.",
+      "Thicken with the last of the cornstarch stirred into water, then return the chicken."
+    ]
+  },
+  {
+    "id": "one-pot-taco-pasta",
+    "name": "One-Pot Taco Pasta",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 25,
+    "caloriesPerServing": 770,
+    "tags": [
+      "one-pot",
+      "mexican"
+    ],
+    "hue": 29,
+    "glyph": "pasta",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" }
+    ],
+    "ingredients": [
+      { "id": "ground-beef", "qty": 1, "unit": "lb" },
+      { "id": "taco-seasoning", "qty": 1, "unit": "packet" },
+      { "id": "penne", "qty": 10, "unit": "oz" },
+      { "id": "salsa", "qty": 1, "unit": "cup" },
+      { "id": "beef-broth", "qty": 3, "unit": "cup" },
+      { "id": "cheddar", "qty": 6, "unit": "oz" },
+      { "id": "sour-cream", "qty": 0.33, "unit": "cup" },
+      { "id": "green-onion", "qty": 2, "unit": "stalk" }
+    ],
+    "advance": [
+      { "type": "thaw", "text": "Move the ground beef to the fridge to thaw", "hoursBefore": 24 }
+    ],
+    "steps": [
+      "Brown the beef and stir in the seasoning.",
+      "Add the dry pasta, salsa and broth. Cover and simmer, stirring now and then, for 14 minutes.",
+      "Stir in the cheddar and sour cream off the heat.",
+      "Top with green onion."
+    ]
+  },
+  {
+    "id": "tomato-basil-pasta",
+    "name": "Fresh Tomato Basil Pasta",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "caloriesPerServing": 600,
+    "tags": [
+      "italian",
+      "healthy",
+      "vegetarian"
+    ],
+    "hue": 3,
+    "glyph": "pasta",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "pot" },
+      { "id": "skillet" },
+      { "id": "colander" }
+    ],
+    "ingredients": [
+      { "id": "spaghetti", "qty": 14, "unit": "oz" },
+      { "id": "cherry-tomato", "qty": 4, "unit": "cup" },
+      { "id": "garlic", "qty": 5, "unit": "clove" },
+      { "id": "olive-oil", "qty": 5, "unit": "tbsp" },
+      { "id": "basil", "qty": 0.75, "unit": "cup" },
+      { "id": "parmesan", "qty": 0.5, "unit": "cup" },
+      { "id": "red-pepper-flake", "qty": 0.5, "unit": "tsp" },
+      { "id": "salt-pepper", "qty": 0, "unit": "each" }
+    ],
+    "advance": [],
+    "steps": [
+      "Boil the spaghetti and save a cup of the water.",
+      "Cook the tomatoes in the oil over medium-high until they burst, 8 minutes. Add the garlic and pepper flakes.",
+      "Crush the tomatoes, add the pasta and toss with enough water to make it saucy.",
+      "Tear in the basil and top with parmesan."
+    ]
+  },
+  {
+    "id": "bean-cheese-tostadas",
+    "name": "Loaded Bean Tostadas",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 10,
+    "caloriesPerServing": 640,
+    "tags": [
+      "mexican",
+      "oven",
+      "vegetarian",
+      "quick"
+    ],
+    "hue": 39,
+    "glyph": "pizza",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "sheet-pan" },
+      { "id": "saucepan" }
+    ],
+    "ingredients": [
+      { "id": "corn-tortilla", "qty": 12, "unit": "each" },
+      { "id": "refried-bean", "qty": 2, "unit": "can" },
+      { "id": "cheddar", "qty": 6, "unit": "oz" },
+      { "id": "lettuce", "qty": 0.5, "unit": "head" },
+      { "id": "tomato", "qty": 2, "unit": "each" },
+      { "id": "avocado", "qty": 1, "unit": "each" },
+      { "id": "salsa", "qty": 0.5, "unit": "cup" },
+      { "id": "vegetable-oil", "qty": 2, "unit": "tbsp" }
+    ],
+    "advance": [],
+    "steps": [
+      "Heat the oven to 425°F. Brush the tortillas with oil and bake 8 to 10 minutes, until crisp.",
+      "Warm the beans.",
+      "Spread the beans on the tortillas, add cheddar and return to the oven for 1 minute.",
+      "Top with lettuce, tomato, avocado and salsa."
+    ]
+  },
+  {
+    "id": "beans-franks",
+    "name": "Beans & Franks Skillet",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "caloriesPerServing": 620,
+    "tags": [
+      "one-pan",
+      "american",
+      "quick"
+    ],
+    "hue": 27,
+    "glyph": "pan",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "skillet" }
+    ],
+    "ingredients": [
+      { "id": "hot-dog", "qty": 6, "unit": "each" },
+      { "id": "baked-bean", "qty": 2, "unit": "can" },
+      { "id": "onion", "qty": 1, "unit": "each" },
+      { "id": "bbq-sauce", "qty": 0.25, "unit": "cup" },
+      { "id": "mustard", "qty": 1, "unit": "tbsp" },
+      { "id": "vegetable-oil", "qty": 1, "unit": "tbsp" },
+      { "id": "bread", "qty": 4, "unit": "slice" }
+    ],
+    "advance": [],
+    "steps": [
+      "Brown the sliced hot dogs and onion in the oil.",
+      "Stir in the beans, BBQ sauce and mustard.",
+      "Simmer 8 minutes, until thick.",
+      "Serve with buttered bread and no apologies."
+    ]
+  },
+  {
+    "id": "bloop",
+    "name": "Bloop",
+    "meals": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "caloriesPerServing": 12,
+    "tags": [
+      "mysterious",
+      "any-meal"
+    ],
+    "hue": 140,
+    "glyph": "bloop",
+    "sourceUrl": null,
+    "gear": [
+      { "id": "interdimensional-pot" }
+    ],
+    "ingredients": [
+      { "id": "bloop", "qty": 1, "unit": "vial" },
+      { "id": "the-void", "qty": 1, "unit": "cup" }
+    ],
+    "advance": [],
+    "steps": [
+      "Place the essence of Bloop in the interdimensional pot.",
+      "Add the Void. Do not look directly at it.",
+      "Wait.",
+      "Keep waiting."
+    ]
+  }
+]

@@ -1,0 +1,76 @@
+// Serves the built website (dist/) to this PC and to phones on the same network. No dependencies.
+//   node server/server.mjs [--port 8080] [--local]
+// --local: only this PC can open it.
+import fs from 'node:fs';
+import http from 'node:http';
+import os from 'node:os';
+import path from 'node:path';
+
+const root = path.resolve(import.meta.dirname, '..');
+const dist = path.join(root, 'dist');
+const apk = path.join(root, 'release', 'BuyThis.apk');
+const args = process.argv.slice(2);
+const port = Number(args[args.indexOf('--port') + 1]) || Number(process.env.PORT) || 8080;
+const local = args.includes('--local');
+
+const TYPES = {
+  '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json',
+  '.webmanifest': 'application/manifest+json', '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8',
+  '.apk': 'application/vnd.android.package-archive',
+};
+
+if (!fs.existsSync(path.join(dist, 'index.html'))) {
+  console.error('The website has not been built yet. Run:  npm install  then  npm run build');
+  process.exit(1);
+}
+
+/** The only files that can ever be served: what is in dist, plus the APK. */
+function resolve(url) {
+  let p;
+  try { p = decodeURIComponent(new URL(url, 'http://x').pathname); } catch { return null; }
+  if (p === '/BuyThis.apk') return apk;
+  const file = path.join(dist, p === '/' ? 'index.html' : p);
+  return file.startsWith(dist + path.sep) && !p.includes('\0') ? file : null;
+}
+
+const server = http.createServer((req, res) => {
+  const fail = (code, text) => { res.writeHead(code, { 'Content-Type': 'text/plain' }); res.end(req.method === 'HEAD' ? undefined : text); };
+  if (req.method !== 'GET' && req.method !== 'HEAD') return fail(405, 'Method not allowed');
+  const file = resolve(req.url);
+  if (!file) return fail(404, 'Not found');
+  fs.stat(file, (err, stat) => {
+    if (err || !stat.isFile()) return fail(404, 'Not found');
+    const ext = path.extname(file);
+    const headers = {
+      'Content-Type': TYPES[ext] ?? 'application/octet-stream',
+      'Content-Length': stat.size,
+      'X-Content-Type-Options': 'nosniff',
+      'Referrer-Policy': 'no-referrer',
+      // Built files have a hash in their name, everything else must be fresh after an update.
+      'Cache-Control': file.startsWith(path.join(dist, 'assets')) ? 'public, max-age=31536000, immutable' : 'no-cache',
+    };
+    if (ext === '.apk') headers['Content-Disposition'] = 'attachment; filename="BuyThis.apk"';
+    res.writeHead(200, headers);
+    if (req.method === 'HEAD') return res.end();
+    fs.createReadStream(file).on('error', () => res.destroy()).pipe(res);
+  });
+});
+
+server.on('error', (e) => {
+  console.error(e.code === 'EADDRINUSE' ? `Port ${port} is already in use. BuyThis may already be running, or try:  node server/server.mjs --port 8081` : e.message);
+  process.exit(1);
+});
+server.listen(port, local ? '127.0.0.1' : '0.0.0.0', () => {
+  console.log(`\n  BuyThis is running.\n\n  On this PC:      http://localhost:${port}`);
+  if (!local) {
+    // Real network cards first: VPN and virtual machine adapters rarely lead anywhere useful.
+    const virtual = /vethernet|virtual|vmware|vbox|hyper-v|wsl|tailscale|zerotier|docker|mumu/i;
+    // 0a:00:27 is VirtualBox's host-only network, which phones can't reach.
+    const nets = Object.entries(os.networkInterfaces()).flatMap(([name, list]) => list.filter((a) => a.family === 'IPv4' && !a.internal && !a.address.startsWith('169.254.') && !a.mac.startsWith('0a:00:27')).map((a) => ({ name, address: a.address })));
+    nets.sort((a, b) => virtual.test(a.name) - virtual.test(b.name));
+    for (const n of nets) console.log(`  On your phone:   http://${n.address}:${port}   (${n.name})`);
+    if (fs.existsSync(apk)) console.log(`\n  Android app:     add /BuyThis.apk to the phone address`);
+    console.log('\n  Phones need to be on the same Wi-Fi. If Windows asks, allow access on private networks.');
+  }
+  console.log('  Close this window to stop.\n');
+});

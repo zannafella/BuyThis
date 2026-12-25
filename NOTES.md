@@ -1,0 +1,30 @@
+# Notes for picking this up again
+
+Started 2026-12-24 from ZannaFella's "BuyThis concept v2" and the HTML prototype. The prototype sets the look and wording; the concept doc sets the rules.
+
+## Decisions
+
+- **One code base:** Vite + Preact + TypeScript. Capacitor 7 wraps `dist/` for Android. 7, not newer, because it matches SDK platform 35 and JDK 21.
+- **Prices are shown** (the doc's TL;DR and step 4), not only the three tiers its MVP list mentions. Cards show the cost of the amount used, the list shows whole packs. All from `buyAs` in `ingredients.json`.
+- **Calories** are computed from `kcalPerUnit`; a test keeps `caloriesPerServing` in line. Change an ingredient amount, update the calories.
+- **The plan is keyed by date**, so "Next week" turns into "Rest of week" by itself on Monday and last week can be repeated. Ticks belong to a shopping week. A tick remembers the amount: if the week later needs more, the item comes back.
+- **Reminders sit on the Week screen**, as the concept asks (the prototype had them on the list).
+- **Swipe-to-clear** became the prototype's X button plus Undo.
+- `targetSdk 34`: 35 forces drawing under the system bars. Play Store would need 35+, a real signing key, and that layout work.
+- The release APK is signed with the PC's Android debug key. Another PC's key can't update an installed app: uninstall first (save a backup).
+- `USE_EXACT_ALARM` is allowed for alarm and calendar apps; Play review could question it.
+
+## Traps
+
+- `src/engine` runs in Node's test runner without a build, so imports need `.ts` and only erasable TypeScript.
+- Page-level classes are `on-<screen>`; plain names clash with card and grid classes.
+- Over plain http on the network there is no clipboard, share or notification API. `platform.ts` has the fallbacks.
+- No recipe photos: the drawings in `bits.tsx` stand in. `image` from the doc's schema is left out until there are real ones.
+
+## Tested (2026-12-24)
+
+Android 12 on the MuMu emulator: install, all screens in light and dark, touch drag, back button, copy, share, saving lists and a backup. A reminder fired on the minute, and reminders survive a reboot. Its Open, Snooze and Make it NIP actions were tested with the same intents the plugin builds, not by tapping the notification. Not tested yet: a real phone, other Android versions, browser notifications.
+
+## Later (from the concept)
+
+Own recipes and URL import, live store prices, Instacart/Walmart, household sync, photos.
