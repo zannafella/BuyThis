@@ -12813,5 +12813,1645 @@
       "Add the spaghetti and spinach and toss 1 to 2 minutes, until the sauce coats every strand. Splash in more pasta water if it looks dry.",
       "Grind over some pepper and top with the sliced green onion and the nori in fine strips."
     ]
+  },
+  {
+    "id": "vegetable-upma",
+    "name": "Vegetable Upma with Peanuts",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "caloriesPerServing": 470,
+    "cuisine": "indian",
+    "tags": [
+      "comfort",
+      "skillet",
+      "vegetarian"
+    ],
+    "hue": 283,
+    "glyph": "bowl",
+    "sourceUrl": "https://www.whiskaffair.com/rava-upma-recipe/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "semolina",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "butter",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "carrot",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "frozen-pea",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "jalapeno",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "peanut",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "lime",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Toast the semolina in 1 tbsp of the butter in a large skillet over medium-low heat for 4 minutes, stirring all the time, until it smells nutty. Tip it onto a plate before it browns.",
+      "Bring 3¾ cups water to a boil in a saucepan.",
+      "Melt the rest of the butter in the skillet over medium heat. Cook the chopped onion and jalapeño with the ginger and cumin for 4 minutes. Add the finely diced carrot and the peas for 5 minutes, until tender.",
+      "Carefully pour in the boiling water and add 1 tsp salt. Turn the heat to low and rain in the semolina a little at a time, stirring so no lumps form.",
+      "Cover and cook on low for 5 minutes, until the water is gone. Take it off the heat, leave the lid on for 5 minutes, then fluff it up.",
+      "Squeeze over the lime and top with the peanuts and cilantro."
+    ]
+  },
+  {
+    "id": "besan-chilla",
+    "name": "Besan Chilla (Chickpea Flour Pancakes)",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "caloriesPerServing": 490,
+    "cuisine": "indian",
+    "tags": [
+      "healthy",
+      "skillet",
+      "griddle",
+      "vegetarian"
+    ],
+    "hue": 197,
+    "glyph": "pancake",
+    "sourceUrl": "https://ministryofcurry.com/besan-chilla/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "whisk"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chickpea-flour",
+        "qty": 2.5,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "jalapeno",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Whisk the chickpea flour, turmeric, cumin and 1 tsp salt with 1¾ cups water until smooth. It should pour like pancake batter. Rest it for 10 minutes.",
+      "Stir in the finely chopped onion, tomatoes, jalapeño and cilantro and the grated ginger. Loosen it with a splash of water if it has gone stiff.",
+      "Heat a little of the oil in a large skillet over medium heat. Pour in ⅓ cup batter for each pancake, two at a time, and spread them to about 5 inches.",
+      "Cook 3 minutes, until the top looks dry and the edges lift. Flip and cook 2 minutes more, until browned and firm with no wet batter in the middle.",
+      "Make the rest the same way, 12 in all, with a little more oil each time. Eat them hot with the yogurt."
+    ]
+  },
+  {
+    "id": "egg-bhurji-pav",
+    "name": "Egg Bhurji Pav (Masala Scrambled Eggs)",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "caloriesPerServing": 410,
+    "cuisine": "indian",
+    "tags": [
+      "spicy",
+      "skillet",
+      "one-pan",
+      "vegetarian"
+    ],
+    "hue": 138,
+    "glyph": "egg",
+    "sourceUrl": "https://ministryofcurry.com/egg-bhurji-indian-scrambled-eggs/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "egg",
+        "qty": 8,
+        "unit": "each"
+      },
+      {
+        "id": "burger-bun",
+        "qty": 4,
+        "unit": "each"
+      },
+      {
+        "id": "butter",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "jalapeno",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 2,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "garam-masala",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Finely chop the onion, tomatoes and jalapeño. Beat the eggs with a good pinch of salt.",
+      "Split the buns and toast them cut side down in 1 tbsp of the butter in a large skillet. Set them aside.",
+      "Melt the rest of the butter over medium heat and cook the onion 5 minutes, until golden. Add the jalapeño, minced garlic and ginger for 1 minute.",
+      "Add the tomatoes, turmeric, cumin and garam masala and cook 4 minutes, until it turns into a thick paste.",
+      "Turn the heat down a little and pour in the eggs. Stir slowly for 3 to 4 minutes, until you have soft curds and no runny egg is left.",
+      "Scatter with the cilantro and scoop it up with the toasted buns."
+    ]
+  },
+  {
+    "id": "aloo-paratha",
+    "name": "Aloo Paratha (Potato-Stuffed Flatbread)",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 35,
+    "cookMinutes": 50,
+    "caloriesPerServing": 610,
+    "cuisine": "indian",
+    "tags": [
+      "comfort",
+      "weekend",
+      "griddle",
+      "vegetarian"
+    ],
+    "hue": 339,
+    "glyph": "wrap",
+    "sourceUrl": "https://www.vegrecipesofindia.com/aloo-paratha-indian-bread-stuffed-with-potato-filling/",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "masher",
+        "optional": true
+      },
+      {
+        "id": "rolling-pin",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "flour",
+        "qty": 2.5,
+        "unit": "cup"
+      },
+      {
+        "id": "potato",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "id": "butter",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "jalapeno",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "garam-masala",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "lemon",
+        "qty": 0.5,
+        "unit": "each"
+      },
+      {
+        "id": "yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Peel the potatoes, cut them into chunks and boil 15 minutes, until very soft. Drain well and mash until there are no lumps, which would tear the dough.",
+      "Meanwhile melt the butter. Mix the flour, 1 tsp salt, 1 tbsp of the butter and about ¾ cup water into a soft dough. Knead it 5 minutes, then cover and rest 20 minutes.",
+      "Mix the finely chopped jalapeño and cilantro, garam masala, cumin, lemon juice and ½ tsp salt into the potatoes. Let it cool.",
+      "Divide the dough and the filling into 8. Roll a piece of dough to 5 inches, put a ball of filling in the middle, gather the edges over it and pinch shut.",
+      "Flatten each one, dust it with flour and roll it gently to 7 inches. A small tear is normal, so pat some flour on it and keep going.",
+      "Cook one at a time in a hot dry skillet over medium-high heat, 1 minute a side. Brush with butter and cook 1 minute more a side, until spotted brown all over.",
+      "Eat them hot, two a person, with the yogurt."
+    ]
+  },
+  {
+    "id": "chana-masala",
+    "name": "Chana Masala",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 35,
+    "caloriesPerServing": 590,
+    "cuisine": "indian",
+    "tags": [
+      "healthy",
+      "spicy",
+      "one-pot",
+      "freezes-well",
+      "vegetarian"
+    ],
+    "hue": 5,
+    "glyph": "bowl",
+    "sourceUrl": "https://www.sbs.com.au/food/recipe/spicy-chickpeas-chana-masala/oj06r3mao",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "saucepan"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chickpea",
+        "qty": 2,
+        "unit": "can"
+      },
+      {
+        "id": "diced-tomato",
+        "qty": 1,
+        "unit": "can"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "jalapeno",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "coriander",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "garam-masala",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "lemon",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Start the rice in a saucepan. In a pot, cook the finely chopped onion in the oil over medium-high heat for 8 minutes, until golden brown.",
+      "Add the minced garlic, ginger and jalapeño for 1 minute. Stir in the ground coriander, cumin and turmeric until they smell toasted.",
+      "Add the diced tomatoes and cook 7 minutes, mashing them as you go, until thick and the oil shows at the edges.",
+      "Add the drained chickpeas and 1 cup water. Cover and simmer 12 minutes, crushing a few chickpeas against the side to thicken the sauce.",
+      "Stir in the garam masala, the juice of half the lemon and salt to taste. Top with the cilantro and serve with the rice and lemon wedges."
+    ]
+  },
+  {
+    "id": "dal-tadka",
+    "name": "Dal Tadka (Lentils with Sizzled Garlic)",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 45,
+    "caloriesPerServing": 560,
+    "cuisine": "indian",
+    "tags": [
+      "healthy",
+      "comfort",
+      "freezes-well",
+      "vegetarian"
+    ],
+    "hue": 327,
+    "glyph": "bowl",
+    "sourceUrl": "https://www.saveur.com/article/Recipes/Tadka-Dal-",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "skillet"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "lentil",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "butter",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 5,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "red-pepper-flake",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Rinse the lentils. Simmer them in a pot with the turmeric and 5 cups water, lid ajar, until they fall apart. Red lentils take about 20 minutes, brown ones about 35 minutes. Skim off the foam.",
+      "Start the rice in a saucepan.",
+      "Melt half the butter in a skillet over medium heat and cook the chopped onion 8 minutes, until golden. Add the minced ginger and chopped tomatoes and cook 5 minutes, until jammy.",
+      "Stir this into the lentils with 1 tsp salt and simmer 5 minutes. Add hot water if you like it soupier.",
+      "For the tadka, wipe out the skillet and melt the rest of the butter. Fry the sliced garlic, cumin and pepper flakes for 1 minute, until the garlic is just golden.",
+      "Pour it over the lentils while it still sizzles. Top with the cilantro and serve with the rice."
+    ]
+  },
+  {
+    "id": "palak-paneer",
+    "name": "Palak Paneer with Naan",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 40,
+    "caloriesPerServing": 750,
+    "cuisine": "indian",
+    "tags": [
+      "comfort",
+      "skillet",
+      "vegetarian"
+    ],
+    "hue": 61,
+    "glyph": "bowl",
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/palak-paneer-3364682",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "colander"
+      },
+      {
+        "id": "blender"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "spinach",
+        "qty": 20,
+        "unit": "oz"
+      },
+      {
+        "id": "paneer",
+        "qty": 12,
+        "unit": "oz"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 5,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "jalapeno",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "butter",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "garam-masala",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "heavy-cream",
+        "qty": 0.33,
+        "unit": "cup"
+      },
+      {
+        "id": "naan",
+        "qty": 4,
+        "unit": "each"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Drop the spinach into a pot of boiling water for 1 minute. Drain, rinse it cold and press out some of the water. Blend it with the jalapeño until smooth.",
+      "Cut the paneer into ¾-inch cubes. Brown them in 1 tbsp of the butter in a large skillet over medium heat for 5 minutes, then take them out.",
+      "Add the rest of the butter and the chopped onion and cook 8 minutes, until deep golden. Add the minced garlic, ginger, cumin, turmeric and half the garam masala for 1 minute.",
+      "Add the finely chopped tomatoes and cook 6 minutes, until thick and nearly dry.",
+      "Stir in the spinach, ½ cup water and 1 tsp salt and simmer 8 minutes.",
+      "Stir in the cream, paneer and the rest of the garam masala and simmer 4 minutes. Warm the naan and serve it on the side for scooping."
+    ]
+  },
+  {
+    "id": "chicken-biryani",
+    "name": "One-Pot Chicken Biryani",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 25,
+    "cookMinutes": 65,
+    "caloriesPerServing": 700,
+    "cuisine": "indian",
+    "tags": [
+      "weekend",
+      "one-pot",
+      "hearty"
+    ],
+    "hue": 350,
+    "glyph": "rice",
+    "sourceUrl": "https://www.tastingtable.com/1642835/one-pot-fragrant-chicken-biryani-recipe",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "colander"
+      },
+      {
+        "id": "dutch-oven",
+        "optional": true
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "qty": 1.25,
+        "unit": "lb"
+      },
+      {
+        "id": "rice",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "id": "yogurt",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garam-masala",
+        "qty": 5,
+        "unit": "tsp"
+      },
+      {
+        "id": "paprika",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "coriander",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "cinnamon",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "bay-leaf",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "butter",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "chicken-broth",
+        "qty": 3,
+        "unit": "cup"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the chicken to the fridge to thaw",
+        "hoursBefore": 26
+      },
+      {
+        "type": "marinate",
+        "text": "Marinate the chicken in the yogurt and spices",
+        "hoursBefore": 2
+      }
+    ],
+    "steps": [
+      "Cut the chicken into 2-inch pieces. Mix with the yogurt, minced garlic and ginger, paprika, coriander, cumin, turmeric, half the garam masala and 1 tsp salt. Chill it: 2 hours is best, 30 minutes will do.",
+      "Rinse the rice until the water is clear, then soak it in cold water for 20 minutes. Basmati is worth buying for this one.",
+      "Melt the butter in a wide heavy pot over medium heat. Cook the sliced onions with the bay leaves and cinnamon for 12 minutes, until well browned. Set half aside for the top.",
+      "Add the chicken with everything in the bowl and cook 8 minutes, turning once, until it is nearly done. Stir in the rest of the garam masala.",
+      "Drain the rice and spread it over the chicken. Pour in the broth, add ½ tsp salt and bring it to a simmer. Don't stir.",
+      "Cover tightly and cook on low for 20 to 25 minutes, until the broth is gone and the rice is tender. Leave it off the heat, still covered, for 10 minutes.",
+      "Fluff it gently and check that the biggest piece of chicken reads 165°F. Take out the bay leaves and top with the saved onions and the cilantro."
+    ]
+  },
+  {
+    "id": "keema-matar",
+    "name": "Turkey Keema Matar with Naan",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 35,
+    "caloriesPerServing": 630,
+    "cuisine": "indian",
+    "tags": [
+      "spicy",
+      "skillet",
+      "one-pan",
+      "freezes-well"
+    ],
+    "hue": 43,
+    "glyph": "pan",
+    "sourceUrl": "https://www.nhs.uk/healthier-families/recipes/panjabi-keema/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "ground-turkey",
+        "qty": 1.25,
+        "unit": "lb"
+      },
+      {
+        "id": "frozen-pea",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "diced-tomato",
+        "qty": 1,
+        "unit": "can"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "jalapeno",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "coriander",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "garam-masala",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "naan",
+        "qty": 4,
+        "unit": "each"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the ground turkey to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Cook the finely chopped onion in the oil in a large skillet over medium-high heat for 6 minutes, until brown at the edges. Add the minced garlic, ginger and jalapeño for 1 minute.",
+      "Add the turkey and break it up small. Cook 7 minutes, until no pink is left and it reads 165°F.",
+      "Stir in the ground coriander, cumin and turmeric for 1 minute. Add the diced tomatoes and ½ cup water and simmer 12 minutes, until thick.",
+      "Add the peas and garam masala and cook 4 minutes. Season with salt and pepper.",
+      "Top with the cilantro and scoop it up with warm naan."
+    ]
+  },
+  {
+    "id": "goan-fish-curry",
+    "name": "Goan Fish Curry",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "caloriesPerServing": 680,
+    "cuisine": "indian",
+    "tags": [
+      "seafood",
+      "spicy",
+      "skillet"
+    ],
+    "hue": 2,
+    "glyph": "fish",
+    "sourceUrl": "https://www.saveur.com/goa-fish-cod-curry-recipe",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "white-fish",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "id": "coconut-milk",
+        "qty": 1,
+        "unit": "can"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 5,
+        "unit": "clove"
+      },
+      {
+        "id": "ginger",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "jalapeno",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "tomato-paste",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "coriander",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "paprika",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "red-pepper-flake",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "cider-vinegar",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cilantro",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the fish to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Start the rice in a saucepan. Cut the fish into 2-inch chunks, salt them lightly and keep them in the fridge.",
+      "Cook the thinly sliced onion in the oil in a large skillet over medium heat for 7 minutes, until soft and golden. Add the minced garlic and ginger for 1 minute.",
+      "Stir in the ground coriander, cumin, paprika, turmeric, pepper flakes and tomato paste for 1 minute.",
+      "Add the coconut milk, vinegar, sugar, sliced jalapeño and ½ cup water. Simmer 7 minutes, until it thickens a little.",
+      "Slide in the fish and simmer gently for 5 minutes without stirring, until it flakes easily, 145°F. Taste for salt.",
+      "Top with the cilantro and spoon it over the rice."
+    ]
+  },
+  {
+    "id": "filipino-chicken-adobo",
+    "name": "Filipino Chicken Adobo",
+    "meals": [
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 45,
+    "caloriesPerServing": 610,
+    "cuisine": "filipino",
+    "tags": [
+      "comfort",
+      "skillet",
+      "make-ahead"
+    ],
+    "hue": 30,
+    "glyph": "rice",
+    "sourceUrl": "https://www.tastingtable.com/686359/chicken-adobo-recipe-filipino/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "tongs"
+      },
+      {
+        "id": "thermometer",
+        "optional": true
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "qty": 1.75,
+        "unit": "lb"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cider-vinegar",
+        "qty": 8,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 8,
+        "unit": "clove"
+      },
+      {
+        "id": "bay-leaf",
+        "qty": 3,
+        "unit": "each"
+      },
+      {
+        "id": "brown-sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 2,
+        "unit": "stalk"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the chicken to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Pat the chicken dry. Brown it in the oil in a large skillet over medium-high heat, about 4 minutes a side.",
+      "Add the smashed garlic for 1 minute. Pour in the soy sauce, vinegar and ½ cup water, and add the brown sugar, bay leaves and 1 tsp coarse black pepper. Bring to a boil.",
+      "Turn the heat to low, cover and simmer 20 minutes, turning the chicken once. Start the rice in a saucepan.",
+      "Take off the lid and boil 6 to 8 minutes, until the sauce is glossy and the chicken reads 165°F and pulls apart easily.",
+      "Take out the bay leaves. Serve over the rice with plenty of the sauce and the sliced green onion."
+    ]
+  },
+  {
+    "id": "tapsilog",
+    "name": "Tapsilog (Beef, Garlic Rice & Egg)",
+    "meals": [
+      "breakfast",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 25,
+    "caloriesPerServing": 740,
+    "cuisine": "filipino",
+    "tags": [
+      "hearty",
+      "skillet",
+      "weekend"
+    ],
+    "hue": 27,
+    "glyph": "plate",
+    "sourceUrl": "https://www.thelittleepicurean.com/filipino-beef-tapa-tapsilog/",
+    "gear": [
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "steak",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "lime",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "brown-sugar",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 10,
+        "unit": "clove"
+      },
+      {
+        "id": "rice",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "egg",
+        "qty": 4,
+        "unit": "each"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "cider-vinegar",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the steak to the fridge to thaw",
+        "hoursBefore": 36
+      },
+      {
+        "type": "marinate",
+        "text": "Slice the steak and marinate it in the fridge",
+        "hoursBefore": 12
+      },
+      {
+        "type": "prep",
+        "text": "Cook the rice, spread it out to cool fast, then chill it",
+        "hoursBefore": 12
+      }
+    ],
+    "steps": [
+      "The night before, slice the steak very thin across the grain. Mix it with the soy sauce, lime juice, brown sugar, 4 of the garlic cloves, minced, and some pepper. Keep it in the fridge overnight.",
+      "Chop the rest of the garlic. Fry it in 2 tbsp of the oil in a large skillet over medium-low heat for 3 minutes, until pale gold.",
+      "Add the cold cooked rice, break it up and turn the heat to medium-high. Toss 5 minutes, until steaming hot. Season with salt, then keep it warm in a covered bowl.",
+      "Lift the beef out of the marinade and throw the marinade away. Fry the beef in 1 tbsp of the oil over high heat, in two batches, 3 to 4 minutes each, until browned and no longer pink.",
+      "Wipe the pan. Fry the eggs in the last of the oil until no clear egg white is left. Leave the yolks soft or cook them through.",
+      "Serve the beef, garlic rice and eggs with sliced tomatoes and a small dish of the vinegar with pepper for dipping."
+    ]
+  },
+  {
+    "id": "champorado",
+    "name": "Champorado (Chocolate Rice Porridge)",
+    "meals": [
+      "breakfast"
+    ],
+    "servings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 40,
+    "caloriesPerServing": 400,
+    "cuisine": "filipino",
+    "tags": [
+      "comfort",
+      "one-pot",
+      "vegetarian"
+    ],
+    "hue": 274,
+    "glyph": "bowl",
+    "sourceUrl": "https://panlasangpinoy.com/filipino-food-tsampurado-champorado-champurado-chocolate-rice-porridge-recipe/",
+    "gear": [
+      {
+        "id": "pot"
+      },
+      {
+        "id": "bowl"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "sushi-rice",
+        "qty": 1.25,
+        "unit": "cup"
+      },
+      {
+        "id": "cocoa-powder",
+        "qty": 8,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 8,
+        "unit": "tbsp"
+      },
+      {
+        "id": "milk",
+        "qty": 1.5,
+        "unit": "cup"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Rinse the sushi rice. Bring it to a boil in a pot with 5½ cups water and a pinch of salt.",
+      "Simmer on low for 20 to 25 minutes, stirring often so it doesn't stick, until the grains are soft and it is as thick as oatmeal.",
+      "Stir the cocoa powder with ½ cup hot water in a bowl until smooth. Stir it into the pot with the sugar and cook 5 minutes more, until dark and glossy.",
+      "Take it off the heat and stir in half the milk. Pour the rest over the bowls at the table. It sets as it cools, so loosen leftovers with a splash of water."
+    ]
+  },
+  {
+    "id": "pancit-bihon",
+    "name": "Pancit Bihon with Chicken",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 20,
+    "caloriesPerServing": 500,
+    "cuisine": "filipino",
+    "tags": [
+      "noodles",
+      "wok"
+    ],
+    "hue": 132,
+    "glyph": "pasta",
+    "sourceUrl": "https://www.whats4eats.com/pastas/pancit-bihon-recipe",
+    "gear": [
+      {
+        "id": "wok"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "colander"
+      },
+      {
+        "id": "tongs"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "rice-noodle",
+        "qty": 8,
+        "unit": "oz"
+      },
+      {
+        "id": "chicken-breast",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "id": "cabbage",
+        "qty": 3,
+        "unit": "cup"
+      },
+      {
+        "id": "carrot",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "green-bean",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "clove"
+      },
+      {
+        "id": "chicken-broth",
+        "qty": 2,
+        "unit": "cup"
+      },
+      {
+        "id": "soy-sauce",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "green-onion",
+        "qty": 3,
+        "unit": "stalk"
+      },
+      {
+        "id": "lemon",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [
+      {
+        "type": "thaw",
+        "text": "Move the chicken to the fridge to thaw",
+        "hoursBefore": 24
+      }
+    ],
+    "steps": [
+      "Soak the rice noodles in a bowl of warm water for 10 minutes, until bendy, then drain. Get the thinnest ones you can find.",
+      "Slice the chicken thin. Stir-fry it in half the oil in a wok over high heat for 5 minutes, until browned and 165°F inside. Take it out.",
+      "Add the rest of the oil, the sliced onion and minced garlic for 2 minutes. Add the carrots and green beans, cut thin, for 3 minutes, then the shredded cabbage for 1 minute. Take it all out.",
+      "Bring the broth, soy sauce and plenty of pepper to a boil in the wok. Add the noodles and toss 3 to 4 minutes, until they are tender and have soaked up the broth.",
+      "Toss the chicken and vegetables back in for 1 minute. Top with the sliced green onion and squeeze the lemon over at the table."
+    ]
+  },
+  {
+    "id": "tortang-talong",
+    "name": "Tortang Talong (Eggplant Omelette)",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 50,
+    "caloriesPerServing": 550,
+    "cuisine": "filipino",
+    "tags": [
+      "healthy",
+      "skillet",
+      "vegetarian"
+    ],
+    "hue": 137,
+    "glyph": "egg",
+    "sourceUrl": "https://www.foodhero.org/recipes/eggplant-omelet-tortang-talong",
+    "gear": [
+      {
+        "id": "sheet-pan"
+      },
+      {
+        "id": "skillet"
+      },
+      {
+        "id": "saucepan"
+      },
+      {
+        "id": "bowl"
+      },
+      {
+        "id": "spatula"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "eggplant",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "egg",
+        "qty": 6,
+        "unit": "each"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "each"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "clove"
+      },
+      {
+        "id": "vegetable-oil",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "rice",
+        "qty": 1.25,
+        "unit": "cup"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "each"
+      },
+      {
+        "id": "ketchup",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt-pepper",
+        "qty": 0,
+        "unit": "each"
+      }
+    ],
+    "advance": [],
+    "steps": [
+      "Halve the eggplants lengthwise and lay them cut side down on a sheet pan. Broil near the top of the oven for 15 to 20 minutes, until the skin is black and the flesh has collapsed.",
+      "Start the rice in a saucepan. Move the eggplants to a bowl, cover it with a plate and let them steam for 10 minutes. Peel off the skin, keeping each half in one piece.",
+      "Beat the eggs with the finely chopped onion, minced garlic, ½ tsp salt and some pepper. Press each piece of eggplant flat with a fork.",
+      "Heat half the oil in a large skillet over medium heat. Dip 2 pieces of eggplant in the egg, lay them in the pan and spoon more egg on top, about half of it in all.",
+      "Cook 5 minutes, flip and cook 4 minutes more, until browned on both sides with no runny egg left. Cook the other 2 in the rest of the oil and egg.",
+      "Serve on the rice with sliced tomatoes and the ketchup."
+    ]
   }
 ]

@@ -46,6 +46,9 @@ export function parseTime(v: string): number | null {
   return m ? Number(m[1]) * 60 + Number(m[2]) : null;
 }
 
+/** Things to do ahead happen in the evening: 0 = later than that, on the day itself. 36 hours = thaw one night, marinate the next. */
+export const nightsBefore = (hours: number) => (hours < 12 ? 0 : Math.max(1, Math.round(hours / 24)));
+
 export function duration(minutes: number | null): string {
   if (minutes === null) return '1 bobillion yrs';
   if (minutes < 60) return `${minutes} min`;

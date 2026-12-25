@@ -24,5 +24,6 @@
 {"id":"thermometer","name":"Meat thermometer"},
 {"id":"mallet","name":"Meat mallet"},
 {"id":"masher","name":"Potato masher"},
-{"id":"interdimensional-pot","name":"Interdimensional pot"}
+{"id":"interdimensional-pot","name":"Interdimensional pot"},
+{"id":"rolling-pin","name":"Rolling pin"}
 ]

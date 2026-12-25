@@ -237,6 +237,7 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - `feta`: Feta, crumbled, oz / cup, 75
 - `tortellini`: Cheese tortellini, oz, 85
 - `biscuit-dough`: Refrigerated biscuits, can, 1300
+- `paneer`: Paneer, oz, 91
 
 **bakery**
 
@@ -357,6 +358,12 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - `miso`: White miso paste, tbsp / g, 34
 - `nori`: Roasted nori sheets, sheet / g, 8
 - `sushi-rice`: Sushi rice, cup / g, 716
+- `garam-masala`: Garam masala, tsp / g, 8
+- `turmeric`: Ground turmeric, tsp / g, 9
+- `coriander`: Ground coriander, tsp / g, 5
+- `chickpea-flour`: Chickpea flour (besan), cup / g, 464
+- `semolina`: Semolina or Cream of Wheat, cup / g, 601
+- `cocoa-powder`: Unsweetened cocoa powder, tbsp / g, 12
 
 **frozen**
 
@@ -379,7 +386,7 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 
 ### Gear
 
-`skillet`, `pot`, `saucepan`, `bowl`, `spatula`, `colander`, `baking-dish`, `sheet-pan`, `whisk`, `tongs`, `toaster`, `ladle`, `grater`, `dutch-oven`, `cast-iron`, `wok`, `slow-cooker`, `blender`, `loaf-pan`, `muffin-tin`, `pizza-pan`, `waffle-iron`, `thermometer`, `mallet`, `masher`
+`skillet`, `pot`, `saucepan`, `bowl`, `spatula`, `colander`, `baking-dish`, `sheet-pan`, `whisk`, `tongs`, `toaster`, `ladle`, `grater`, `dutch-oven`, `cast-iron`, `wok`, `slow-cooker`, `blender`, `loaf-pan`, `muffin-tin`, `pizza-pan`, `waffle-iron`, `thermometer`, `mallet`, `masher`, `rolling-pin`
 
 ### Recipes we already have
 
@@ -390,6 +397,7 @@ Finish with a short, honest report: how many recipes per cuisine and meal, what 
 - **chinese** (20): Veggie Stir-Fry; Egg Fried Rice; Potsticker Soup; Beef & Broccoli; Cold Peanut Noodles; Pork & Cabbage Stir-Fry; Chicken Fried Rice; Sweet & Sour Chicken; Hong Kong Macaroni Soup with Ham & Egg; Pork & Ginger Congee; Dan Bing (Taiwanese Egg Crepes); Chinese Tomato Egg Noodle Soup; Hong Kong-Style Peanut Butter French Toast; Mapo Tofu; Weeknight Dan Dan Noodles; Kung Pao Chicken; Yu Xiang Eggplant with Garlic Sauce; Suan La Fen (Hot & Sour Glass Noodle Soup); Red-Braised Pork (Hong Shao Rou); Three Cup Chicken (San Bei Ji)
 - **japanese** (14): Actually Good Ramen; Teriyaki Chicken Bowls; Salmon Ochazuke (Rice in Dashi Broth); Tamago Sando (Japanese Egg Sandwich); Tamagoyaki Breakfast with Miso Soup & Rice; Tuna Mayo Onigiri (Rice Balls); Okonomiyaki (Cabbage & Bacon Pancake); Oyakodon (Chicken & Egg Rice Bowl); Japanese Vegetable Curry Rice; Tonkatsu (Crispy Pork Cutlets); Weeknight Yakisoba with Pork & Cabbage; Nikujaga (Japanese Beef & Potato Stew); Hiyashi Chuka (Cold Ramen Salad); Mushroom Wafu Pasta with Soy Butter
 - **italian** (17): Minestrone; Pesto Caprese Sandwiches; Italian Pasta Salad; Chicken Parmesan; Spaghetti Bolognese; Classic Lasagna; Shrimp Scampi; Homemade Pepperoni Pizza; Pesto Naan Pizzas; Chicken Alfredo; Sausage Tortellini Soup; Crispy Gnocchi with Sausage; Baked Ziti; Spinach Ricotta Lasagna; Mushroom Risotto-ish Rice; Hot Italian Sausage Subs; Fresh Tomato Basil Pasta
-- **indian** (2): Weeknight Chicken Tikka Masala; Coconut Chickpea Curry
+- **indian** (12): Weeknight Chicken Tikka Masala; Coconut Chickpea Curry; Vegetable Upma with Peanuts; Besan Chilla (Chickpea Flour Pancakes); Egg Bhurji Pav (Masala Scrambled Eggs); Aloo Paratha (Potato-Stuffed Flatbread); Chana Masala; Dal Tadka (Lentils with Sizzled Garlic); Palak Paneer with Naan; One-Pot Chicken Biryani; Turkey Keema Matar with Naan; Goan Fish Curry
 - **thai** (2): Thai Red Curry Chicken; Easy Pad Thai
 - **korean** (11): Korean-Style Beef Bowls; Kimchi Jjigae with Pork & Tofu; Gyeran Bap (Soy Butter Egg Rice); Gilgeori Toast (Korean Street Toast); Dakjuk (Korean Chicken Rice Porridge); Vegetable Bibimbap; Japchae with Mushrooms & Egg; Dakbokkeumtang (Spicy Braised Chicken); Jeyuk Bokkeum (Spicy Pork Stir-Fry); Shrimp Pajeon (Scallion Pancakes); Kimchi Fried Rice
+- **filipino** (5): Filipino Chicken Adobo; Tapsilog (Beef, Garlic Rice & Egg); Champorado (Chocolate Rice Porridge); Pancit Bihon with Chicken; Tortang Talong (Eggplant Omelette)

@@ -1,5 +1,5 @@
 import { recipe } from './catalog.ts';
-import { addDays, at, dateKey, duration, weekday } from './dates.ts';
+import { addDays, at, dateKey, duration, nightsBefore, weekday } from './dates.ts';
 import type { PlannedMeal } from './plan.ts';
 import { totalMinutes } from './plan.ts';
 import type { Meal } from './types.ts';
@@ -61,7 +61,8 @@ export function buildReminders(planned: PlannedMeal[], nipDays: string[], s: Rem
     }
     if (s.advance) {
       r.advance.forEach((a, i) => {
-        const when = a.hoursBefore >= 12 ? at(addDays(p.date, -1), NIGHT_BEFORE) : new Date(start.getTime() - a.hoursBefore * 3600_000);
+        const nights = nightsBefore(a.hoursBefore);
+        const when = nights ? at(addDays(p.date, -nights), NIGHT_BEFORE) : new Date(start.getTime() - a.hoursBefore * 3600_000);
         out.push({ ...base, id: hash(`adv${i} ${p.date} ${p.meal}`), at: when, kind: 'advance', title: a.text, body: `For ${r.name}.` });
       });
     }

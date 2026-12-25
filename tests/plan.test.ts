@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { RECIPES } from '../src/engine/catalog.ts';
-import { clockOf, dateKey, rangeLabel, weekStart } from '../src/engine/dates.ts';
+import { clockOf, dateKey, nightsBefore, rangeLabel, weekStart } from '../src/engine/dates.ts';
 import { listText, remindersToIcs } from '../src/engine/exports.ts';
 import { buildGroceryList } from '../src/engine/grocery.ts';
 import { filterRecipes, NO_FILTERS, pickRecipe, pickWeight } from '../src/engine/pick.ts';
@@ -142,4 +142,10 @@ test('recipes can be narrowed to a cuisine and sorted by it', () => {
   assert.ok(order.every((n) => n >= 0));
   assert.deepEqual(order, order.toSorted((a, b) => a - b));
   assert.ok(filterRecipes('dinner', { ...NO_FILTERS, query: 'asian' }, 4).some((r) => r.cuisine === 'thai'));
+});
+
+test('a marinade the night before gets its thaw the night before that', () => {
+  const list = remind({ '2026-12-30': { breakfast: R('tapsilog') } }).filter((r) => r.kind === 'advance');
+  assert.deepEqual(list.map((r) => [dateKey(r.at), clockOf(r.at), r.title.split(' ')[0]]), [['2026-12-28', '8:00 PM', 'Move'], ['2026-12-29', '8:00 PM', 'Slice'], ['2026-12-29', '8:00 PM', 'Cook']]);
+  assert.deepEqual([2, 11, 12, 24, 26, 36, 48].map(nightsBefore), [0, 0, 1, 1, 1, 2, 2]);
 });

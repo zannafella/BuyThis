@@ -200,5 +200,12 @@
 {"id":"mirin","name":"Mirin","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0556},"kcalPerUnit":43,"buyAs":[{"label":"10 oz bottle","qty":20,"price":3.5}],"staple":true},
 {"id":"miso","name":"White miso paste","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.0588},"kcalPerUnit":34,"buyAs":[{"label":"17.6 oz tub","qty":29,"price":5.5}],"staple":true},
 {"id":"nori","name":"Roasted nori sheets","aisle":"pantry","baseUnit":"sheet","conv":{"g":0.4},"kcalPerUnit":8,"buyAs":[{"label":"pack of 10","qty":10,"price":3}],"staple":true},
-{"id":"sushi-rice","name":"Sushi rice","aisle":"pantry","baseUnit":"cup","conv":{"g":0.005},"kcalPerUnit":716,"buyAs":[{"label":"2 lb bag","qty":4.5,"price":4}],"staple":true}
+{"id":"sushi-rice","name":"Sushi rice","aisle":"pantry","baseUnit":"cup","conv":{"g":0.005},"kcalPerUnit":716,"buyAs":[{"label":"2 lb bag","qty":4.5,"price":4}],"staple":true},
+{"id":"garam-masala","name":"Garam masala","aisle":"pantry","baseUnit":"tsp","conv":{"g":0.5},"kcalPerUnit":8,"buyAs":[{"label":"1.7 oz jar","qty":24,"price":2.5}],"staple":true},
+{"id":"turmeric","name":"Ground turmeric","aisle":"pantry","baseUnit":"tsp","conv":{"g":0.333},"kcalPerUnit":9,"buyAs":[{"label":"2 oz jar","qty":19,"price":2}],"staple":true},
+{"id":"coriander","name":"Ground coriander","aisle":"pantry","baseUnit":"tsp","conv":{"g":0.5556},"kcalPerUnit":5,"buyAs":[{"label":"1.5 oz jar","qty":23,"price":2}],"staple":true},
+{"id":"chickpea-flour","name":"Chickpea flour (besan)","aisle":"pantry","baseUnit":"cup","conv":{"g":0.00833},"kcalPerUnit":464,"buyAs":[{"label":"16 oz bag","qty":3.8,"price":4.5}],"staple":true},
+{"id":"semolina","name":"Semolina or Cream of Wheat","aisle":"pantry","baseUnit":"cup","conv":{"g":0.006},"kcalPerUnit":601,"buyAs":[{"label":"28 oz box","qty":4.75,"price":5}],"staple":true},
+{"id":"paneer","name":"Paneer","aisle":"dairy","baseUnit":"oz","kcalPerUnit":91,"buyAs":[{"label":"8 oz pack","qty":8,"price":4.5},{"label":"12 oz pack","qty":12,"price":6}]},
+{"id":"cocoa-powder","name":"Unsweetened cocoa powder","aisle":"pantry","baseUnit":"tbsp","conv":{"g":0.185},"kcalPerUnit":12,"buyAs":[{"label":"8 oz can","qty":42,"price":3.5}],"staple":true}
 ]

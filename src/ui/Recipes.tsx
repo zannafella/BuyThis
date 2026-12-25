@@ -1,6 +1,6 @@
 import { Fragment } from 'preact';
 import { gearItem, ingredient, recipe, RECIPES } from '../engine/catalog.ts';
-import { DOW, duration, weekday } from '../engine/dates.ts';
+import { DOW, duration, nightsBefore, weekday } from '../engine/dates.ts';
 import { recipeCost, scaled } from '../engine/grocery.ts';
 import { filterRecipes, NO_FILTERS } from '../engine/pick.ts';
 import type { Filters } from '../engine/pick.ts';
@@ -143,7 +143,7 @@ export function Detail({ route }: { route: Route }) {
             <Stepper value={own} label={here ? `${DOW[weekday(here.date)]} ${mealName} for` : 'Serving for'}
               set={(n) => (here ? putSlot(here.date, here.meal, { ...here.slot, servings: Math.min(12, Math.max(1, n)) }) : setServings(n))} />
             {cooking > own && <p class="muted small">Amounts are for {cooking}: {cooking - own} more for your leftovers.</p>}
-            {r.advance.length > 0 && <p class="note">{r.advance.map((a) => `${a.text} ${a.hoursBefore >= 12 ? 'the night before' : `${a.hoursBefore} hours ahead`}.`).join(' ')}</p>}
+            {r.advance.length > 0 && <p class="note">{r.advance.map((a) => `${a.text} ${['', 'the night before', 'two nights before'][nightsBefore(a.hoursBefore)] || `${a.hoursBefore} hours ahead`}.`).join(' ')}</p>}
           </div>
           <section class="ings">
             <h2>Ingredients</h2>
