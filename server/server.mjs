@@ -24,6 +24,17 @@ if (!fs.existsSync(path.join(dist, 'index.html'))) {
   process.exit(1);
 }
 
+/** Addresses other devices on the same network can use, the likeliest first. Looked up each time: Wi-Fi can change. */
+function addresses() {
+  if (local) return [];
+  // Real network cards first: VPN and virtual machine adapters rarely lead anywhere useful.
+  const virtual = /vethernet|virtual|vmware|vbox|hyper-v|wsl|tailscale|zerotier|docker|mumu/i;
+  // 0a:00:27 is VirtualBox's host-only network, which phones can't reach.
+  return Object.entries(os.networkInterfaces())
+    .flatMap(([name, list]) => list.filter((a) => a.family === 'IPv4' && !a.internal && !a.address.startsWith('169.254.') && !a.mac.startsWith('0a:00:27')).map((a) => ({ name, url: `http://${a.address}:${port}` })))
+    .sort((a, b) => virtual.test(a.name) - virtual.test(b.name));
+}
+
 /** The only files that can ever be served: what is in dist, plus the APK. */
 function resolve(url) {
   let p;
@@ -36,6 +47,11 @@ function resolve(url) {
 const server = http.createServer((req, res) => {
   const fail = (code, text) => { res.writeHead(code, { 'Content-Type': 'text/plain' }); res.end(req.method === 'HEAD' ? undefined : text); };
   if (req.method !== 'GET' && req.method !== 'HEAD') return fail(405, 'Method not allowed');
+  // For the "On your phone" card in Settings.
+  if (req.url === '/phone.json') {
+    res.writeHead(200, { 'Content-Type': TYPES['.json'], 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' });
+    return res.end(req.method === 'HEAD' ? undefined : JSON.stringify(addresses().map((a) => a.url)));
+  }
   const file = resolve(req.url);
   if (!file) return fail(404, 'Not found');
   fs.stat(file, (err, stat) => {
@@ -63,14 +79,9 @@ server.on('error', (e) => {
 server.listen(port, local ? '127.0.0.1' : '0.0.0.0', () => {
   console.log(`\n  BuyThis is running.\n\n  On this PC:      http://localhost:${port}`);
   if (!local) {
-    // Real network cards first: VPN and virtual machine adapters rarely lead anywhere useful.
-    const virtual = /vethernet|virtual|vmware|vbox|hyper-v|wsl|tailscale|zerotier|docker|mumu/i;
-    // 0a:00:27 is VirtualBox's host-only network, which phones can't reach.
-    const nets = Object.entries(os.networkInterfaces()).flatMap(([name, list]) => list.filter((a) => a.family === 'IPv4' && !a.internal && !a.address.startsWith('169.254.') && !a.mac.startsWith('0a:00:27')).map((a) => ({ name, address: a.address })));
-    nets.sort((a, b) => virtual.test(a.name) - virtual.test(b.name));
-    for (const n of nets) console.log(`  On your phone:   http://${n.address}:${port}   (${n.name})`);
+    for (const a of addresses()) console.log(`  On your phone:   ${a.url}   (${a.name})`);
     if (fs.existsSync(apk)) console.log(`\n  Android app:     add /BuyThis.apk to the phone address`);
-    console.log('\n  Phones need to be on the same Wi-Fi. If Windows asks, allow access on private networks.');
+    console.log('\n  "localhost" only works on this PC. Phones need the other address and the same Wi-Fi. If Windows asks, allow access.');
   }
   console.log('  Close this window to stop.\n');
 });

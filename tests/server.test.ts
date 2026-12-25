@@ -27,5 +27,6 @@ test('the server serves the site and nothing outside it', { skip: !fs.existsSync
       assert.equal((await get(bad)).status, 404, bad);
     }
     assert.equal((await get('/', 'POST')).status, 405);
+    assert.equal((await get('/phone.json')).body, '[]', '--local has no phone address');
   } finally { p.kill(); }
 });

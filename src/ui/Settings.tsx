@@ -30,6 +30,9 @@ export function Settings() {
   const s = getState(), r = s.reminders;
   const [apk, setApk] = useState(false), [query, setQuery] = useState('');
   useEffect(() => { if (!isApp) fetch('BuyThis.apk', { method: 'HEAD' }).then((x) => setApk(x.ok && !/html/.test(x.headers.get('content-type') ?? ''))).catch(() => {}); }, []);
+  // Only on the PC that hosts it: "localhost" in its address bar is no use on a phone.
+  const [phone, setPhone] = useState('');
+  useEffect(() => { if (!isApp && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) fetch('phone.json').then((x) => x.json()).then((x) => setPhone(String(x?.[0] ?? ''))).catch(() => {}); }, []);
   const example = MEALS.filter((m) => s.meals[m]).at(-1)!;
   const line = (title: string, sub: string, on: boolean, toggle: () => void) => (
     <div class="line"><div><strong>{title}</strong><p class="muted small">{sub}</p></div><Switch on={on} label={title} toggle={toggle} /></div>
@@ -53,6 +56,12 @@ export function Settings() {
         <div class="chips jump" role="group" aria-label="Jump to">{SECTIONS.map(([id, label]) => <button key={id} class="chip" onClick={() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })}>{label}</button>)}</div>
       </header>
       <Scroll id="settings" class="settings">
+        {phone && (
+          <section id="set-phone">
+            <h2>On your phone</h2>
+            <div class="card pad"><p class="address">{phone}</p><p class="muted small">Type this into the browser of any device on the same Wi-Fi. “localhost” only works on this computer.</p></div>
+          </section>
+        )}
         <section id="set-meals">
           <h2>Meals to plan</h2>
           <div class="card">{MEALS.map((m) => (

@@ -29,7 +29,7 @@ npm run build
 npm run serve
 ```
 
-It prints the address for this PC and for phones on the same Wi-Fi. Add `-- --port 8081` for another port, or `-- --local` to keep it to this PC. It only serves the built site, so nothing you type is sent to it: each browser keeps its own data, and Settings has a backup to move it.
+It prints the address for this PC and for phones on the same Wi-Fi; on this PC, Settings shows the phone one too. `localhost` only works on the PC itself. Add `-- --port 8081` for another port, or `-- --local` to keep it to this PC. It only serves the built site, so nothing you type is sent to it: each browser keeps its own data, and Settings has a backup to move it.
 
 Browsers only allow notifications on HTTPS or on the PC itself, and only while the page is open. For real reminders use the Android app, or add them to your calendar from the Week screen.
 
