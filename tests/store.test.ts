@@ -3,7 +3,7 @@ import { test } from 'node:test';
 
 const memory = new Map<string, string>();
 Object.assign(globalThis, { window: { setInterval: () => 0 }, localStorage: { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => memory.set(k, v), removeItem: (k: string) => memory.delete(k) } });
-const { clearSlot, getState, replaceState, snooze, upcomingReminders } = await import('../src/store.ts');
+const { clearSlot, getState, replaceState, sanitize, snooze, upcomingReminders } = await import('../src/store.ts');
 const { dateKey } = await import('../src/engine/dates.ts');
 
 test('a snoozed reminder goes away when its meal does', () => {
@@ -14,4 +14,10 @@ test('a snoozed reminder goes away when its meal does', () => {
   assert.equal(upcomingReminders().filter((r) => r.title === title).length, 1);
   clearSlot(date, 'dinner');
   assert.equal(upcomingReminders().filter((r) => r.title === title).length, 0);
+});
+
+test('data saved before a setting existed gets its default', () => {
+  assert.deepEqual(sanitize({ introDone: true, budget: 35 }).output, { title: true, gear: true, packs: true, have: true, total: true });
+  assert.equal(sanitize({ output: { have: false } }).output.have, false);
+  assert.equal(sanitize({ output: { have: false } }).output.total, true);
 });

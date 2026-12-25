@@ -125,7 +125,7 @@ export async function saveFile(name: string, text: string, type: string): Promis
 }
 
 export const canShare = isApp || 'share' in navigator;
-export async function shareText(title: string, text: string) {
+export async function shareText(text: string, title?: string) {
   try {
     if (isApp) await Share.share({ title, text });
     else await navigator.share({ title, text });

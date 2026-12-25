@@ -122,6 +122,10 @@ test('exports', () => {
   assert.match(md, /- \[x\] Tomatoes: 1\n/);
   assert.match(md, /- \[ \] Toilet paper \(\$6\)/);
   assert.match(md, /## Check you have\n- Salt & pepper: to taste/);
+  const bare = listText(list, [], ['2026-12-28'], () => false, 'p', 'Total', false, { title: false, gear: false, packs: false, have: false, total: false });
+  assert.doesNotMatch(bare, /BuyThis|CHECK YOU HAVE|MISSING|\(buy |Total/);
+  assert.match(bare, /^[A-Z]/);
+  assert.match(bare, /\[ \] Tomatoes: 1\n/);
   const ics = remindersToIcs(remind({ '2026-12-28': { dinner: R('beef-chili') } }), thu);
   assert.equal(ics.match(/BEGIN:VEVENT/g)!.length, 2);
   assert.match(ics, /DTSTART:20261228T165000\r\n/);

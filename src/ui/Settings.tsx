@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'preact/hooks';
 import { GEAR, INGREDIENTS, RECIPES } from '../engine/catalog.ts';
 import { clock, DOW_LONG, hhmm, parseTime } from '../engine/dates.ts';
+import type { ListOutput } from '../engine/exports.ts';
 import type { Meal } from '../engine/types.ts';
 import { MEALS, MEAL_LABEL } from '../engine/types.ts';
 import { askNotifications, isApp, saveFile } from '../platform.ts';
-import { flash, getState, replaceState, set, setReminders, toggleIn, toggleMeal } from '../store.ts';
+import { flash, getState, replaceState, set, outputText, setReminders, toggleIn, toggleMeal } from '../store.ts';
 import { Chip, Header, Scroll, Segments, Switch } from './bits.tsx';
 import { go, setUi, ui } from './nav.ts';
 
@@ -23,7 +24,7 @@ export function PantryChips() {
   return <div class="chips">{list.map((i) => <Chip key={i.id} on={!!s.pantry[i.id]} onClick={() => toggleIn('pantry', i.id)}>{i.name}</Chip>)}</div>;
 }
 
-const SECTIONS = [['set-meals', 'Meals & times'], ['set-kitchen', 'My Kitchen'], ['set-snacks', 'Snack budget'], ['set-remind', 'Reminders'], ['set-pantry', 'Pantry'], ['set-block', 'Blacklist'], ['set-display', 'Display'], ['set-data', 'Your data']];
+const SECTIONS = [['set-meals', 'Meals & times'], ['set-kitchen', 'My Kitchen'], ['set-snacks', 'Snack budget'], ['set-output', 'List output'], ['set-remind', 'Reminders'], ['set-pantry', 'Pantry'], ['set-block', 'Blacklist'], ['set-display', 'Display'], ['set-data', 'Your data']];
 
 export function Settings() {
   const s = getState(), r = s.reminders;
@@ -33,6 +34,7 @@ export function Settings() {
   const line = (title: string, sub: string, on: boolean, toggle: () => void) => (
     <div class="line"><div><strong>{title}</strong><p class="muted small">{sub}</p></div><Switch on={on} label={title} toggle={toggle} /></div>
   );
+  const out = (key: keyof ListOutput, title: string, sub: string) => line(title, sub, s.output[key], () => set({ output: { ...s.output, [key]: !s.output[key] } }));
   const blocked = RECIPES.filter((x) => (query ? x.name.toLowerCase().includes(query.toLowerCase()) : s.blocked[x.id])).slice(0, 12);
   const restore = async (file: File | undefined) => {
     if (!file) return;
@@ -65,6 +67,18 @@ export function Settings() {
             {line('Count a snack budget', 'Chips, drinks, whatever. Added to your weekly total.', s.budgetOn, () => set({ budgetOn: !s.budgetOn }))}
             {s.budgetOn && <div class="line"><strong>Per week</strong><span class="grow" /><label class="dollars">$<input type="number" inputMode="decimal" min="0" step="1" aria-label="Weekly snack budget in dollars" value={s.budget} onChange={(e) => set({ budget: Math.max(0, parseFloat(e.currentTarget.value) || 0) })} /></label></div>}
           </div>
+        </section>
+        <section id="set-output">
+          <h2>List output</h2>
+          <p class="muted small">What Copy, Share and Save put in your list.</p>
+          <div class="card">
+            {out('title', 'Title', '“BuyThis grocery list” and the dates')}
+            {out('gear', 'Gear you’re missing', 'What to buy or borrow, and for which recipe')}
+            {out('packs', 'What to buy', 'Pack sizes, like “buy 1 × 1 lb box”')}
+            {out('have', 'Check you have', 'Pantry items your recipes use')}
+            {out('total', 'Total price', 'The estimate, on the last line')}
+          </div>
+          <details class="card preview"><summary>Preview</summary><pre>{outputText(false)}</pre></details>
         </section>
         <section id="set-remind">
           <h2>Remind me</h2>

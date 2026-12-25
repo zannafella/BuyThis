@@ -11,7 +11,7 @@ const PATHS = {
   close: 'M6 6l12 12M18 6L6 18',
   filter: 'M3 5h18l-7 8v6l-4-2v-4z',
   search: 'M20 20l-4.5-4.5M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0z',
-  recipes: 'M7 3v7a2 2 0 0 0 4 0V3M9 12v9M17 3c-2 1.5-3 5-1 8v10',
+  recipes: 'M4.500 3v5a3.500 3.500 0 0 0 7 0V3M8 3v18M20 7a3 4 0 1 1-6 0 3 4 0 0 1 6 0zM17 11v10',
   week: 'M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM3 10h18M8 3v4M16 3v4',
   list: 'M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01',
   settings: 'M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M18 6a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM12 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM20 18a2 2 0 1 1-4 0 2 2 0 0 1 4 0z',
@@ -30,7 +30,7 @@ export function Icon({ name, size = 20, width = 2.2 }: { name: IconName; size?: 
 
 // Food drawings in the prototype's line style, on a 48×48 grid.
 const GLYPHS: Record<string, string> = {
-  plate: 'M38 24a14 14 0 1 1-28 0 14 14 0 0 1 28 0zM32 24a8 8 0 1 1-16 0 8 8 0 0 1 16 0zM3 9v7a2 2 0 0 0 4 0V9M5 17v22M44 9c-3 2-4 8-1 11v19',
+  plate: 'M38 24a14 14 0 1 1-28 0 14 14 0 0 1 28 0zM32 24a8 8 0 1 1-16 0 8 8 0 0 1 16 0zM1.500 9v6a3 3 0 0 0 6 0V9M4.500 9v30M46 14a2.700 5 0 1 1-5.400 0 2.700 5 0 0 1 5.400 0zM43.300 19v20',
   bowl: 'M6 23h36c0 10-7 17-18 17S6 33 6 23zM16 40h16M14 23c0-5 4-8 8-6 2-5 9-5 10 0 3 0 4 3 3 6',
   pot: 'M9 20h30v14a5 5 0 0 1-5 5H14a5 5 0 0 1-5-5zM5 24h4M39 24h4M8 20c0-4 7-6 16-6s16 2 16 6M24 14v-3M21 11h6',
   pan: 'M30 25a13 11 0 1 1-26 0 13 11 0 0 1 26 0zM30 24l14-7M23 25a6 5 0 1 1-12 0 6 5 0 0 1 12 0z',

@@ -1,12 +1,11 @@
 import { useState } from 'preact/hooks';
 import { ingredient } from '../engine/catalog.ts';
 import { rangeLabel } from '../engine/dates.ts';
-import { listText } from '../engine/exports.ts';
 import type { GroceryItem } from '../engine/grocery.ts';
 import { money } from '../engine/grocery.ts';
 import { formatAmount } from '../engine/units.ts';
 import { canShare, copyText, saveFile, shareText } from '../platform.ts';
-import { addExtra, boughtAmount, derived, flash, getState, isChecked, set, swapForGear, toggleCheck, toggleIn, totals, visibleExtras } from '../store.ts';
+import { addExtra, boughtAmount, derived, flash, getState, grandTotal, isChecked, outputText, set, swapForGear, toggleCheck, toggleIn, totalLine, totals, visibleExtras } from '../store.ts';
 import { Box, Header, Icon, Scroll } from './bits.tsx';
 import { go, setUi, ui } from './nav.ts';
 
@@ -46,11 +45,9 @@ function Item({ item }: { item: GroceryItem }) {
 export function List() {
   const s = getState(), { days, list, period } = derived(), t = totals(), extras = visibleExtras();
   const items = list.sections.flatMap((x) => x.items), got = items.filter((i) => isChecked(i.id)).length + extras.filter((e) => e.done).length;
-  const totalLine = `Est. ${dollars(t.meals)} food + ${money(t.extras)} snacks & extras = ${dollars(Math.round(t.meals) + t.extras)}`;
-  const text = (md: boolean) => listText(list, extras, days, isChecked, period, totalLine, md);
   const empty = !list.meals && !extras.length;
   const save = async (ext: 'md' | 'txt') => {
-    const m = await saveFile(`BuyThis-list-${days[0] ?? period}.${ext}`, text(ext === 'md'), ext === 'md' ? 'text/markdown' : 'text/plain');
+    const m = await saveFile(`BuyThis-list-${days[0] ?? period}.${ext}`, outputText(ext === 'md'), ext === 'md' ? 'text/markdown' : 'text/plain');
     if (m) flash(m);
   };
   return (
@@ -58,7 +55,7 @@ export function List() {
       <header>
         <Header title="Your Grocery List" />
         <div><p class="muted small">{rangeLabel(days)} · {list.meals} meal{list.meals === 1 ? '' : 's'} to cook{got > 0 && ` · ${got} of ${items.length + extras.length} in the cart`}</p>
-          <p class="total">{totalLine}</p></div>
+          <p class="total">{totalLine()}</p></div>
       </header>
       <Scroll id="list" class="grocery">
         <div class="cols">
@@ -93,11 +90,18 @@ export function List() {
           </section>
         )}
         </div>
+        {!empty && (
+          <section class="card sum">
+            <div class="line"><span>Food</span><span>{dollars(t.meals)}</span></div>
+            <div class="line"><span>Snacks & extras</span><span>{money(t.extras)}</span></div>
+            <div class="line"><h2>Est. total</h2><b>{grandTotal()}</b></div>
+          </section>
+        )}
         {list.meals > 0 && <p class="muted tiny fine">Prices are rough US averages for whole packs, not live store prices. Tax not included.</p>}
       </Scroll>
       <footer class="row">
-        <button class="solid" disabled={empty} onClick={async () => flash((await copyText(text(false))) ? 'Copied to clipboard' : 'Couldn’t copy. Try Save .txt')}>Copy</button>
-        {canShare && <button class="outline" disabled={empty} onClick={() => shareText('BuyThis grocery list', text(false))}>Share</button>}
+        <button class="solid" disabled={empty} onClick={async () => flash((await copyText(outputText(false))) ? 'Copied to clipboard' : 'Couldn’t copy. Try Save .txt')}>Copy</button>
+        {canShare && <button class="outline" disabled={empty} onClick={() => shareText(outputText(false), s.output.title ? 'BuyThis grocery list' : undefined)}>Share</button>}
         <button class="outline" disabled={empty} onClick={() => save('md')}>Save .md</button>
         <button class="outline" disabled={empty} onClick={() => save('txt')}>Save .txt</button>
       </footer>

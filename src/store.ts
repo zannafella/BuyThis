@@ -1,8 +1,9 @@
 import { useEffect, useReducer } from 'preact/hooks';
 import { GEAR, hasRecipe, INGREDIENTS, recipe } from './engine/catalog.ts';
 import { addDays, dateKey, DOW, weekday, weekStart } from './engine/dates.ts';
-import type { Extra } from './engine/exports.ts';
-import { buildGroceryList } from './engine/grocery.ts';
+import { FULL_OUTPUT, listText } from './engine/exports.ts';
+import type { Extra, ListOutput } from './engine/exports.ts';
+import { buildGroceryList, money } from './engine/grocery.ts';
 import type { GroceryList } from './engine/grocery.ts';
 import type { Filters } from './engine/pick.ts';
 import { filterRecipes, needsMissingGear, NO_FILTERS, pickRecipe } from './engine/pick.ts';
@@ -34,6 +35,7 @@ export interface State {
   nextExtra: number;
   budgetOn: boolean;
   budget: number;
+  output: ListOutput;
   pantry: Record<string, boolean>;
   owned: Record<string, boolean>;
   blocked: Record<string, boolean>;
@@ -60,6 +62,7 @@ export function defaults(): State {
     nextExtra: 1,
     budgetOn: true,
     budget: 20,
+    output: { ...FULL_OUTPUT },
     pantry: Object.fromEntries(INGREDIENTS.filter((i) => i.stapleDefault).map((i) => [i.id, true])),
     owned: Object.fromEntries(GEAR.filter((g) => g.common).map((g) => [g.id, true])),
     blocked: { bloop: true },
@@ -199,6 +202,18 @@ export function totals() {
   const extras = state.budgetOn ? Math.max(state.budget, spent) : spent;
   const meals = derived().list.total;
   return { meals, spent, extras, all: meals + extras };
+}
+
+const dollars = (n: number) => `$${Math.round(n)}`;
+export function totalLine() {
+  const t = totals();
+  return `Est. ${dollars(t.meals)} food + ${money(t.extras)} snacks & extras = ${grandTotal()}`;
+}
+export function grandTotal() { const t = totals(); return dollars(Math.round(t.meals) + t.extras); }
+/** The list as it is copied, shared and saved. */
+export function outputText(md: boolean) {
+  const { list, days, period } = derived();
+  return listText(list, visibleExtras(), days, isChecked, period, totalLine(), md, state.output);
 }
 
 export function upcomingReminders(now = new Date()): Reminder[] {
