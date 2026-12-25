@@ -63,8 +63,8 @@ npm run typecheck
 To add recipes in bulk, hand [the recipe mission](docs/RECIPE-MISSION.md) to a person or an AI agent and put the JSON files they return in `recipes-inbox/`. Then (Node.js 24):
 
 ```
-npm run recipes -- check    # what is wrong with them, changes nothing
-npm run recipes -- merge    # add the ones that pass, leave out the rest
+node tools/recipes.mjs check    # what is wrong with them, changes nothing
+node tools/recipes.mjs merge    # add the ones that pass, leave out the rest
 npm test
 ```
 

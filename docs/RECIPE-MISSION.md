@@ -137,7 +137,7 @@ New gear needs only an `id` and a `name`, and should be `"optional": true` in th
 If you are working inside the project folder (it needs Node.js 24), save your files in `recipes-inbox/` and run this after every batch. Fix every FAIL and think about every line with a `?`:
 
 ```
-npm run recipes -- check
+node tools/recipes.mjs check
 ```
 
 Only write in `recipes-inbox/`. Don't run `merge`, don't edit other files, don't commit.
