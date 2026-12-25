@@ -2,7 +2,8 @@ import { ingredient, recipe, RECIPES } from './catalog.ts';
 import { buildGroceryList, recipeCost } from './grocery.ts';
 import type { Cook } from './grocery.ts';
 import { totalMinutes } from './plan.ts';
-import type { Meal, Recipe } from './types.ts';
+import type { Cuisine, Meal, Recipe } from './types.ts';
+import { ASIAN, CUISINES } from './types.ts';
 
 export interface Filters {
   query: string;
@@ -11,9 +12,10 @@ export interface Filters {
   time: number;
   cal: number;
   tag: string;
-  sort: '' | 'price' | 'time' | 'cal';
+  cuisine: Cuisine | '';
+  sort: '' | 'price' | 'time' | 'cal' | 'cuisine';
 }
-export const NO_FILTERS: Filters = { query: '', price: 0, time: 0, cal: 0, tag: '', sort: '' };
+export const NO_FILTERS: Filters = { query: '', price: 0, time: 0, cal: 0, tag: '', cuisine: '', sort: '' };
 
 const words = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
@@ -26,14 +28,16 @@ export function filterRecipes(meal: Meal, f: Filters, servings: number): Recipe[
     if (f.time && (mins === null || mins > f.time)) return false;
     if (f.cal && r.caloriesPerServing > f.cal) return false;
     if (f.tag && !r.tags.includes(f.tag)) return false;
+    if (f.cuisine && r.cuisine !== f.cuisine) return false;
     if (!terms.length) return true;
-    const text = words([r.name, ...r.tags, ...r.ingredients.map((i) => ingredient(i.id).name)].join(' '));
+    const text = words([r.name, r.cuisine, ASIAN.includes(r.cuisine) ? 'asian' : '', ...r.tags, ...r.ingredients.map((i) => ingredient(i.id).name)].join(' '));
     return terms.every((t) => text.includes(t));
   });
   const key = {
     price: (r: Recipe) => recipeCost(r, servings),
     time: (r: Recipe) => totalMinutes(r) ?? Infinity,
     cal: (r: Recipe) => r.caloriesPerServing,
+    cuisine: (r: Recipe) => CUISINES.indexOf(r.cuisine),
   };
   if (f.sort) { const k = key[f.sort]; list.sort((a, b) => k(a) - k(b) || a.name.localeCompare(b.name)); }
   return list;

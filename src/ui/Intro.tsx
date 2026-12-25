@@ -23,7 +23,7 @@ export function Intro() {
     <Scroll id={`intro${page}`} class="intro">
       {page === 0 ? (
         <>
-          <div><h1 class="hero"><Wordmark /><Mark /></h1><p class="muted">Pick your meals. Get one grocery list. Get pinged when it’s time to cook.</p></div>
+          <div><h1 class="welcome"><Wordmark /><Mark /></h1><p class="muted">Pick your meals. Get one grocery list. Get pinged when it’s time to cook.</p></div>
           <ol>{STEPS.map(([t, d], i) => <li key={t} class="card"><span class="num">{i + 1}</span><div><strong>{t}</strong><p class="muted small">{d}</p></div></li>)}</ol>
           <div><h2>What do you want to plan?</h2><div class="chips even">{MEALS.map((m) => <Chip key={m} on={s.meals[m]} onClick={() => toggleMeal(m)}>{MEAL_LABEL[m]}</Chip>)}</div></div>
           <div><h2>When do you usually eat?</h2>

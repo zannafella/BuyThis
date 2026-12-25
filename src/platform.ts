@@ -1,10 +1,12 @@
 import { App } from '@capacitor/app';
-import { Capacitor } from '@capacitor/core';
+import { Capacitor, registerPlugin } from '@capacitor/core';
 import { Directory, Encoding, Filesystem } from '@capacitor/filesystem';
 import { LocalNotifications } from '@capacitor/local-notifications';
 import { Share } from '@capacitor/share';
-import { StatusBar, Style } from '@capacitor/status-bar';
 import type { Reminder } from './engine/reminders.ts';
+
+/** android/.../BarsPlugin.java */
+const Bars = registerPlugin<{ set(o: { dark: boolean; color: string }): Promise<void> }>('Bars');
 
 export const isApp = Capacitor.isNativePlatform();
 
@@ -81,8 +83,7 @@ export async function initPlatform(on: { reminder: (a: ReminderAction, e: Remind
 export async function setBars(dark: boolean, color: string) {
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', color);
   if (!isApp) return;
-  await StatusBar.setStyle({ style: dark ? Style.Dark : Style.Light });
-  await StatusBar.setBackgroundColor({ color });
+  await Bars.set({ dark, color });
 }
 
 export async function copyText(text: string): Promise<boolean> {

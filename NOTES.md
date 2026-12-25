@@ -4,6 +4,8 @@ Started 2026-12-24 from ZannaFella's "BuyThis concept v2" and the HTML prototype
 
 ## Decisions
 
+- **Cuisine is its own field** (`CUISINES` in `types.ts`), separate from the style tags, so "American" and "Comfort" can be combined. Searching "asian" finds all the Asian ones.
+
 - **One code base:** Vite + Preact + TypeScript. Capacitor 7 wraps `dist/` for Android. 7, not newer, because it matches SDK platform 35 and JDK 21.
 - **Prices are shown** (the doc's TL;DR and step 4), not only the three tiers its MVP list mentions. Cards show the cost of the amount used, the list shows whole packs. All from `buyAs` in `ingredients.json`.
 - **Calories** are computed from `kcalPerUnit`; a test keeps `caloriesPerServing` in line. Change an ingredient amount, update the calories.
@@ -18,6 +20,8 @@ Started 2026-12-24 from ZannaFella's "BuyThis concept v2" and the HTML prototype
 
 ## Traps
 
+- **Bars and notches:** `MainActivity` pads the page by the size of the status bar, gesture bar, notch and keyboard; `BarsPlugin` colours those strips. The official status bar plugin was removed: by default it drew the page behind the bar, which cut off every header on a real phone (first phone test, 2026-12-24).
+- **MuMu hides that kind of bug:** it runs apps on a screen without a status bar, and reports the bar as 0 px even on its main screen. To test, move the app to the main screen (`cmd activity display move-stack <task> 0`) and turn on a fake notch (`cmd overlay enable com.android.internal.display.cutout.emulation.tall`, or `.double` for both ends).
 - `src/engine` runs in Node's test runner without a build, so imports need `.ts` and only erasable TypeScript.
 - Page-level classes are `on-<screen>`; plain names clash with card and grid classes.
 - Over plain http on the network there is no clipboard, share or notification API. `platform.ts` has the fallbacks.

@@ -56,6 +56,12 @@ export interface Advance {
   hoursBefore: number;
 }
 
+/** In the order they are listed. */
+export const CUISINES = ['american', 'mexican', 'italian', 'chinese', 'japanese', 'korean', 'thai', 'indian', 'mediterranean', 'european', 'mystery'] as const;
+export type Cuisine = (typeof CUISINES)[number];
+/** So searching "asian" still finds them. */
+export const ASIAN: Cuisine[] = ['chinese', 'japanese', 'korean', 'thai', 'indian'];
+
 export interface Recipe {
   id: string;
   name: string;
@@ -65,6 +71,7 @@ export interface Recipe {
   prepMinutes: number | null;
   cookMinutes: number | null;
   caloriesPerServing: number;
+  cuisine: Cuisine;
   tags: string[];
   hue: number;
   glyph: string;

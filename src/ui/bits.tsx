@@ -2,7 +2,7 @@ import markSvg from '../art/mark.svg?raw';
 import type { ComponentChildren } from 'preact';
 import { useLayoutEffect, useRef } from 'preact/hooks';
 import type { Recipe } from '../engine/types.ts';
-import { go, ui } from './nav.ts';
+import { ui } from './nav.ts';
 
 const PATHS = {
   back: 'M15 18l-6-6 6-6',
@@ -97,9 +97,8 @@ export const Wordmark = () => <span class="wordmark"><i>Buy</i>This</span>;
 export function Header({ title, children }: { title: string; children?: ComponentChildren }) {
   return (
     <div class="titlebar">
-      <h1>{title === 'BuyThis' ? <><span class="only-narrow brand"><Mark /><Wordmark /></span><span class="only-wide">Recipes</span></> : title}</h1>
+      <h1><span class="only-narrow brand"><Mark />{title === 'Recipes' ? <Wordmark /> : title}</span><span class="only-wide">{title}</span></h1>
       {children}
-      <button class="square only-narrow" aria-label="Settings" onClick={() => go('settings')}><Icon name="settings" /></button>
     </div>
   );
 }

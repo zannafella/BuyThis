@@ -5,8 +5,8 @@ import type { Meal } from '../engine/types.ts';
 import { MEALS, MEAL_LABEL } from '../engine/types.ts';
 import { askNotifications, isApp, saveFile } from '../platform.ts';
 import { flash, getState, replaceState, set, setReminders, toggleIn, toggleMeal } from '../store.ts';
-import { Chip, Icon, Scroll, Segments, Switch } from './bits.tsx';
-import { back, go, setUi, ui } from './nav.ts';
+import { Chip, Header, Scroll, Segments, Switch } from './bits.tsx';
+import { go, setUi, ui } from './nav.ts';
 
 export function TimeInput({ value, set: save, label }: { value: number; set: (m: number) => void; label: string }) {
   return <input type="time" aria-label={label} value={hhmm(value)} onChange={(e) => { const m = parseTime(e.currentTarget.value); if (m !== null) save(m); }} />;
@@ -22,6 +22,8 @@ export function PantryChips() {
   const list = INGREDIENTS.filter((i) => i.staple || s.pantry[i.id]).sort((a, b) => a.name.localeCompare(b.name));
   return <div class="chips">{list.map((i) => <Chip key={i.id} on={!!s.pantry[i.id]} onClick={() => toggleIn('pantry', i.id)}>{i.name}</Chip>)}</div>;
 }
+
+const SECTIONS = [['set-meals', 'Meals & times'], ['set-kitchen', 'My Kitchen'], ['set-snacks', 'Snack budget'], ['set-remind', 'Reminders'], ['set-pantry', 'Pantry'], ['set-block', 'Blacklist'], ['set-display', 'Display'], ['set-data', 'Your data']];
 
 export function Settings() {
   const s = getState(), r = s.reminders;
@@ -44,16 +46,27 @@ export function Settings() {
   };
   return (
     <>
-      <header class="titlebar bare"><button class="square ghost" aria-label="Back" onClick={back}><Icon name="back" size={22} width={2.4} /></button><h1>Settings</h1></header>
+      <header>
+        <Header title="Settings" />
+        <div class="chips jump" role="group" aria-label="Jump to">{SECTIONS.map(([id, label]) => <button key={id} class="chip" onClick={() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })}>{label}</button>)}</div>
+      </header>
       <Scroll id="settings" class="settings">
-        <section>
+        <section id="set-meals">
           <h2>Meals to plan</h2>
           <div class="card">{MEALS.map((m) => (
             <div key={m} class="line"><strong>{MEAL_LABEL[m]}</strong><span class="grow" />{s.meals[m] && <TimeInput label={`${MEAL_LABEL[m]} time`} value={r.times[m]} set={(v) => setTime(m, v)} />}<Switch on={s.meals[m]} label={`Plan ${MEAL_LABEL[m].toLowerCase()}`} toggle={() => toggleMeal(m)} /></div>
           ))}</div>
           <p class="muted small">Type any time you like. Eating at 10:30 PM is between you and your stomach.</p>
         </section>
-        <section>
+        <section id="set-kitchen"><h2>My Kitchen</h2><p class="muted small">Tap the gear you own. Only the rest shows up on your list.</p><div class="card pad"><KitchenChips /></div></section>
+        <section id="set-snacks">
+          <h2>Snack budget</h2>
+          <div class="card">
+            {line('Count a snack budget', 'Chips, drinks, whatever. Added to your weekly total.', s.budgetOn, () => set({ budgetOn: !s.budgetOn }))}
+            {s.budgetOn && <div class="line"><strong>Per week</strong><span class="grow" /><label class="dollars">$<input type="number" inputMode="decimal" min="0" step="1" aria-label="Weekly snack budget in dollars" value={s.budget} onChange={(e) => set({ budget: Math.max(0, parseFloat(e.currentTarget.value) || 0) })} /></label></div>}
+          </div>
+        </section>
+        <section id="set-remind">
           <h2>Remind me</h2>
           <div class="card">
             {!ui.notify && (isApp || window.isSecureContext) && <div class="line"><div><strong>Notifications are off</strong><p class="muted small">{isApp ? 'BuyThis needs permission to ping you' : 'Works while this page is open'}</p></div>
@@ -69,16 +82,8 @@ export function Settings() {
           </div>
           <p class="muted small">Example: a 30-minute recipe with {MEAL_LABEL[example].toLowerCase()} at {clock(r.times[example])} pings you at {clock(r.times[example] - 30 - r.buffer)}.</p>
         </section>
-        <section>
-          <h2>Snack budget</h2>
-          <div class="card">
-            {line('Count a snack budget', 'Chips, drinks, whatever. Added to your weekly total.', s.budgetOn, () => set({ budgetOn: !s.budgetOn }))}
-            {s.budgetOn && <div class="line"><strong>Per week</strong><span class="grow" /><label class="dollars">$<input type="number" inputMode="decimal" min="0" step="1" aria-label="Weekly snack budget in dollars" value={s.budget} onChange={(e) => set({ budget: Math.max(0, parseFloat(e.currentTarget.value) || 0) })} /></label></div>}
-          </div>
-        </section>
-        <section><h2>My Kitchen</h2><p class="muted small">Tap the gear you own. Only the rest shows up on your list.</p><div class="card pad"><KitchenChips /></div></section>
-        <section><h2>Pantry</h2><p class="muted small">Stuff you keep stocked. It’s left off your grocery list.</p><div class="card pad"><PantryChips /></div></section>
-        <section>
+        <section id="set-pantry"><h2>Pantry</h2><p class="muted small">Stuff you keep stocked. It’s left off your grocery list.</p><div class="card pad"><PantryChips /></div></section>
+        <section id="set-block">
           <h2>Pick for Me blacklist</h2>
           <p class="muted small">Pick for Me will never suggest these.</p>
           <div class="card">
@@ -86,13 +91,13 @@ export function Settings() {
             {blocked.map((x) => <div key={x.id} class="line"><span class={s.blocked[x.id] ? 'struck' : ''}>{x.name}</span><Switch on={!!s.blocked[x.id]} label={`Never pick ${x.name}`} toggle={() => toggleIn('blocked', x.id)} /></div>)}
           </div>
         </section>
-        <section>
+        <section id="set-display">
           <h2>Display</h2>
           <Segments label="Theme" value={s.theme} pick={(theme) => set({ theme })} options={[['system', 'Match device'], ['light', 'Light'], ['dark', 'Dark']]} />
           <Segments label="Units" value={s.units} pick={(units) => set({ units })} options={[['us', 'Cups & pounds'], ['metric', 'Metric']]} />
           <Segments label="Week starts on" value={s.weekStartsOn} pick={(d) => set({ weekStartsOn: d as 0 | 1, modeWeek: '' })} options={[[1, 'Week starts Monday'], [0, 'Sunday']]} />
         </section>
-        <section>
+        <section id="set-data">
           <h2>Your data</h2>
           <p class="muted small">Everything stays on this {isApp ? 'phone' : 'browser'}: no account, nothing uploaded. Use a backup to move it to another device.</p>
           <div class="row">

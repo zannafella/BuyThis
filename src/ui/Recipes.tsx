@@ -1,11 +1,12 @@
+import { Fragment } from 'preact';
 import { gearItem, ingredient, recipe, RECIPES } from '../engine/catalog.ts';
 import { DOW, duration, weekday } from '../engine/dates.ts';
 import { recipeCost, scaled } from '../engine/grocery.ts';
 import { filterRecipes, NO_FILTERS } from '../engine/pick.ts';
 import type { Filters } from '../engine/pick.ts';
 import { totalMinutes } from '../engine/plan.ts';
-import type { Meal, Recipe } from '../engine/types.ts';
-import { MEAL_LABEL } from '../engine/types.ts';
+import type { Cuisine, Meal, Recipe } from '../engine/types.ts';
+import { CUISINES, MEAL_LABEL } from '../engine/types.ts';
 import { formatAmount } from '../engine/units.ts';
 import { derived, getState, isPicked, pickForMe, putSlot, set, setServings, tab, toggleIn, toggleRecipe, usedIds } from '../store.ts';
 import { Chip, Glyph, Header, Icon, Scroll, Segments, Stepper, tile } from './bits.tsx';
@@ -14,7 +15,9 @@ import type { Route } from './nav.ts';
 
 export const tagLabel = (t: string) => (t[0].toUpperCase() + t.slice(1)).replace(/-/g, ' ').replace('Bbq', 'BBQ');
 export const priceLabel = (r: Recipe, servings: number) => { const c = recipeCost(r, servings); return c ? `$${Math.max(1, Math.round(c))}` : 'Free'; };
-const TAGS = ['quick', 'vegetarian', 'healthy', 'comfort', 'one-pot', 'sheet-pan', 'make-ahead', 'no-cook', 'spicy', 'italian', 'mexican', 'asian', 'indian', 'mediterranean', 'american', 'seafood'];
+const TAGS = ['quick', 'vegetarian', 'healthy', 'comfort', 'one-pot', 'sheet-pan', 'make-ahead', 'no-cook', 'spicy', 'seafood'];
+const cuisineLabel = (c: Cuisine) => (c === 'mystery' ? 'Origin unknown' : tagLabel(c));
+const styles = (r: Recipe) => [cuisineLabel(r.cuisine), ...r.tags.map(tagLabel)];
 
 export function Facts({ r, servings }: { r: Recipe; servings: number }) {
   return <span class="facts"><span>{duration(totalMinutes(r))}</span><span>{r.caloriesPerServing} cal</span><b>{priceLabel(r, servings)}</b></span>;
@@ -27,13 +30,15 @@ export function Browse() {
   const active = [f.price, f.time, f.cal, f.tag].filter(Boolean).length;
   const total = meals.reduce((n, m) => n + usedIds(m).length, 0);
   const picked = new Set(usedIds(meal));
+  const byCuisine = f.sort === 'cuisine' || !!f.cuisine;
+  const others = byCuisine ? filterRecipes(meal, { ...f, cuisine: '' }, s.servings) : [];
   const group = <K extends 'price' | 'time' | 'cal'>(label: string, key: K, opts: [number, string][]) => (
     <div><h3>{label}</h3><div class="chips">{opts.map(([v, t]) => <Chip key={v} on={f[key] === v} onClick={() => setF({ [key]: v })}>{t}</Chip>)}</div></div>
   );
   return (
     <>
       <header>
-        <Header title="BuyThis">
+        <Header title="Recipes">
           <button class="square" aria-label="Search recipes" aria-expanded={ui.searchOpen} onClick={() => { if (ui.searchOpen) ui.filters = { ...f, query: '' }; setUi({ searchOpen: !ui.searchOpen }); }}>
             <Icon name={ui.searchOpen ? 'close' : 'search'} />
           </button>
@@ -55,7 +60,16 @@ export function Browse() {
           <Chip on={ui.filtersOpen || active > 0} onClick={() => setUi({ filtersOpen: !ui.filtersOpen })}><Icon name="filter" size={15} />{active ? `Filters · ${active}` : 'Filters'}</Chip>
           <span class="muted small">Sort</span>
           {([['price', 'Price'], ['time', 'Time'], ['cal', 'Calories']] as const).map(([v, t]) => <Chip key={v} on={f.sort === v} onClick={() => setF({ sort: f.sort === v ? '' : v })}>{t}</Chip>)}
+          <Chip on={byCuisine} onClick={() => setF(byCuisine ? { cuisine: '', sort: f.sort === 'cuisine' ? '' : f.sort } : { sort: 'cuisine' })}>Cuisine</Chip>
         </div>
+        {byCuisine && (
+          <div class="chips wide jump" role="group" aria-label="Cuisine">
+            <Chip on={!f.cuisine} onClick={() => setF({ cuisine: '' })}>All</Chip>
+            {CUISINES.filter((c) => c === f.cuisine || others.some((r) => r.cuisine === c)).map((c) => (
+              <Chip key={c} on={f.cuisine === c} onClick={() => setF({ cuisine: f.cuisine === c ? '' : c })}>{cuisineLabel(c)} <span class="n">{others.filter((r) => r.cuisine === c).length}</span></Chip>
+            ))}
+          </div>
+        )}
         {ui.filtersOpen && (
           <div class="card filters wide">
             {group(`Max price (for ${s.servings})`, 'price', [[0, 'Any'], [6, '$6'], [10, '$10'], [15, '$15']])}
@@ -65,21 +79,25 @@ export function Browse() {
           </div>
         )}
         <p class="muted small wide">
-          {list.length} {MEAL_LABEL[meal].toLowerCase()} recipe{list.length === 1 ? '' : 's'}{active || f.query ? ' match' + (list.length === 1 ? 'es' : '') : ''}
-          {f.sort && `, ${{ price: 'cheapest', time: 'fastest', cal: 'lightest' }[f.sort]} first`}
+          {list.length} {MEAL_LABEL[meal].toLowerCase()} recipe{list.length === 1 ? '' : 's'}{active || f.query || f.cuisine ? ' match' + (list.length === 1 ? 'es' : '') : ''}
+          {f.sort && f.sort !== 'cuisine' && `, ${{ price: 'cheapest', time: 'fastest', cal: 'lightest' }[f.sort]} first`}
         </p>
-        {list.map((r) => {
+        {list.map((r, i) => {
           const on = picked.has(r.id);
+          const first = f.sort === 'cuisine' && !f.cuisine && r.cuisine !== list[i - 1]?.cuisine;
           return (
-            <article key={r.id} class={`card recipe${on ? ' on' : ''}`}>
+            <Fragment key={r.id}>
+            {first && <h2 class="wide group">{cuisineLabel(r.cuisine)}</h2>}
+            <article class={`card recipe${on ? ' on' : ''}`}>
               <button class="open" aria-label={`Open ${r.name}`} onClick={() => goRecipe(r.id)}>
                 <span class="tile" style={tile(r)}><Glyph r={r} size={44} /></span>
-                <span class="text"><strong>{r.name}</strong><span class="muted tiny">{r.tags.slice(0, 3).map(tagLabel).join(' · ')}</span><Facts r={r} servings={s.servings} /></span>
+                <span class="text"><strong>{r.name}</strong><span class="muted tiny">{styles(r).slice(0, 3).join(' · ')}</span><Facts r={r} servings={s.servings} /></span>
               </button>
               <button class={`add${on ? ' on' : ''}`} aria-pressed={on} aria-label={`${on ? 'Remove' : 'Add'} ${r.name} ${on ? 'from' : 'to'} ${MEAL_LABEL[meal].toLowerCase()}`} onClick={() => toggleRecipe(r.id, meal)}>
                 <Icon name={on ? 'check' : 'plus'} width={2.5} />
               </button>
             </article>
+            </Fragment>
           );
         })}
         {!list.length && (
@@ -116,7 +134,7 @@ export function Detail({ route }: { route: Route }) {
         <div class="body">
           <div class="head">
             <h1>{r.name}</h1>
-            <p class="muted">{r.tags.map(tagLabel).join(' · ')}</p>
+            <p class="muted">{styles(r).join(' · ')}</p>
             <dl class="stats">
               <div><dt>Time</dt><dd>{duration(totalMinutes(r))}</dd></div>
               <div><dt>Cal / serving</dt><dd>{r.caloriesPerServing}</dd></div>

@@ -41,7 +41,7 @@ export function App() {
         <nav aria-label="Main">
           <span class="logo"><Wordmark /><Mark /></span>
           {TABS.map(([id, label, icon]) => (
-            <button key={id} class={id === 'settings' ? 'only-wide' : ''} aria-current={current === id ? 'page' : undefined} onClick={() => go(id)}>
+            <button key={id} aria-current={current === id ? 'page' : undefined} onClick={() => go(id)}>
               <span class="ic"><Icon name={icon} size={22} width={2} />{counts[id] > 0 && <span class="count">{counts[id]}</span>}</span>{label}
             </button>
           ))}

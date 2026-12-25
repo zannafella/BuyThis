@@ -5,6 +5,7 @@ import { clockOf, dateKey, rangeLabel, weekStart } from '../src/engine/dates.ts'
 import { listText, remindersToIcs } from '../src/engine/exports.ts';
 import { buildGroceryList } from '../src/engine/grocery.ts';
 import { filterRecipes, NO_FILTERS, pickRecipe, pickWeight } from '../src/engine/pick.ts';
+import { CUISINES } from '../src/engine/types.ts';
 import { cooksOf, plannedMeals, recentRecipes, repeatLastWeek, setSlot, swapSlots, visibleDays } from '../src/engine/plan.ts';
 import { buildReminders } from '../src/engine/reminders.ts';
 import type { ReminderSettings } from '../src/engine/reminders.ts';
@@ -126,4 +127,15 @@ test('exports', () => {
   assert.match(ics, /DTSTART:20261228T165000\r\n/);
   assert.ok(ics.split('\r\n').every((l) => Buffer.byteLength(l) <= 75));
   const _: Meal = 'dinner';
+});
+
+test('recipes can be narrowed to a cuisine and sorted by it', () => {
+  const mexican = filterRecipes('dinner', { ...NO_FILTERS, cuisine: 'mexican' }, 4);
+  assert.ok(mexican.length >= 5 && mexican.every((r) => r.cuisine === 'mexican'));
+  const comfort = filterRecipes('dinner', { ...NO_FILTERS, cuisine: 'american', tag: 'comfort' }, 4);
+  assert.ok(comfort.length >= 3 && comfort.every((r) => r.tags.includes('comfort')));
+  const order = filterRecipes('dinner', { ...NO_FILTERS, sort: 'cuisine' }, 4).map((r) => CUISINES.indexOf(r.cuisine));
+  assert.ok(order.every((n) => n >= 0));
+  assert.deepEqual(order, order.toSorted((a, b) => a - b));
+  assert.ok(filterRecipes('dinner', { ...NO_FILTERS, query: 'asian' }, 4).some((r) => r.cuisine === 'thai'));
 });

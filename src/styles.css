@@ -29,10 +29,8 @@ nav button[aria-current]{color:var(--act)}
 
 .titlebar{display:flex;align-items:center;gap:8px;justify-content:space-between}
 .titlebar h1{flex:1}
-.titlebar.bare{flex-direction:row;padding:10px 16px 6px 8px;gap:2px}
 
 .square{flex:none;width:44px;height:44px;border-radius:12px;background:var(--sf);border:1px solid var(--ln);display:flex;align-items:center;justify-content:center}
-.square.ghost{background:none;border:0}
 .row{display:flex;gap:8px}
 .row>*{flex:1;min-width:0}
 .card{background:var(--sf);border:1px solid var(--ln);border-radius:16px}
@@ -180,7 +178,10 @@ main>.intro{padding:36px 28px 24px;display:flex;flex-direction:column;gap:22px;w
 .mark,.mark svg{display:block}.mark svg{width:100%;height:auto}
 .wordmark i{font-style:normal;font-weight:330;margin-right:.07em}
 .brand{display:flex;align-items:center;gap:10px}.brand .mark{width:46px}
-.hero{display:flex;flex-direction:column;align-items:center;gap:14px;padding-bottom:10px}.hero .mark{width:190px}
+.welcome{display:flex;flex-direction:column;align-items:center;gap:14px;padding-bottom:10px}.welcome .mark{width:190px}
+.group{font:700 18px/1.2 'Montserrat Variable',sans-serif;margin-top:8px}.chip .n{opacity:.65;font-weight:500}
+.jump{flex-wrap:nowrap;overflow-x:auto;min-height:36px;margin:0 -20px;padding:0 20px;scrollbar-width:none}.jump .chip{flex:none}
+.settings section{scroll-margin-top:10px}
 @media (max-width:359px){.brand .mark{display:none}}
 @media (max-width:359px){.row:has(>.pick){flex-direction:column}.row:has(>.pick)>*{flex:none}}
 @media (min-width:900px){
@@ -190,6 +191,7 @@ main>.intro{padding:36px 28px 24px;display:flex;flex-direction:column;gap:22px;w
   nav button[aria-current]{background:var(--acs)}
   .logo{display:block!important;font-size:28px;letter-spacing:-1px;padding:0 14px 20px}.logo .mark{width:112px;margin-top:10px}
   nav .ic{position:static}nav button{position:relative}nav .count{position:absolute;left:auto;right:14px;top:50%;transform:translateY(-50%)}
+  .jump{flex-wrap:wrap;overflow:visible;min-height:auto}
   .only-wide{display:flex!important}.only-narrow{display:none!important}
   header,main>.scroll,footer{padding-left:max(32px,calc((100% - 1120px)/2));padding-right:max(32px,calc((100% - 1120px)/2))}
   header{padding-top:24px}
@@ -202,7 +204,6 @@ main>.intro{padding:36px 28px 24px;display:flex;flex-direction:column;gap:22px;w
   .body .head{grid-column:1/-1;max-width:560px}
   .grocery .cols{display:block;columns:2;column-gap:24px}.cols>*{margin-bottom:18px}.cols>:not(.long){break-inside:avoid}.cols h2{break-after:avoid}.cols li{break-inside:avoid}
   main>.settings{padding-left:max(32px,calc((100% - 680px)/2));padding-right:max(32px,calc((100% - 680px)/2))}
-  .titlebar.bare{padding-left:max(24px,calc((100% - 696px)/2))}
   .backdrop{align-items:center}.sheet{border-radius:20px}
   .toast{bottom:90px}
 }
